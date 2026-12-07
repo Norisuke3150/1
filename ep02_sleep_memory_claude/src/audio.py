@@ -13,7 +13,7 @@ from common import SCRIPT, FPS, ROOT
 SR = 24000
 NARR_LUFS = -17.0
 TARGET_LUFS = -17.0
-CEIL_DBTP = -2.0          # limiter ceiling (spec max -1.2 dBTP; extra margin for AAC overshoot)
+CEIL_DBTP = -2.5          # limiter ceiling (spec max -1.2 dBTP; extra margin for AAC overshoot)
 BGM_DB = SCRIPT["audio"]["bgm_volume_db"]        # -37
 SFX_DB = SCRIPT["audio"]["sfx_volume_db"]        # -18
 _rng = np.random.default_rng(7)
