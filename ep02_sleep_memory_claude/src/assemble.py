@@ -51,7 +51,7 @@ def build_clip(key):
     n = len(sids)
     fc = "".join(f"[{i}:v]" for i in range(n)) + f"concat=n={n}:v=1:a=0,fps={FPS},format=yuv420p[v]"
     cmd += ["-filter_complex", fc, "-map", "[v]", "-map", f"{n}:a",
-            "-c:v", "libx264", "-preset", "slow", "-crf", CRF, "-pix_fmt", "yuv420p", "-r", str(FPS),
+            "-c:v", "libx264", "-preset", "slow", "-tune", "animation", "-crf", CRF, "-pix_fmt", "yuv420p", "-r", str(FPS),
             "-c:a", "aac", "-b:a", "192k", "-ar", "24000", "-ac", "1", "-movflags", "+faststart", "-shortest", out]
     subprocess.run(cmd, check=True)
     return out, sum(frames)

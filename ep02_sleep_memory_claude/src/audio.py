@@ -13,7 +13,7 @@ from common import SCRIPT, FPS, ROOT
 SR = 24000
 NARR_LUFS = -17.0
 TARGET_LUFS = -17.0
-CEIL_DBTP = -2.5          # limiter ceiling (spec max -1.2 dBTP; extra margin for AAC overshoot)
+CEIL_DBTP = -2.8          # limiter ceiling (spec max -1.2 dBTP; extra margin for AAC overshoot)
 BGM_DB = SCRIPT["audio"]["bgm_volume_db"]        # -37
 SFX_DB = SCRIPT["audio"]["sfx_volume_db"]        # -18
 _rng = np.random.default_rng(7)
@@ -272,14 +272,14 @@ def bgm_pad(dur, seed=3):
 
 # ------------------------------------------------------------------ mastering
 def true_peak_db(x):
-    up = signal.resample_poly(x, 4, 1)
+    up = signal.resample_poly(x, 8, 1)
     return 20 * np.log10(np.max(np.abs(up)) + 1e-12)
 
 
 def limiter(x, ceil_db=CEIL_DBTP, look=0.004, release=0.06):
     ceil = db(ceil_db)
-    up = np.abs(signal.resample_poly(x, 4, 1))
-    pk = up[: len(x) * 4].reshape(-1, 4).max(axis=1)
+    up = np.abs(signal.resample_poly(x, 8, 1))
+    pk = up[: len(x) * 8].reshape(-1, 8).max(axis=1)
     pk = np.maximum(pk, np.abs(x))
     g = np.minimum(1.0, ceil / np.maximum(pk, 1e-9))
     L = max(1, int(look * SR)); R = max(1, int(release * SR))
