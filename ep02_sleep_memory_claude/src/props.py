@@ -236,6 +236,8 @@ def pencil(ctx, x, y, ang=0.0, L=110, alpha=1.0):
 
 
 def bulb(ctx, x, y, s=1.0, alpha=1.0, t=0.0):
+    if s <= 1e-3 or alpha <= 0:
+        return
     ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
     radial_glow(ctx, 0, 0, 90, hexc("#fff2a8"), 0.55 * alpha)
     for i in range(8):

@@ -149,7 +149,7 @@ class S15(Scene):
             rev = ease(lin(t, self.t_flash + 0.3, self.t_pattern + 1.0))
             sc = ease(lin(t, self.t_write + 1.6, self.t_write + 4.5))
             big_puzzle(ctx, 640, 360, k2, reveal=rev, shortcut=sc, t=t, s=1.5)
-        if self.t_flash < t < self.t_write + 1:
+        if self.t_flash + 0.25 < t < self.t_write + 1:
             kb = back_out(lin(t, self.t_flash + 0.2, self.t_flash + 0.7))
             bulb(ctx, 1400, 150, s=clamp(kb, 0, 1.3), alpha=clamp(kb) * (1 - lin(t, self.t_write + 0.5, self.t_write + 1)), t=t)
 
