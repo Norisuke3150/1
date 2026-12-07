@@ -34,7 +34,10 @@ def main(op, ed):
     out = os.path.join(OUT, "ep02_full_完全版.mp4")
     if os.path.exists(out):
         raise SystemExit(f"refusing to overwrite {out}")
-    vdur = lambda p: float(next(s for s in ffprobe(p)["streams"] if s["codec_type"] == "video").get("duration") or ffprobe(p)["format"]["duration"])
+    def vdur(p):
+        v = next(s for s in ffprobe(p)["streams"] if s["codec_type"] == "video")
+        num, den = map(int, v["r_frame_rate"].split("/"))
+        return int(v["nb_read_packets"]) * den / num
     op_d = round(vdur(op) * FPS) / FPS
     ed_d = round(vdur(ed) * FPS) / FPS
     ed_total = ed_d + ED_PAD
