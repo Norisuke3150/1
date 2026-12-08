@@ -1,0 +1,4 @@
+build/
+src/__pycache__/
+out/*.mp4
+assets/common/*.mp4
