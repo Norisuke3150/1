@@ -1,0 +1,5 @@
+build/*
+!build/asr.json
+src/__pycache__/
+out/*.mp4
+assets/audio/ep05_master_audio_norm.mp3

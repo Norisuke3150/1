@@ -1,0 +1,79 @@
+{
+  "voice": "Orus (ja-JP)",
+  "gap_sec": 0.55,
+  "total_body_sec": 694.02,
+  "segments": [
+    {
+      "file": "ep05_p01.wav",
+      "start_sec": 0.0,
+      "duration_sec": 45.46,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p02.wav",
+      "start_sec": 46.01,
+      "duration_sec": 23.68,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p03.wav",
+      "start_sec": 70.24,
+      "duration_sec": 58.71,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p04.wav",
+      "start_sec": 129.5,
+      "duration_sec": 80.6,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p05.wav",
+      "start_sec": 210.65,
+      "duration_sec": 77.13,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p06.wav",
+      "start_sec": 288.33,
+      "duration_sec": 91.35,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p07.wav",
+      "start_sec": 380.23,
+      "duration_sec": 73.92,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p08.wav",
+      "start_sec": 454.7,
+      "duration_sec": 62.62,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p09.wav",
+      "start_sec": 517.87,
+      "duration_sec": 68.0,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p10_a.wav",
+      "start_sec": 586.42,
+      "duration_sec": 37.82,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p10_b.wav",
+      "start_sec": 624.79,
+      "duration_sec": 41.65,
+      "gap_after_sec": 0.55
+    },
+    {
+      "file": "ep05_p10_c.wav",
+      "start_sec": 666.99,
+      "duration_sec": 26.48,
+      "gap_after_sec": 0.55
+    }
+  ]
+}
