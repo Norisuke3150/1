@@ -18,4 +18,4 @@ fit = lambda x, n: np.pad(x, (0, max(0, n - len(x))))[:n]
 a1 = fit(audio.read_wav(os.path.join(AUD, "clip_1_master.wav")), sum(n for *_, n in b) * SR // FPS)
 a2 = fit(audio.read_wav(os.path.join(AUD, "clip_2_master.wav")), sum(n for *_, n in a) * SR // FPS)
 dock.dock(b, a, a1, a2, os.path.join(OUT, f"ep02_完全版_4K_{dock.stamp()}.mp4"), os.path.join(ROOT, "build"),
-          crf=os.environ.get("CRF", "14"), size=(3840, 2160), ed_override=ED, preset="slow")
+          crf=os.environ.get("CRF", "14"), size=(3840, 2160), ed_override=ED, preset=os.environ.get("PRESET","medium"))
