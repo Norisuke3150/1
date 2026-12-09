@@ -91,7 +91,7 @@ class S01(Scene):
     def _world_enter(self, ctx, t, poses, behind, on_desk, clock):
         E = self.E
         cam = CAM_FULL
-        ctx.set_source_surface(E.L.get("back", cam), 0, 0); ctx.paint()
+        paint_layer(ctx, E.L.get("back", cam))
         ctx.save(); apply_cam(ctx, cam)
         clock_hands(ctx, 960, 150, 74, clock)
         behind(ctx)
@@ -102,7 +102,7 @@ class S01(Scene):
             ctx.save(); ctx.translate(0, p["_enter"]); p_ = dict(p); p_["head_dy"] = 0
             E.C[c].draw_body(ctx, SEAT_X[c], p_, t); ctx.restore()
         ctx.restore()
-        ctx.set_source_surface(E.L.get("front", cam), 0, 0); ctx.paint()
+        paint_layer(ctx, E.L.get("front", cam))
         ctx.save(); apply_cam(ctx, cam)
         for x in LAMP_X:
             draw_lamp(ctx, x, 1.0)

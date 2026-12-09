@@ -99,12 +99,15 @@ def tp_guard(full, tmp):
     raise SystemExit("true-peak guard did not converge")
 
 
-def dock(before, after, a_before, a_after, out_mp4, work_dir, crf="20"):
+def dock(before, after, a_before, a_after, out_mp4, work_dir, crf="20", size=(W, H), ed_override=None, preset="slow"):
     """before/after: lists of (label, mp4 path, n_frames). a_before/a_after: mastered programme audio (float, 24 kHz),
     exactly n_frames*SR/FPS samples long each part."""
     if os.path.exists(out_mp4):
         raise SystemExit(f"refusing to overwrite {out_mp4}")
     m = masters()
+    if ed_override:
+        m["ED"] = ed_override
+    ow, oh = size
     seq = list(before) + [("OP", m["OP"], MASTERS["OP"][2])] + list(after) + [("ED", m["ED"], MASTERS["ED"][2])]
     for lab, p, n in seq:
         nf = nframes(p)
@@ -117,11 +120,13 @@ def dock(before, after, a_before, a_after, out_mp4, work_dir, crf="20"):
     for _, p, _ in seq:
         cmd += ["-i", p]
     cmd += ["-i", m4a]
-    norm = f"scale={W}:{H}:flags=lanczos,setsar=1,fps={FPS},format=yuv420p"
-    fc = [f"[{k}:v]{norm},trim=end_frame={n},setpts=PTS-STARTPTS[v{k}]" for k, (_, _, n) in enumerate(seq)]
+    norm = f"scale={ow}:{oh}:flags=lanczos,setsar=1,fps={FPS},format=yuv420p"
+    up = f"scale={ow}:{oh}:flags=lanczos,unsharp=5:5:0.45:5:5:0.0,setsar=1,fps={FPS},format=yuv420p"   # low-res OP master
+    fc = [f"[{k}:v]{up if lab == 'OP' and ow > 1920 else norm},trim=end_frame={n},setpts=PTS-STARTPTS[v{k}]"
+          for k, (lab, _, n) in enumerate(seq)]
     fc.append("".join(f"[v{k}]" for k in range(len(seq))) + f"concat=n={len(seq)}:v=1:a=0[v]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-map", f"{len(seq)}:a",
-            "-c:v", "libx264", "-preset", "slow", "-tune", "animation", "-crf", crf, "-pix_fmt", "yuv420p", "-r", str(FPS),
+            "-c:v", "libx264", "-preset", preset, "-tune", "animation", "-crf", crf, "-pix_fmt", "yuv420p", "-r", str(FPS),
             "-c:a", "copy", "-movflags", "+faststart", out_mp4]
     subprocess.run(cmd, check=True)
     marks, f0 = {}, 0

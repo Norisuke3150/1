@@ -5,7 +5,8 @@ import cairo
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-W, H, FPS = 1920, 1080, 30
+W, H, FPS = 1920, 1080, 30          # design coordinates
+RS = float(os.environ.get("RS", "1"))  # render scale: 2 -> native 3840x2160 output
 SCRIPT = json.load(open(os.path.join(ROOT, "script.json"), encoding="utf-8"))
 SCENES = {s["id"]: s for s in SCRIPT["scenes"]}
 
