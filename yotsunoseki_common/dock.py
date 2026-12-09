@@ -16,6 +16,9 @@ from scipy import signal
 from scipy.ndimage import minimum_filter1d, uniform_filter1d
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+import sys as _sys
+_sys.path.insert(0, HERE)
+from polish_ed import POLISH_VERSION
 MASTERS = {"OP": ("四つの席_OP.mp4", "f67d69acf1e306a8345d3ba733fac4422ff6ffc22120b836b41518b4c964b6b9", 240),
            "ED": ("四つの席_ED.mp4", "31c88c888f3fdfa96696c712ca0c6f9f3b87e54773b1080b4bdb8ac3d7f963e4", 669)}
 SR, FPS, W, H = 24000, 30, 1920, 1080
@@ -42,7 +45,7 @@ def masters(master_dir=os.path.join(HERE, "masters")):
         paths[k] = p
     if bad:
         raise SystemExit("OP/ED 最終結合を停止：" + "、".join(bad))
-    pol = os.path.join(HERE, "build", f"四つの席_ED_polished_{MASTERS['ED'][1][:12]}.mp4")
+    pol = os.path.join(HERE, "build", f"四つの席_ED_polished_{MASTERS['ED'][1][:12]}_{POLISH_VERSION}.mp4")
     if not os.path.exists(pol):
         os.makedirs(os.path.dirname(pol), exist_ok=True)
         subprocess.run(["python3", os.path.join(HERE, "polish_ed.py"), paths["ED"], pol], check=True)
@@ -57,6 +60,9 @@ def nframes(p):
 
 
 def decode(p, n):
+    side = p.rsplit(".", 1)[0] + ".wav"            # polished ED keeps a lossless sidecar: avoid a second AAC generation
+    if os.path.exists(side):
+        p = side
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-vn", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     x = np.frombuffer(raw, np.int16).astype(np.float64) / 32768
