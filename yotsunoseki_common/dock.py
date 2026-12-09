@@ -134,9 +134,19 @@ def dock(before, after, a_before, a_after, out_mp4, work_dir, crf="20", size=(W,
         marks[lab] = round(f0 / FPS, 3); f0 += n
     marks["_total"] = round(f0 / FPS, 3)
     info = dict(file=out_mp4, size_MB=round(os.path.getsize(out_mp4) / 1e6, 1), frames=f0, true_peak=round(tp, 2), timeline=marks)
+    info["preview"] = preview(out_mp4)
     json.dump(info, open(os.path.join(work_dir, "dock_result.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(info, ensure_ascii=False), flush=True)
     return info
+
+
+def preview(src):
+    """Light check copy next to every finished master: 1280x720, ~50-80 MB, same timeline and audio."""
+    out = os.path.splitext(src)[0] + "_確認用.mp4"
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", src,
+                    "-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "27",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", out], check=True)
+    return out
 
 
 def stamp():
