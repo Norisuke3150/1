@@ -1,0 +1,8 @@
+{"series": "4つの席の思考ラボ", "episode": 7, "title": "シャープ 世界の亀山から鴻海買収まで",
+ "note": "制作用の最小台本。本文・字幕・ビジュアル指定は cues.txt と scenes7.py。台本上の話者名 青/赤橙/緑/黄 = リョウ/アキラ/ミホ/タクヤ（色が同じ）。",
+ "characters": [
+  {"seat": 1, "name": "リョウ", "role_name": "青", "color": "#3f7fc4", "tts_voice": "Iapetus"},
+  {"seat": 2, "name": "アキラ", "role_name": "赤橙", "color": "#d9603b", "tts_voice": "Fenrir"},
+  {"seat": 3, "name": "ミホ", "role_name": "緑", "color": "#4fa37a", "tts_voice": "Achird"},
+  {"seat": 4, "name": "タクヤ", "role_name": "黄", "color": "#e0b13e", "tts_voice": "Sadaltager"}],
+ "narration_voice": "Charon"}
