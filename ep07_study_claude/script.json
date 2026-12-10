@@ -1,0 +1,5730 @@
+{
+ "series": "4つの席の思考ラボ",
+ "episode": 7,
+ "title": "勉強・スキル習得の「やったつもり」",
+ "theme": "勉強の「やったつもり」（再読・ハイライト・まとめノート／わかりやすい講義／一気の詰め込み／思い出すテストと分散学習）",
+ "stance": "勉強の手応えは、ウソをつく。信じていいのは、本を閉じて白紙に書けた数だけ。",
+ "final_question": "あなたが最後に勉強した日。本を閉じていた時間は、何分あったの？",
+ "tts": {
+  "model": "gemini_3_8_flash_tts",
+  "language": "ja-JP",
+  "pause_tag": "<short pause>",
+  "narration_voice": "Puck",
+  "narration_style": "calm, clear narration",
+  "dialogue_style": "natural Japanese dialogue, expressive and conversational",
+  "monologue_style": "inner monologue in Japanese, quiet and close, as if thinking to oneself",
+  "voices": {
+   "ナレーション": "Puck",
+   "リョウ": "Charon",
+   "アキラ": "Puck",
+   "ミホ": "Aoede",
+   "タクヤ": "Fenrir",
+   "先輩": "Kore",
+   "講師（動画の中）": "なし（字幕のみ）"
+  },
+  "audio_ref_rule": "N=地の文ブロックの段落、D=2人の掛け合いファイル、S=単独セリフ・心の声、SUB-L=講師の字幕のみ（音声なし）。詳細は audio_mapping.txt"
+ },
+ "visual_style": {
+  "background": "濃紺の教室 #1b2638〜#2c3d5a",
+  "line": "太い黒の輪郭線のフラットベクター",
+  "subtitle": "Noto Sans JP Bold・白 #F8FAFC・半透明の黒帯・最大2行・1行18文字以内",
+  "diagram": "濃紺パネルに白文字・黄 #e0b13e アクセント。白紙の枠に1つずつ置いていく。出典を必ず表示",
+  "forbidden": [
+   "実写寄りの脳画像",
+   "講義番号の意匠"
+  ]
+ },
+ "characters": [
+  {
+   "seat": 1,
+   "name": "リョウ",
+   "color": "#3f7fc4",
+   "item": "丸眼鏡",
+   "habit": "眼鏡のブリッジを押し上げる"
+  },
+  {
+   "seat": 2,
+   "name": "アキラ",
+   "color": "#d9603b",
+   "item": "白い鉢巻",
+   "habit": "鉢巻の結び目を締め直す"
+  },
+  {
+   "seat": 3,
+   "name": "ミホ",
+   "color": "#4fa37a",
+   "item": "黄色の髪留め",
+   "habit": "髪留めを押さえ直す"
+  },
+  {
+   "seat": 4,
+   "name": "タクヤ",
+   "color": "#e0b13e",
+   "item": "緑色の帽子",
+   "habit": "帽子のつばを引く"
+  }
+ ],
+ "supporting_characters": [
+  {
+   "name": "先輩",
+   "role": "読み物と小テストを出し、予測カードを封筒にしまう。翌週の白紙テストで採点し、封筒を開ける",
+   "voice": "Kore"
+  },
+  {
+   "name": "講師（動画の中）",
+   "role": "第4章でタクヤが見る解説動画の講師。架空の人物で、シリーズの絵柄のまま描く。実在の配信者に似せない",
+   "voice": "なし（字幕のみ）"
+  }
+ ],
+ "common_prop": "先輩が配る同じ4ページの読み物『深海の生き物』（覚えるポイント30個）、予測カード4枚と封筒、白紙のA4",
+ "story_numbers_rule": "物語の点数は「○/30」、研究の数字は「割合（%）」で表記し、同じ画面に混ぜない",
+ "recurring_visuals": [
+  {
+   "item": "白紙のA4",
+   "rule": "導入の4席の引きではミホの机にだけある。第2章で日付入りの「月」「水」「木」の3枚に増え、第4章でタクヤに1枚渡る。終盤の最後の引きで4つの机すべてに1枚ずつ"
+  },
+  {
+   "item": "予測カードと封筒",
+   "rule": "導入で4人が書き、先輩が封をする（数字は見せない）。終盤で開封し、リョウ16／アキラ15／タクヤ15／ミホ14。ミホは自分のカードを白紙の束にクリップで留める"
+  },
+  {
+   "item": "リョウの3色マーカーとまとめノート",
+   "rule": "第1章でノートの右上に正の字が増える（本数は数えられないようにぼかす）。終盤でノートを閉じ、表紙と1ページ目のあいだに白紙をはさむ"
+  },
+  {
+   "item": "アキラの単語カード30枚と輪ゴム",
+   "rule": "第3章で輪ゴム2重にして引き出しの奥へ。いちばん上は「チョウチンアンコウの、光る部分」。終盤で輪ゴムを外し「月」「水」「金」の3束に分ける"
+  },
+  {
+   "item": "タクヤのタブレット",
+   "rule": "第4章で一時停止した講師の顔。木曜は画面を伏せる。終盤で一時停止画面の横に白紙を置く"
+  },
+  {
+   "item": "止まったペン",
+   "rule": "導入冒頭と第1章ラストでリョウの手元。終盤シーン1でミホの肩越しに同じ瞬間を見せる"
+  }
+ ],
+ "sources": [
+  "Roediger, H. L., III, & Karpicke, J. D. (2006), Psychological Science, 17(3), 249-255",
+  "Karpicke, J. D., Butler, A. C., & Roediger, H. L., III. (2009), Memory, 17(4), 471-479",
+  "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013), Psychological Science in the Public Interest, 14(1), 4-58",
+  "Karpicke, J. D., & Roediger, H. L., III. (2008), Science, 319(5865), 966-968",
+  "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013), Psychonomic Bulletin & Review, 20(6), 1350-1356",
+  "Kornell, N. (2009), Applied Cognitive Psychology, 23(9), 1297-1317"
+ ],
+ "data_cautions": [
+  "Roediger 2006は実験2の数値のみ（実験1の数値は混ぜない）。「崩壊」とは描かない。自信度は数値を出さない",
+  "Karpicke 2009はアンケート調査。成績の比較として描かない",
+  "Dunloskyの「低」は効果ゼロではなく、他と比べて役に立ちにくいという評価",
+  "Karpicke & Roediger 2008は参加者数を表示しない。単語ペアの実験であることを画面にも残す",
+  "Carpenter 2013は人数・点数・時間を表示しない。「差がなかった」まで。記憶が下がるようには描かない",
+  "Kornell 2009は人数・点数を表示しない。90%と72%は人数ではなく参加者の割合",
+  "成功確率に見える円グラフは使わない。帯から対象部分だけを広げる図で母数の切り替えを見せる"
+ ],
+ "stats": {
+  "tts_chars_intro": 343,
+  "tts_chars_main": 5412,
+  "tts_chars_total": 5755,
+  "display_chars_total": 5083,
+  "count_rule": "朗読本文のみ。空白と<short pause>は除く。講師の字幕のみの台詞は含めない",
+  "cuts": 43,
+  "lines": 260,
+  "subtitle_only_lines": 2
+ },
+ "flow": [
+  {
+   "type": "section",
+   "section_id": "s0"
+  },
+  {
+   "type": "insert_common_op",
+   "duration_sec": 8.0
+  },
+  {
+   "type": "section",
+   "section_id": "s1"
+  },
+  {
+   "type": "section",
+   "section_id": "s2"
+  },
+  {
+   "type": "section",
+   "section_id": "s3"
+  },
+  {
+   "type": "section",
+   "section_id": "s4"
+  },
+  {
+   "type": "section",
+   "section_id": "s5"
+  },
+  {
+   "type": "silence",
+   "duration_sec": 2.5,
+   "note": "最後の問いかけ後の余韻。台詞・ナレーションなし。リョウの机の白紙（1行目が書きはじめられている）の寄りを保持"
+  },
+  {
+   "type": "insert_common_ed",
+   "duration_sec": 22.3,
+   "note": "締めナレーション音声入り。本編側に締めフレーズは入れない"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "s0",
+   "title": "導入（OP前）",
+   "turning_point": null,
+   "cuts": [
+    {
+     "cut_id": "s0_c01",
+     "title": "シーン1｜0〜15秒　止まったペン｜翌週金曜 16:00／教室。4人の机に白紙が1枚ずつ。先輩が時計を見る",
+     "shot": "classroom_test",
+     "scene": 1,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "白紙に向かう4本のペン。リョウの手元へ寄る",
+       "at_line": "s0_c01_l02"
+      },
+      {
+       "text": "リョウのペン先が、紙の上で止まっている。奥のピントが合うと、隣のミホのペンだけが、止まらずに動いている",
+       "at_line": "s0_c01_l04"
+      },
+      {
+       "text": "画面がざっと巻き戻る。白紙が消え、読み物と3色マーカーが机に戻る",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c01_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "はい、始め。",
+       "tts_text": "はい、始め。",
+       "audio_ref": "S01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "はい、始め"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l02",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "読んだ。何回も読んだ。マーカーも3色で引いた。",
+       "tts_text": "読んだ。なんかいも読んだ。マーカーも、さんしょくで引いた。",
+       "audio_ref": "S02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読んだ",
+          "何回も読んだ"
+         ]
+        },
+        {
+         "lines": [
+          "マーカーも3色で引いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l03",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "なのに、出てこない。",
+       "tts_text": "なのに、出てこない。",
+       "audio_ref": "S02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なのに、出てこない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1週間前。この2人の順位は逆だった。",
+       "tts_text": "いっしゅうかんまえ。このふたりの順位は、逆だった。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1週間前",
+          "この2人の順位は逆だった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c02",
+     "title": "シーン2｜15〜30秒　直後なら、読み返した人が勝つ｜Day0 金曜 16:00／4席の引き構図。先輩が4人に同じ読み物を配る",
+     "shot": "four_seat_wide",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "『深海の生き物』　覚えるポイント 30個",
+       "show_with_line": "s0_c01_l04",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "早回し：リョウは4周読んでマーカー。ミホは1回読んで裏返し、白紙に書く。アキラはカード、タクヤはタブレット",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c02_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "30分。やり方は自由。終わったら小テスト。",
+       "tts_text": "さんじゅっぷん。やり方は自由。終わったら、しょうテスト。",
+       "audio_ref": "D01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "30分",
+          "やり方は自由"
+         ]
+        },
+        {
+         "lines": [
+          "終わったら小テスト"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l02",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "それと、来週の金曜にもう一回。今度は白紙で。",
+       "tts_text": "それと、来週の金曜に、もういっかい。今度は、白紙で。",
+       "audio_ref": "D01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それと、来週の金曜にもう一回",
+          "今度は白紙で"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c03",
+     "title": "16:35／小テストの結果を、先輩がホワイトボードに順位だけ書く",
+     "shot": "classroom_medium",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "小テストの順位　1位 リョウ　…　4位 ミホ",
+       "show_with_line": "s0_c02_l02",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s0_c03_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホ、読むの1回で閉じてたもんな。",
+       "tts_text": "ミホ、読むの、いっかいで閉じてたもんな。",
+       "audio_ref": "D01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、読むの1回で閉じてたもんな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "直後のテストなら、読み返した人が勝つ。実験でもそのとおりだった。",
+       "tts_text": "直後のテストなら、読み返した人が勝つ。実験でも、そのとおりだった。",
+       "audio_ref": "N1-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "直後のテストなら、読み返した人が勝つ",
+          "実験でもそのとおりだった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c04",
+     "title": "図解：濃紺パネル。棒を2本だけ置く",
+     "shot": "diagram_panel",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "大学生180名／約260語の文章",
+       "show_with_line": "s0_c03_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "5分後に思い出せた割合",
+       "show_with_line": "s0_c03_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "読む×4回：83%　／　読む1回＋思い出す×3回：71%",
+       "show_with_line": "s0_c03_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Roediger & Karpicke (2006), Psychological Science",
+       "show_with_line": "s0_c03_l02",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s0_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "すぐあとのテストには、何回も読むほうが強い。",
+       "tts_text": "すぐあとのテストには、なんかいも読むほうが強い。",
+       "audio_ref": "N1-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "すぐあとのテストには",
+          "何回も読むほうが強い"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c04_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウのやり方は、まちがっていなかった。少なくとも、この日は。",
+       "tts_text": "リョウのやり方は、まちがっていなかった。<short pause> 少なくとも、この日は。",
+       "audio_ref": "N1-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウのやり方は",
+          "まちがっていなかった"
+         ]
+        },
+        {
+         "lines": [
+          "少なくとも、この日は"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c05",
+     "title": "シーン3｜30〜60秒　封筒",
+     "shot": "classroom_medium",
+     "scene": 3,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "先輩が、名刺くらいの白いカードを4枚配る",
+       "at_line": "s0_c05_l01"
+      },
+      {
+       "text": "4人が書く。リョウは迷わず。アキラは勢いよく。タクヤは帽子のつばを引いてから。ミホは少し考えてから。数字は見せない",
+       "at_line": "s0_c05_l03"
+      },
+      {
+       "text": "先輩、4枚を封筒に入れて封をする",
+       "at_line": "s0_c05_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c05_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "最後に一つ。1週間後、30個のうち、いくつ書けると思う？",
+       "tts_text": "最後に、ひとつ。いっしゅうかんご、さんじゅっこのうち、いくつ書けると思うかな？",
+       "audio_ref": "S03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最後に一つ"
+         ]
+        },
+        {
+         "lines": [
+          "1週間後、30個のうち",
+          "いくつ書けると思う？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c05_l02",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "数字だけ書いて。",
+       "tts_text": "数字だけ、書いて。",
+       "audio_ref": "S03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "数字だけ書いて"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c05_l03",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "これは、来週開けるね。",
+       "tts_text": "これは、来週、開けるね。",
+       "audio_ref": "S03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これは、来週開けるね"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c06",
+     "title": "4席の引き構図",
+     "shot": "four_seat_wide",
+     "scene": 3,
+     "changed_from_prev": "机の上に、リョウの3色ノート、アキラの単語カード、タクヤのタブレット、ミホの白紙。先輩の机に、封をした封筒",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "封筒の寄り → 新OP（8.0秒）",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ読み物。同じ30分。",
+       "tts_text": "同じ読み物。同じ、さんじゅっぷん。",
+       "audio_ref": "N1-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ読み物",
+          "同じ30分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c06_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1週間後、1位と最下位が入れかわる。",
+       "tts_text": "いっしゅうかんご、いちいと、さいかいが入れかわる。",
+       "audio_ref": "N1-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1週間後、1位と最下位が入れかわる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c06_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "何が起きたのか。",
+       "tts_text": "なにが起きたのか。",
+       "audio_ref": "N1-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "何が起きたのか"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s1",
+   "title": "第1章 リョウ「3色のマーカー」",
+   "turning_point": "リョウが「閉じて確かめる」機会を、自分で手放す",
+   "cuts": [
+    {
+     "cut_id": "s1_c01",
+     "title": "シーン1｜金曜、30分で4周｜Day0 金曜 16:00／リョウの机の寄り",
+     "shot": "character_close",
+     "scene": 1,
+     "changed_from_prev": "OP明け。4席の引きから、リョウの机へ寄る。読み物『深海の生き物』4ページと、青・赤・黄の3本のマーカー",
+     "screen_text": [],
+     "inserts": [
+      {
+       "text": "時計 16:30。先輩「はい、小テスト」",
+       "at_line": "s1_c01_l06"
+      }
+     ],
+     "direction": [
+      {
+       "text": "マーカーのキャップが3つ、机に並ぶ。ページが少しずつ色で埋まっていく",
+       "at_line": "s1_c01_l04"
+      },
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる。小さく、うなずくだけ",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c01_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "先週の金曜。30分、やり方は自由。",
+       "tts_text": "先週の金曜。さんじゅっぷん、やり方は自由。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先週の金曜",
+          "30分、やり方は自由"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウはまず、一周読んだ。",
+       "tts_text": "リョウはまず、いっしゅう読んだ。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウはまず、一周読んだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l03",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "用語は青。数字は赤。大事なところは黄色。",
+       "tts_text": "用語は、青。数字は、赤。大事なところは、黄色。",
+       "audio_ref": "S04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "用語は青",
+          "数字は赤"
+         ]
+        },
+        {
+         "lines": [
+          "大事なところは黄色"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "二周目で線を引き、三周目で確かめる。四周目には、もう目が止まらない。",
+       "tts_text": "にしゅうめで線を引き、さんしゅうめで確かめる。よんしゅうめには、もう目が止まらない。",
+       "audio_ref": "N2-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "二周目で線を引き、三周目で確かめる",
+          "四周目には、もう目が止まらない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l05",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "スラスラ読める。ひっかかるところが、ひとつもない。",
+       "tts_text": "スラスラ読める。ひっかかるところが、ひとつもない。",
+       "audio_ref": "S05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スラスラ読める",
+          "ひっかかるところが、ひとつもない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "直後の小テスト。リョウは1位だった。",
+       "tts_text": "直後の、しょうテスト。リョウは、いちいだった。",
+       "audio_ref": "N2-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "直後の小テスト",
+          "リョウは1位だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l07",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "さすがリョウ。",
+       "tts_text": "さすが、リョウ。",
+       "audio_ref": "S06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "さすがリョウ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c02",
+     "title": "シーン2｜金曜の夜、まとめノート｜金曜 21:00／リョウの部屋。新しいノートと定規",
+     "shot": "room_night",
+     "scene": 2,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ノートの右上に、正の字。読み返すたびに1本ずつ増える",
+       "at_line": "s1_c02_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "その夜。リョウは新しいノートを開いた。",
+       "tts_text": "その夜。リョウは、新しいノートを開いた。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その夜",
+          "リョウは新しいノートを開いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読み物の4ページを1ページにまとめる。見出しをつけ、矢印でつなぐ。色は3色のまま。",
+       "tts_text": "読み物のよんページを、いちページにまとめる。見出しをつけ、矢印でつなぐ。色は、さんしょくのまま。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読み物の4ページを1ページにまとめる",
+          "見出しをつけ、矢印でつなぐ"
+         ]
+        },
+        {
+         "lines": [
+          "色は3色のまま"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l03",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "これで、来週の前に見返すのは1ページで済む。",
+       "tts_text": "これで、来週の前に見返すのは、いちページで済む。",
+       "audio_ref": "S07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これで",
+          "来週の前に見返すのは1ページで済む"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読み返すたび、右上に正の字が1本ずつ増える。",
+       "tts_text": "読み返すたび、右上に、せいのじが、いっぽんずつ増える。",
+       "audio_ref": "N2-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読み返すたび",
+          "右上に正の字が1本ずつ増える"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読み返すほど速くなる。速くなるほど自信がつく。",
+       "tts_text": "読み返すほど速くなる。速くなるほど、自信がつく。",
+       "audio_ref": "N2-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読み返すほど速くなる",
+          "速くなるほど自信がつく"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c03",
+     "title": "シーン3｜土曜、ミホのひとこと｜土曜 14:00／図書館の自習スペース。リョウの隣の席に、たまたまミホ",
+     "shot": "library",
+     "scene": 3,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ミホの机には、読み物が裏返しで1枚。その上に白紙",
+       "at_line": "s1_c03_l01"
+      },
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる",
+       "at_line": "s1_c03_l04"
+      },
+      {
+       "text": "ミホ、自分の白紙に戻る。ペンが動きはじめる。リョウはノートを開いたまま、正の字にもう1本",
+       "at_line": "s1_c03_l06"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c03_l01",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "きれいなノートだね。",
+       "tts_text": "きれいなノートだね。",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "きれいなノートだね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "ありがとう。もう三回清書した。",
+       "tts_text": "ありがとう。もう、さんかい、せいしょした。",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ありがとう",
+          "もう三回清書した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "それ、閉じても書ける？",
+       "tts_text": "それ、閉じても、書けるの？",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それ、閉じても書ける？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "読めばわかるから。閉じる必要がない。",
+       "tts_text": "読めばわかるから。閉じる必要がない。",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読めばわかるから",
+          "閉じる必要がない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l05",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "そっか。",
+       "tts_text": "そっか。",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そっか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ノートは、その日も閉じられなかった。",
+       "tts_text": "ノートは、その日も閉じられなかった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ノートは、その日も閉じられなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "きれいになっていくのは、ノートのほうだった。",
+       "tts_text": "きれいになっていくのは、ノートのほうだった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "きれいになっていくのは",
+          "ノートのほうだった"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "リョウが「閉じて確かめる」機会を、自分で手放す",
+     "turning_point_beats": "台詞 ミホ「それ、閉じても書ける？」→ リョウ「読めばわかるから、閉じる必要がない」→ 結果：ノートは閉じられないまま、正の字だけが増える"
+    },
+    {
+     "cut_id": "s1_c04",
+     "title": "シーン4｜同じことを、実験でやった人たちがいる（Roediger & Karpicke 2006）｜図解：濃紺パネル。白紙の枠に、ナレに合わせて1つずつ置く",
+     "shot": "diagram_panel",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "大学生180名／約260語の文章／5分×4セット",
+       "show_with_line": "s1_c04_l01",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "「読む×4」／「読む×3＋思い出す×1」／「読む×1＋思い出す×3」",
+       "show_with_line": "s1_c04_l04",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "5分後に思い出せた割合　83%／78%／71%",
+       "show_with_line": "s1_c04_l05",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "1週間後に思い出せた割合　40%／56%／61%",
+       "show_with_line": "s1_c04_l07",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "文章を見た回数（平均）　読む×4：14.2回／読む×1＋思い出す×3：3.4回",
+       "show_with_line": "s1_c04_l09",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "直後の自信がいちばん高かった　→「読むだけ」",
+       "show_with_line": "s1_c04_l12",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Roediger & Karpicke (2006), Psychological Science",
+       "show_with_line": "s1_c04_l12",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "棒が1本ずつ立つ",
+       "at_line": "s1_c04_l06"
+      },
+      {
+       "text": "3本の棒の上に、1週間後の棒を重ねる。順番が入れかわる",
+       "at_line": "s1_c04_l08"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "大学生180人が、260語ほどの短い文章を5分ずつ4回勉強した。",
+       "tts_text": "大学生、ひゃくはちじゅうにんが、にひゃくろくじゅうごほどの短い文章を、ごふんずつ、よんかい勉強した。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "大学生180人が",
+          "260語ほどの短い文章を"
+         ]
+        },
+        {
+         "lines": [
+          "5分ずつ4回勉強した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "あるグループは4回とも読む。",
+       "tts_text": "あるグループは、よんかいとも読む。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あるグループは4回とも読む"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "別のグループは1回だけ読み、あとの3回は伏せて思い出す。",
+       "tts_text": "別のグループは、いっかいだけ読み、あとのさんかいは、ふせて思い出す。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "別のグループは1回だけ読み",
+          "あとの3回は伏せて思い出す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3回読んで、最後の1回だけ思い出すグループもいた。",
+       "tts_text": "さんかい読んで、最後のいっかいだけ思い出すグループもいた。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3回読んで",
+          "最後の1回だけ思い出すグループもいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "5分後のテスト。1位は4回とも読んだグループだった。",
+       "tts_text": "ごふんごのテスト。いちいは、よんかいとも読んだグループだった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "5分後のテスト",
+          "1位は4回とも読んだグループだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウの小テストと同じだ。",
+       "tts_text": "リョウの、しょうテストと同じだ。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウの小テストと同じだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1週間後、同じテストをもう一度。",
+       "tts_text": "いっしゅうかんご、同じテストを、もういちど。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1週間後、同じテストをもう一度"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1位だった「読むだけ」が最下位に。最下位だった「思い出す」が1位に入れかわった。",
+       "tts_text": "いちいだった「読むだけ」が、さいかいに。さいかいだった「思い出す」が、いちいに入れかわった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1位だった「読むだけ」が",
+          "最下位に"
+         ]
+        },
+        {
+         "lines": [
+          "最下位だった「思い出す」が",
+          "1位に入れかわった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l09",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "文章を見た回数も数えてあった。",
+       "tts_text": "文章を見た回数も、数えてあった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "文章を見た回数も数えてあった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l10",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "たくさん読んだほうが、1週間後には書けなかった。",
+       "tts_text": "たくさん読んだほうが、いっしゅうかんごには、書けなかった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "たくさん読んだほうが",
+          "1週間後には書けなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l11",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "勉強の直後に、どれくらい覚えていられそうかも聞いている。",
+       "tts_text": "勉強の直後に、どれくらい覚えていられそうかも、聞いている。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "勉強の直後に、どれくらい",
+          "覚えていられそうかも聞いている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l12",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "いちばん自信があったのは、「読むだけ」のグループだった。",
+       "tts_text": "いちばん自信があったのは、「読むだけ」のグループだった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん自信があったのは",
+          "「読むだけ」のグループだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l13",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "スラスラ読める感じは、覚えた証拠じゃない。読み慣れた証拠だ。",
+       "tts_text": "スラスラ読める感じは、覚えた証拠じゃない。読み慣れた証拠だ。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スラスラ読める感じは",
+          "覚えた証拠じゃない"
+         ]
+        },
+        {
+         "lines": [
+          "読み慣れた証拠だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c05",
+     "title": "シーン5｜リョウは、普通の人だった（Karpicke ら 2009）",
+     "shot": "classroom_medium",
+     "scene": 5,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s1_c05_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウが特別、読みすぎなのか。",
+       "tts_text": "リョウが特別、読みすぎなのか。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウが特別、読みすぎなのか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c05_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "別のアンケート調査がある。",
+       "tts_text": "別の、アンケート調査がある。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "別のアンケート調査がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c05_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "大学生177人に、ふだんの勉強法を思いつくだけ挙げてもらった。",
+       "tts_text": "大学生、ひゃくななじゅうななにんに、ふだんの勉強法を、思いつくだけ挙げてもらった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "大学生177人に",
+          "ふだんの勉強法を"
+         ]
+        },
+        {
+         "lines": [
+          "思いつくだけ挙げてもらった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c06",
+     "title": "図解：177名の帯。ナレに合わせて、該当する部分だけが横に広がる",
+     "shot": "diagram_panel",
+     "scene": 5,
+     "screen_text": [
+      {
+       "text": "大学生177名／ふだん使う勉強法（自由記述）",
+       "show_with_line": "s1_c05_l03",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "読み返す　84%（いちばんの方法：55%）",
+       "show_with_line": "s1_c06_l01",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "自分で思い出すテスト　11%（いちばんの方法：1%）",
+       "show_with_line": "s1_c06_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Karpicke, Butler & Roediger (2009), Memory",
+       "show_with_line": "s1_c06_l02",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s1_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「読み返す」を挙げた人は84%。いちばんの方法に挙げた人も55%いた。",
+       "tts_text": "「読み返す」を挙げた人は、はちじゅうよんパーセント。いちばんの方法に挙げた人も、ごじゅうごパーセントいた。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「読み返す」を挙げた人は84%",
+          "いちばんの方法に挙げた人も55%いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c06_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「自分で思い出してみる」は11%。いちばんに挙げたのは1%だった。",
+       "tts_text": "「自分で思い出してみる」は、じゅういちパーセント。いちばんに挙げたのは、いちパーセントだった。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「自分で思い出してみる」は11%",
+          "いちばんに挙げたのは1%だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c06_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "これは成績を比べた調査じゃない。何を使っているかを聞いただけだ。",
+       "tts_text": "これは、成績を比べた調査じゃない。なにを使っているかを、聞いただけだ。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これは成績を比べた調査じゃない",
+          "何を使っているかを聞いただけだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c06_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "それでも、偏り方ははっきりしている。",
+       "tts_text": "それでも、かたよりかたは、はっきりしている。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それでも、偏り方ははっきりしている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c06_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウは変わった人じゃない。いちばん多い人だ。",
+       "tts_text": "リョウは、変わった人じゃない。いちばん多い人だ。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウは変わった人じゃない",
+          "いちばん多い人だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c07",
+     "title": "シーン6｜10の勉強法、3段階（Dunlosky ら 2013）｜図解：白紙の表。「高」「中」「低」の3段だけが先に置かれ、勉強法の札をナレに合わせて1枚ずつ入れていく",
+     "shot": "diagram_panel",
+     "scene": 6,
+     "screen_text": [
+      {
+       "text": "高：練習テスト／分散学習",
+       "show_with_line": "s1_c07_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "低：再読／ハイライト／要約　ほか",
+       "show_with_line": "s1_c07_l03",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Dunlosky et al. (2013), Psychological Science in the Public Interest",
+       "show_with_line": "s1_c07_l03",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "リョウの机の寄り。3本のマーカーと、清書されたノート",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c07_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "たくさんの研究をまとめ、よくある10の勉強法を3段階で評価した論文がある。",
+       "tts_text": "たくさんの研究をまとめ、よくある、とおの勉強法を、さんだんかいで評価した論文がある。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "たくさんの研究をまとめ",
+          "よくある10の勉強法を"
+         ]
+        },
+        {
+         "lines": [
+          "3段階で評価した論文がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c07_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「高」に入ったのは2つ。練習テストと、日を空けてくり返すこと。",
+       "tts_text": "「こう」に入ったのは、ふたつ。練習テストと、ひをあけて、くり返すこと。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「高」に入ったのは2つ",
+          "練習テストと、日を空けてくり返すこと"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c07_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「低」の段に入ったのは、読み返す、線を引く、要約する。",
+       "tts_text": "「てい」の段に入ったのは、読み返す、線を引く、ようやくする。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「低」の段に入ったのは",
+          "読み返す、線を引く、要約する"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c07_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「低」は、効果ゼロという意味じゃない。ほかと比べると、役に立ちにくいという評価だ。",
+       "tts_text": "「てい」は、効果ゼロという意味じゃない。ほかと比べると、役に立ちにくい、という評価だ。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「低」は、効果ゼロという意味じゃない"
+         ]
+        },
+        {
+         "lines": [
+          "ほかと比べると",
+          "役に立ちにくいという評価だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c07_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウの3色マーカーと、きれいなまとめノート。",
+       "tts_text": "リョウの、さんしょくマーカーと、きれいなまとめノート。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウの3色マーカーと",
+          "きれいなまとめノート"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c07_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "いちばん時間をかけたところが、ちょうど「低」の段に並んでいた。",
+       "tts_text": "いちばん時間をかけたところが、ちょうど「てい」の段に並んでいた。",
+       "audio_ref": "N2-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん時間をかけたところが",
+          "ちょうど「低」の段に並んでいた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c08",
+     "title": "シーン7｜一瞬だけ、あの白紙へ｜翌週金曜 16:05／冒頭の白紙テストのカットへ一瞬戻る。リョウの手元",
+     "shot": "classroom_test",
+     "scene": 7,
+     "changed_from_prev": "机の上にノートはない。あるのは白紙1枚と、ペン1本だけ",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ペン先が、紙の上で止まっている",
+       "at_line": "s1_c08_l03"
+      },
+      {
+       "text": "カット：止まったペンの寄り → 暗転し、第2章へ",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c08_l01",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "青で引いた。赤で引いた。黄色で囲った。",
+       "tts_text": "青で引いた。赤で引いた。黄色で囲った。",
+       "audio_ref": "S08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "青で引いた",
+          "赤で引いた"
+         ]
+        },
+        {
+         "lines": [
+          "黄色で囲った"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l02",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "どのページの、どのへんにあったかまで、覚えてるのに。",
+       "tts_text": "どのページの、どのへんにあったかまで、覚えてるのに。",
+       "audio_ref": "S08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どのページの",
+          "どのへんにあったかまで、覚えてるのに"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読めた。でも、書けない。",
+       "tts_text": "読めた。<short pause> でも、書けない。",
+       "audio_ref": "N2-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読めた",
+          "でも、書けない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「読める」と「書ける」は、別の力だった。",
+       "tts_text": "「読める」と「書ける」は、別のちからだった。",
+       "audio_ref": "N2-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「読める」と「書ける」は",
+          "別の力だった"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s2",
+   "title": "第2章 ミホ「全部書けた月曜日」",
+   "turning_point": "ミホが「全部書けた＝終わり」に流されかけ、ルールに「外さない」を足す",
+   "cuts": [
+    {
+     "cut_id": "s2_c01",
+     "title": "シーン1｜金曜、読むのは1回｜Day0 金曜 16:00／4席の引き構図 → ミホの机へ寄る",
+     "shot": "four_seat_wide",
+     "scene": 1,
+     "changed_from_prev": "第1章の止まったペンから、1週間前の同じ教室へ。リョウの机には3色マーカー。ミホの机には、読み物と、先輩の机から取ってきた白紙が1枚",
+     "screen_text": [],
+     "inserts": [
+      {
+       "text": "時計 16:30。先輩「はい、小テスト」",
+       "at_line": "s2_c01_l07"
+      }
+     ],
+     "direction": [
+      {
+       "text": "ミホ、読み物を裏返して机の端へ。白紙を手前に引き寄せる",
+       "at_line": "s2_c01_l03"
+      },
+      {
+       "text": "ペンが動く。途中で止まる。また動く。白紙の半分も埋まらない",
+       "at_line": "s2_c01_l04"
+      },
+      {
+       "text": "ミホ、髪留めを押さえ直す",
+       "at_line": "s2_c01_l10"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c01_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ金曜。同じ30分。",
+       "tts_text": "同じ金曜。同じ、さんじゅっぷん。",
+       "audio_ref": "N3-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ金曜",
+          "同じ30分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ミホは読み物を一回だけ読み、裏返した。",
+       "tts_text": "ミホは読み物を、いっかいだけ読み、うらがえした。",
+       "audio_ref": "N3-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホは読み物を一回だけ読み、裏返した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l03",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "覚えてるのを、全部書く。",
+       "tts_text": "覚えてるのを、全部書く。",
+       "audio_ref": "S09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "覚えてるのを、全部書く"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "書けたのは、半分にも届かない。",
+       "tts_text": "書けたのは、半分にも届かない。",
+       "audio_ref": "N3-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "書けたのは、半分にも届かない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読み物を表に返し、書けなかったところにだけ印をつける。",
+       "tts_text": "読み物をおもてに返し、書けなかったところにだけ、しるしをつける。",
+       "audio_ref": "N3-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読み物を表に返し",
+          "書けなかったところにだけ印をつける"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "また裏返す。また書く。30分でそれを3回。",
+       "tts_text": "また、うらがえす。また書く。さんじゅっぷんで、それを、さんかい。",
+       "audio_ref": "N3-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "また裏返す",
+          "また書く"
+         ]
+        },
+        {
+         "lines": [
+          "30分でそれを3回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "直後の小テスト。ミホは最下位だった。",
+       "tts_text": "直後の、しょうテスト。ミホは、さいかいだった。",
+       "audio_ref": "N3-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "直後の小テスト",
+          "ミホは最下位だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l08",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホ、読むの1回で閉じてたもんな。",
+       "tts_text": "ミホ、読むの、いっかいで閉じてたもんな。",
+       "audio_ref": "D03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、読むの1回で閉じてたもんな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l09",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "もったいない。もう2周読めたのに。",
+       "tts_text": "もったいない。もう、にしゅう読めたのに。",
+       "audio_ref": "D03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "もったいない",
+          "もう2周読めたのに"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l10",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "今の点は、今の点。",
+       "tts_text": "今の点は、今の点。",
+       "audio_ref": "S10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今の点は、今の点"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l11",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ミホが見ていたのは、今日の点じゃない。来週の金曜だった。",
+       "tts_text": "ミホが見ていたのは、きょうの点じゃない。来週の金曜だった。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホが見ていたのは、今日の点じゃない",
+          "来週の金曜だった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c02",
+     "title": "シーン2｜ミホのルール｜金曜の夜／ミホの部屋。白紙の上に、ルールを2行だけ書く",
+     "shot": "room_night",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "ミホのメモ：読むのは、書けなかったところだけ",
+       "show_with_line": "s2_c02_l01",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "ミホのメモ：日を空けて、また白紙",
+       "show_with_line": "s2_c02_l01",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s2_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "その夜、ミホは白紙の上に、ルールを2行だけ書いた。",
+       "tts_text": "その夜、ミホは白紙の上に、ルールを、にぎょうだけ書いた。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その夜、ミホは白紙の上に",
+          "ルールを2行だけ書いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "書けなかったところだけ確かめて、日を空ける。",
+       "tts_text": "書けなかったところだけ確かめて、ひをあける。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "書けなかったところだけ確かめて",
+          "日を空ける"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c03",
+     "title": "シーン3｜月曜、30個ぜんぶ書けた｜月曜 12:40／教室。昼休み。ミホの机に、日付「月」と書いた白紙",
+     "shot": "classroom_medium",
+     "scene": 3,
+     "changed_from_prev": "4席のうち、ミホの机だけに白紙が増えている。アキラの机には何もない",
+     "screen_text": [
+      {
+       "text": "ミホのメモ：1回書けても、外さない",
+       "show_with_line": "s2_c03_l08",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ペンが止まらない。最後の1個を書いて、ペンを置く",
+       "at_line": "s2_c03_l02"
+      },
+      {
+       "text": "アキラが通りかかる。パンをくわえている",
+       "at_line": "s2_c03_l04"
+      },
+      {
+       "text": "ミホのペンが、一瞬止まる",
+       "at_line": "s2_c03_l06"
+      },
+      {
+       "text": "ミホ、髪留めを押さえ直す。白紙の余白に、3行目を書き足す",
+       "at_line": "s2_c03_l08"
+      },
+      {
+       "text": "ミホ、書けた30個を、そのまま次の白紙リストに写す。1個も消さない",
+       "at_line": "s2_c03_l09"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c03_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "月曜の昼休み。ミホは金曜以来の白紙を広げた。",
+       "tts_text": "月曜の昼休み。ミホは、金曜以来の白紙を広げた。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月曜の昼休み",
+          "ミホは金曜以来の白紙を広げた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l02",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "30個。ぜんぶ、ある。",
+       "tts_text": "さんじゅっこ。ぜんぶ、ある。",
+       "audio_ref": "S11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "30個",
+          "ぜんぶ、ある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "週明け最初の白紙で、30個ぜんぶ書けた。",
+       "tts_text": "週明け最初の白紙で、さんじゅっこ、ぜんぶ書けた。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "週明け最初の白紙で",
+          "30個ぜんぶ書けた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "お、全部書けてんじゃん。",
+       "tts_text": "お、全部書けてんじゃん。",
+       "audio_ref": "S12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "お、全部書けてんじゃん"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l05",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "全部書けたなら、もう終わりでいいじゃん。俺なんか土曜で終わってるし。",
+       "tts_text": "全部書けたなら、もう終わりでいいじゃん。俺なんか、土曜で終わってるし。",
+       "audio_ref": "S12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "全部書けたなら",
+          "もう終わりでいいじゃん"
+         ]
+        },
+        {
+         "lines": [
+          "俺なんか土曜で終わってるし"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l06",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "終わり。たしかに、そう見える。",
+       "tts_text": "終わり。<short pause> たしかに、そう見える。",
+       "audio_ref": "S13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "終わり",
+          "たしかに、そう見える"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ミホのルールに、まだ「やめどき」は書いていなかった。",
+       "tts_text": "ミホのルールに、まだ「やめどき」は、書いていなかった。",
+       "audio_ref": "N3-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホのルールに",
+          "まだ「やめどき」は書いていなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l08",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "1回書けた、は、覚えた、じゃない。",
+       "tts_text": "いっかい書けた、は、<short pause> 覚えた、じゃない。",
+       "audio_ref": "D04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1回書けた、は、覚えた、じゃない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l09",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "真面目だなあ。",
+       "tts_text": "まじめだなあ。",
+       "audio_ref": "D04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "真面目だなあ"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "ミホが「全部書けた＝終わり」に流されかけ、ルールに「外さない」を足す",
+     "turning_point_beats": "台詞 アキラ「全部書けたなら、もう終わりでいいじゃん」→ ミホのペンが一瞬止まる → 結果：30個をそのまま次のリストに残し、ルールが3行になる"
+    },
+    {
+     "cut_id": "s2_c04",
+     "title": "シーン4｜1回正解した単語の、その後（Karpicke & Roediger 2008）｜図解：濃紺パネル。白紙の枠に、ナレに合わせて1つずつ置く",
+     "shot": "diagram_panel",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "大学生／スワヒリ語と英語の単語ペア　40組",
+       "show_with_line": "s2_c04_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "例：mashua ― boat",
+       "show_with_line": "s2_c04_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "1回正解した単語だけを取り出す",
+       "show_with_line": "s2_c04_l04",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "1週間後の正答率",
+       "show_with_line": "s2_c04_l11",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "もう見るだけ：36%／両方やめる：33%／テストを続ける：約80%",
+       "show_with_line": "s2_c04_l11",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Karpicke & Roediger (2008), Science",
+       "show_with_line": "s2_c04_l11",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "40組の帯の中から、「1回正解した単語」の部分だけが横いっぱいに広がる",
+       "at_line": "s2_c04_l05"
+      },
+      {
+       "text": "帯の先が3本に分かれる",
+       "at_line": "s2_c04_l08"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "このアキラの一言と、ほぼ同じ分かれ道を作った実験がある。",
+       "tts_text": "このアキラのひとことと、ほぼ同じ分かれ道を作った実験がある。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "このアキラの一言と",
+          "ほぼ同じ分かれ道を作った実験がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "大学生が、スワヒリ語と英語の単語ペアを40組覚えた。",
+       "tts_text": "大学生が、スワヒリ語と英語の、単語のペアを、よんじゅっくみ覚えた。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "大学生が、スワヒリ語と",
+          "英語の単語ペアを40組覚えた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "覚えては思い出す作業を、何回かくり返す。",
+       "tts_text": "覚えては思い出す作業を、なんかいか、くり返す。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "覚えては思い出す作業を",
+          "何回かくり返す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ポイントは、1回でも正解した単語をどう扱うか。",
+       "tts_text": "ポイントは、いっかいでも正解した単語を、どう扱うか。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ポイントは",
+          "1回でも正解した単語をどう扱うか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "あるグループは、正解した単語をもう見るだけにして、テストから外した。",
+       "tts_text": "あるグループは、正解した単語を、もう見るだけにして、テストからはずした。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あるグループは",
+          "正解した単語をもう見るだけにして"
+         ]
+        },
+        {
+         "lines": [
+          "テストから外した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "別のグループは、正解したあともテストを続けた。",
+       "tts_text": "別のグループは、正解したあとも、テストを続けた。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "別のグループは",
+          "正解したあともテストを続けた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "見るのもテストも、両方やめたグループもいた。",
+       "tts_text": "見るのもテストも、両方やめたグループもいた。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見るのもテストも",
+          "両方やめたグループもいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1週間後の最終テスト。",
+       "tts_text": "いっしゅうかんごの、最終テスト。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1週間後の最終テスト"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l09",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "見るだけにしたグループは36%。",
+       "tts_text": "見るだけにしたグループは、さんじゅうろくパーセント。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見るだけにしたグループは36%"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l10",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "両方やめたグループは33%。",
+       "tts_text": "両方やめたグループは、さんじゅうさんパーセント。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "両方やめたグループは33%"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l11",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "テストを続けたグループは、約80%だった。",
+       "tts_text": "テストを続けたグループは、やく、はちじゅっパーセントだった。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "テストを続けたグループは",
+          "約80%だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l12",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "見るだけにしたグループと、両方やめたグループには、ほとんど差がない。",
+       "tts_text": "見るだけにしたグループと、両方やめたグループには、ほとんど差がない。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見るだけにしたグループと",
+          "両方やめたグループには"
+         ]
+        },
+        {
+         "lines": [
+          "ほとんど差がない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l13",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "この実験では、1回正解したあとに「見るだけ」をくり返しても、やめたのとほぼ同じだった。",
+       "tts_text": "この実験では、いっかい正解したあとに「見るだけ」をくり返しても、やめたのと、ほぼ同じだった。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "この実験では",
+          "1回正解したあとに"
+         ]
+        },
+        {
+         "lines": [
+          "「見るだけ」をくり返しても",
+          "やめたのとほぼ同じだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l14",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "差がついたのは、思い出すのを続けたかどうか。",
+       "tts_text": "差がついたのは、思い出すのを、続けたかどうか。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "差がついたのは",
+          "思い出すのを続けたかどうか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l15",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "これは単語ペアの実験で、ミホの読み物とは覚えるものがちがう。",
+       "tts_text": "これは、単語のペアの実験で、ミホの読み物とは、覚えるものがちがう。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これは単語ペアの実験で",
+          "ミホの読み物とは覚えるものがちがう"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l16",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "それでも、アキラの「もう終わりでいいじゃん」は、ちょうどこの分かれ道に立っていた。",
+       "tts_text": "それでも、アキラの「もう終わりでいいじゃん」は、ちょうど、この分かれ道に立っていた。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それでも",
+          "アキラの「もう終わりでいいじゃん」は"
+         ]
+        },
+        {
+         "lines": [
+          "ちょうどこの分かれ道に立っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l17",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1回書けた日はゴールじゃない。続けるかどうかの分かれ道だ。",
+       "tts_text": "いっかい書けたひは、ゴールじゃない。続けるかどうかの、分かれ道だ。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1回書けた日はゴールじゃない",
+          "続けるかどうかの分かれ道だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c05",
+     "title": "シーン5｜水曜、木曜｜水曜 21:00／ミホの部屋。白紙に日付「水」",
+     "shot": "room_night",
+     "scene": 5,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ミホ、出てこなかった2つに小さく印をつける",
+       "at_line": "s2_c05_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c05_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "水曜。ミホはまた白紙を1枚広げた。",
+       "tts_text": "水曜。ミホはまた、白紙を、いちまい広げた。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "水曜",
+          "ミホはまた白紙を1枚広げた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "月曜に書けた30個のうち、2つ出てこなかった。",
+       "tts_text": "月曜に書けた、さんじゅっこのうち、ふたつ、出てこなかった。",
+       "audio_ref": "N3-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月曜に書けた30個のうち",
+          "2つ出てこなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l03",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "外してたら、気づかなかった。",
+       "tts_text": "はずしてたら、気づかなかった。",
+       "audio_ref": "S14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "外してたら、気づかなかった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c06",
+     "title": "木曜 21:00／白紙に日付「木」",
+     "shot": "room_night",
+     "scene": 5,
+     "changed_from_prev": "ミホの机に、日付入りの白紙が3枚。メモのルールは3行",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "「月」「水」「木」の3枚が、机の上で重なる",
+       "at_line": "s2_c06_l02"
+      },
+      {
+       "text": "ミホ、白紙の束をクリップで留めて、電気を消す",
+       "at_line": "cut_end"
+      },
+      {
+       "text": "カット：暗い部屋。机の上の白紙の束 → 第3章へ",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "木曜。もう1枚。",
+       "tts_text": "木曜。もう、いちまい。",
+       "audio_ref": "N3-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "木曜",
+          "もう1枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "日付の入った白紙が3枚。",
+       "tts_text": "日付の入った白紙が、さんまい。",
+       "audio_ref": "N3-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "日付の入った白紙が3枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "これで勝てるのかどうか、ミホにもまだわからない。",
+       "tts_text": "これで勝てるのかどうか、ミホにも、まだわからない。",
+       "audio_ref": "N3-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これで勝てるのかどうか",
+          "ミホにもまだわからない"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s3",
+   "title": "第3章 アキラ「土曜日の10時間」",
+   "turning_point": "アキラが「やり切った」から「もう触らない」に切りかえる",
+   "cuts": [
+    {
+     "cut_id": "s3_c01",
+     "title": "シーン1｜金曜、カードの束｜Day0 金曜 16:00／4席の引き構図 → アキラの机へ寄る",
+     "shot": "four_seat_wide",
+     "scene": 1,
+     "changed_from_prev": "第2章の暗い部屋から、1週間前の教室へ。リョウの3色マーカー、ミホの白紙。アキラの机には、白い単語カードの束と輪ゴム",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c01_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ金曜。アキラは30分でカードを作りはじめた。",
+       "tts_text": "同じ金曜。アキラは、さんじゅっぷんで、カードを作りはじめた。",
+       "audio_ref": "N4-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ金曜",
+          "アキラは30分でカードを作りはじめた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "表に問題。裏に答え。30個だから、30枚。",
+       "tts_text": "おもてに問題。うらに答え。さんじゅっこだから、さんじゅうまい。",
+       "audio_ref": "S15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "表に問題",
+          "裏に答え"
+         ]
+        },
+        {
+         "lines": [
+          "30個だから、30枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "30分でできたのは12枚。",
+       "tts_text": "さんじゅっぷんで、できたのは、じゅうにまい。",
+       "audio_ref": "N4-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "30分でできたのは12枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "残りは、土曜にまとめてやる。一気にやったほうが、気持ちいいんで。",
+       "tts_text": "残りは、土曜に、まとめてやる。いっきにやったほうが、気持ちいいんで。",
+       "audio_ref": "S16",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "残りは、土曜にまとめてやる",
+          "一気にやったほうが、気持ちいいんで"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c02",
+     "title": "シーン2｜土曜、朝9時｜土曜 9:00／アキラの家の台所のテーブル。カード30枚、麦茶のペットボトル、タイマー",
+     "shot": "kitchen",
+     "scene": 2,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "アキラ、鉢巻の結び目を締め直す",
+       "at_line": "s3_c02_l02"
+      },
+      {
+       "text": "裏を見る。「あー、それだ」と、カードを束の下へ",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "土曜の朝、9時。",
+       "tts_text": "土曜の朝、くじ。",
+       "audio_ref": "N4-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "土曜の朝、9時"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "よし。今日で終わらせる。",
+       "tts_text": "よし。きょうで終わらせる。",
+       "audio_ref": "S17",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よし",
+          "今日で終わらせる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "残りの18枚を書き上げて、30枚。",
+       "tts_text": "残りの、じゅうはちまいを書き上げて、さんじゅうまい。",
+       "audio_ref": "N4-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "残りの18枚を書き上げて、30枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "めくる。答える。裏を見る。",
+       "tts_text": "めくる。答える。裏を見る。",
+       "audio_ref": "N4-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "めくる",
+          "答える"
+         ]
+        },
+        {
+         "lines": [
+          "裏を見る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "まちがえたカードは、束のいちばん下へ。",
+       "tts_text": "まちがえたカードは、たばの、いちばん下へ。",
+       "audio_ref": "N4-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まちがえたカードは、束のいちばん下へ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l06",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "「チョウチンアンコウの、光る部分」。えーっと。",
+       "tts_text": "チョウチンアンコウの、光る部分。<short pause> えーっと。",
+       "audio_ref": "S18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「チョウチンアンコウの、光る部分」",
+          "えーっと"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c03",
+     "title": "シーン3｜昼を抜いて、回し続ける｜土曜 13:00／テーブルの上の麦茶が減っている。昼ごはんの皿は手つかず",
+     "shot": "kitchen",
+     "scene": 3,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "カードをめくる手が、どんどん速くなる",
+       "at_line": "s3_c03_l06"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c03_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "昼も抜いた。",
+       "tts_text": "昼も抜いた。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "昼も抜いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "30枚を回しきると、すぐ最初から。",
+       "tts_text": "さんじゅうまいを回しきると、すぐ最初から。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "30枚を回しきると、すぐ最初から"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "さっきまちがえたカードが、すぐに回ってくる。",
+       "tts_text": "さっきまちがえたカードが、すぐに回ってくる。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "さっきまちがえたカードが",
+          "すぐに回ってくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "今度は、答えがすぐ出てくる。",
+       "tts_text": "今度は、答えがすぐ出てくる。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今度は、答えがすぐ出てくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l05",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "来た来た来た。さっき見たやつ。",
+       "tts_text": "きたきたきた。さっき見たやつ。",
+       "audio_ref": "S19",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来た来た来た",
+          "さっき見たやつ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "めくる手が速くなる。まちがえる数が減っていく。",
+       "tts_text": "めくる手が速くなる。まちがえるかずが、減っていく。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "めくる手が速くなる",
+          "まちがえる数が減っていく"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l07",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "これだよ、これ。体に入ってくる感じ。",
+       "tts_text": "これだよ、これ。体に入ってくる感じ。",
+       "audio_ref": "S20",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これだよ、これ",
+          "体に入ってくる感じ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c04",
+     "title": "シーン4｜夕方、30枚連続｜土曜 18:30／窓の外は夕焼け。テーブルの上に、30枚が1つの山",
+     "shot": "kitchen",
+     "scene": 4,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "カードを1枚ずつめくるたびに、小さく「よし」。最後の1枚で、手が止まる",
+       "at_line": "s3_c04_l03"
+      },
+      {
+       "text": "アキラ、両手を突き上げる",
+       "at_line": "s3_c04_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "夕方の6時半。",
+       "tts_text": "夕方の、ろくじはん。",
+       "audio_ref": "N4-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "夕方の6時半"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最初の1枚から、最後の1枚まで。",
+       "tts_text": "最初のいちまいから、最後のいちまいまで。",
+       "audio_ref": "N4-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の1枚から、最後の1枚まで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "30枚。連続。全問正解。",
+       "tts_text": "さんじゅうまい。連続。全問正解。",
+       "audio_ref": "S21",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "30枚",
+          "連続"
+         ]
+        },
+        {
+         "lines": [
+          "全問正解"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "よし、完璧っす！",
+       "tts_text": "よし、完璧っす！",
+       "audio_ref": "S21",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よし、完璧っす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "朝の9時から、夕方の6時半まで。",
+       "tts_text": "朝のくじから、夕方のろくじはんまで。",
+       "audio_ref": "N4-08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "朝の9時から、夕方の6時半まで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "アキラの土曜日は、1枚の取りこぼしもなく終わった。",
+       "tts_text": "アキラの土曜日は、いちまいの取りこぼしもなく、終わった。",
+       "audio_ref": "N4-08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラの土曜日は",
+          "1枚の取りこぼしもなく終わった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "その手応えは、本物だった。",
+       "tts_text": "そのてごたえは、本物だった。",
+       "audio_ref": "N4-08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その手応えは、本物だった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c05",
+     "title": "シーン5｜先輩からのメッセージ｜土曜 18:40／アキラのスマホに通知",
+     "shot": "phone_insert",
+     "scene": 5,
+     "screen_text": [
+      {
+       "text": "スマホ　先輩：おつかれ。来週まで、どうするの？",
+       "show_with_line": "s3_c04_l07",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "スマホ　アキラ：もう全部入ってるんで、触らなくても余裕っす！",
+       "show_with_line": "s3_c05_l01",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "アキラ、親指で返信を打つ",
+       "at_line": "s3_c05_l02"
+      },
+      {
+       "text": "既読がつく。先輩からの返事は、スタンプが1つだけ",
+       "at_line": "s3_c05_l03"
+      },
+      {
+       "text": "アキラ、30枚を輪ゴムで2重に束ねる。机の引き出しを開けて、いちばん奥へ",
+       "at_line": "s3_c05_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c05_l01",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "どうするって。終わったんだから、終わりっす。",
+       "tts_text": "どうするって。終わったんだから、終わりっす。",
+       "audio_ref": "S22",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どうするって",
+          "終わったんだから、終わりっす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "もう全部入ってるんで、触らなくても余裕っす。",
+       "tts_text": "もう全部入ってるんで、さわらなくても、余裕っす。",
+       "audio_ref": "S23",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "もう全部入ってるんで",
+          "触らなくても余裕っす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "輪ゴムで2重に束ねて、引き出しの奥へ。",
+       "tts_text": "わゴムで、にじゅうに束ねて、引き出しの奥へ。",
+       "audio_ref": "N4-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "輪ゴムで2重に束ねて、引き出しの奥へ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "金曜まで、あと6日。",
+       "tts_text": "金曜まで、あと、むいか。",
+       "audio_ref": "N4-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "金曜まで、あと6日"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "アキラが「やり切った」から「もう触らない」に切りかえる",
+     "turning_point_beats": "台詞 先輩「来週まで、どうするの？」→ アキラ「触らなくても余裕っす」→ 結果：カードが輪ゴムで束ねられ、引き出しの奥へしまわれる"
+    },
+    {
+     "cut_id": "s3_c06",
+     "title": "シーン6｜日曜、空っぽの机｜日曜 10:00／河川敷。アキラがひとりでボールを蹴っている",
+     "shot": "riverside",
+     "scene": 6,
+     "changed_from_prev": "台所のテーブルから外へ。カードは持ってきていない",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ボールを壁に当てながら、ふと口が動く",
+       "at_line": "s3_c06_l04"
+      },
+      {
+       "text": "アキラ、鉢巻の結び目を締め直して、思いきりボールを蹴る。ボールが空に高く上がる",
+       "at_line": "s3_c06_l09"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "日曜。アキラは一枚もめくらなかった。",
+       "tts_text": "日曜。アキラは、いちまいも、めくらなかった。",
+       "audio_ref": "N4-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "日曜",
+          "アキラは一枚もめくらなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "河川敷でボールを蹴る。",
+       "tts_text": "かせんじきで、ボールを蹴る。",
+       "audio_ref": "N4-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "河川敷でボールを蹴る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l03",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "勉強のない日曜って、最高だな。",
+       "tts_text": "勉強のない日曜って、最高だな。",
+       "audio_ref": "S24",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "勉強のない日曜って、最高だな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "「チョウチンアンコウは、深海で光ってエサを呼ぶ」。",
+       "tts_text": "チョウチンアンコウは、しんかいで光って、エサを呼ぶ。",
+       "audio_ref": "S25",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「チョウチンアンコウは",
+          "深海で光ってエサを呼ぶ」"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l05",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "「深海は、光がほとんど届かない」。",
+       "tts_text": "しんかいは、光が、ほとんど届かない。",
+       "audio_ref": "S25",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「深海は、光がほとんど届かない」"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l06",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ほら、出てくる。",
+       "tts_text": "ほら、出てくる。",
+       "audio_ref": "S25",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ほら、出てくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "頭の中で何枚か唱えてみる。ちゃんと出てくる。",
+       "tts_text": "頭の中で、なんまいか、となえてみる。ちゃんと出てくる。",
+       "audio_ref": "N4-10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "頭の中で何枚か唱えてみる",
+          "ちゃんと出てくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l08",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "昨日の俺、えらい。",
+       "tts_text": "きのうの俺、えらい。",
+       "audio_ref": "S26",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "昨日の俺、えらい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c06_l09",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ボールは、気持ちよく高く上がった。",
+       "tts_text": "ボールは、気持ちよく、高く上がった。",
+       "audio_ref": "N4-11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ボールは、気持ちよく高く上がった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c07",
+     "title": "シーン7｜月曜、ミホの机の横で｜月曜 12:40／第2章と同じ昼休みのカットを、アキラの側から",
+     "shot": "classroom_medium",
+     "scene": 7,
+     "changed_from_prev": "ミホの机に白紙。アキラの机には何もない",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c07_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "月曜の昼休み。",
+       "tts_text": "月曜の昼休み。",
+       "audio_ref": "N4-11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月曜の昼休み"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホ、まだやってんのか。",
+       "tts_text": "ミホ、まだやってんのか。",
+       "audio_ref": "S27",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、まだやってんのか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l03",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "俺なんか、土曜で終わってるし。",
+       "tts_text": "俺なんか、土曜で終わってるし。",
+       "audio_ref": "S28",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺なんか、土曜で終わってるし"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "アキラはパンをくわえたまま、通りすぎた。",
+       "tts_text": "アキラはパンをくわえたまま、通りすぎた。",
+       "audio_ref": "N4-12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラはパンをくわえたまま",
+          "通りすぎた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c08",
+     "title": "シーン8｜火曜、廊下で｜火曜 16:10／放課後の廊下。アキラとタクヤが並んで歩く",
+     "shot": "hallway",
+     "scene": 8,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "2人とも、口が半分開いたまま止まる",
+       "at_line": "s3_c08_l04"
+      },
+      {
+       "text": "2人で吹き出す",
+       "at_line": "s3_c08_l07"
+      },
+      {
+       "text": "タクヤだけ、笑いながら一瞬、帽子のつばを引く。目が少し泳ぐ（第4章への橋）",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c08_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "なあタクヤ。チョウチンアンコウの、光るやつ。",
+       "tts_text": "なあ、タクヤ。チョウチンアンコウの、光るやつ。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なあタクヤ",
+          "チョウチンアンコウの、光るやつ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "あれ、何だっけ？",
+       "tts_text": "あれ、なんだっけ？",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あれ、何だっけ？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l03",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "あー、あれね。動画で言ってた。えーっと。",
+       "tts_text": "あー、あれね。動画で言ってた。えーっと。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あー、あれね",
+          "動画で言ってた"
+         ]
+        },
+        {
+         "lines": [
+          "えーっと"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l04",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "なんだっけ。",
+       "tts_text": "<short pause> なんだっけ。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なんだっけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l05",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "おまえも出てこないのかよ。",
+       "tts_text": "おまえも、出てこないのかよ。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "おまえも出てこないのかよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l06",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "いや、アキラもでしょ。",
+       "tts_text": "いや、アキラもでしょ。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いや、アキラもでしょ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l07",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "まあ、本番になったら出てくるっしょ。",
+       "tts_text": "まあ、本番になったら、出てくるっしょ。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まあ、本番になったら出てくるっしょ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l08",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "だよね。",
+       "tts_text": "だよね。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "だよね"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c09",
+     "title": "シーン9｜引き出しの中｜火曜 22:00／アキラの部屋。暗い。机の引き出しの寄り",
+     "shot": "room_night",
+     "scene": 9,
+     "changed_from_prev": "土曜と同じ引き出し。開けられた形跡はない",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "引き出しの中へ、ゆっくりカメラが入る。輪ゴムで2重に束ねられた30枚。いちばん上のカードは「チョウチンアンコウの、光る部分」",
+       "at_line": "s3_c09_l02"
+      },
+      {
+       "text": "カット：暗転 → 第4章へ",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c09_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "その夜、アキラの引き出しは開かなかった。",
+       "tts_text": "その夜、アキラの引き出しは、開かなかった。",
+       "audio_ref": "N4-13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その夜",
+          "アキラの引き出しは開かなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c09_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "輪ゴムの中の30枚は、土曜日のまま。",
+       "tts_text": "わゴムの中の、さんじゅうまいは、土曜日のまま。",
+       "audio_ref": "N4-13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "輪ゴムの中の30枚は、土曜日のまま"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c09_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "金曜まで、あと3日。",
+       "tts_text": "金曜まで、あと、みっか。",
+       "audio_ref": "N4-13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "金曜まで、あと3日"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s4",
+   "title": "第4章 タクヤ「1.5倍速の名講義」",
+   "turning_point": "タクヤが「動画を見た＝わかった」から「わかっていたのは講師のほう」に変わる",
+   "cuts": [
+    {
+     "cut_id": "s4_c01",
+     "title": "シーン1｜金曜、検索｜Day0 金曜 16:00／4席の引き構図 → タクヤの机へ寄る",
+     "shot": "four_seat_wide",
+     "scene": 1,
+     "changed_from_prev": "第3章の暗い引き出しから、1週間前の教室へ。リョウの3色マーカー、ミホの白紙、アキラのカード。タクヤの机には、読み物の横にタブレット",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "タクヤ、タブレットで「深海の生き物　解説」と検索。再生リストに動画が3本並ぶ",
+       "at_line": "s4_c01_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c01_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ金曜。タクヤは読み物を2周した。",
+       "tts_text": "同じ金曜。タクヤは読み物を、にしゅうした。",
+       "audio_ref": "N5-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ金曜",
+          "タクヤは読み物を2周した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l02",
+       "speaker": "タクヤ（心の声）",
+       "voice": "Fenrir",
+       "display_text": "文字ばっかりで、ぜんぜん頭に入ってこない。",
+       "tts_text": "文字ばっかりで、ぜんぜん頭に入ってこない。",
+       "audio_ref": "S29",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "文字ばっかりで",
+          "ぜんぜん頭に入ってこない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l03",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "あるじゃん。続きは動画でいこう。",
+       "tts_text": "あるじゃん。続きは、動画でいこう。",
+       "audio_ref": "S30",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あるじゃん",
+          "続きは動画でいこう"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c02",
+     "title": "シーン2｜日曜、3本を1.5倍速で｜日曜 20:00／タクヤの部屋。ベッドに寝ころんでタブレット。画面の中に、話のうまい講師",
+     "shot": "room_night",
+     "scene": 2,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "講師の描写：背筋が伸び、カメラをまっすぐ見て、メモを見ずに話す。シリーズの絵柄のまま、架空の人物",
+       "at_line": "s4_c02_l01"
+      },
+      {
+       "text": "タクヤ、帽子のつばを引いて、拳を握る",
+       "at_line": "s4_c02_l08"
+      },
+      {
+       "text": "動画に「いいね」。再生リストの3本すべてに、視聴済みのマーク",
+       "at_line": "s4_c02_l09"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "日曜の夜。タクヤは解説動画を3本、1.5倍速で見た。",
+       "tts_text": "日曜の夜。タクヤは解説動画を、さんぼん、いってんごばいそくで見た。",
+       "audio_ref": "N5-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "日曜の夜"
+         ]
+        },
+        {
+         "lines": [
+          "タクヤは解説動画を3本",
+          "1.5倍速で見た"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l02",
+       "speaker": "講師（動画の中）",
+       "voice": "なし（字幕のみ）",
+       "display_text": "深海には、光がほとんど届きません。だから生き物たちは、自分で光るんです。",
+       "tts_text": "",
+       "audio_ref": "SUB-L1",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "深海には、光がほとんど届きません",
+          "だから生き物たちは、自分で光るんです"
+         ]
+        }
+       ],
+       "subtitle_only": true,
+       "subtitle_hold_sec": 5.9,
+       "note": "音声なし。タブレット画面の講師が口を動かし、字幕だけを表示する。動画の環境音のみ"
+      },
+      {
+       "line_id": "s4_c02_l03",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "へえ。",
+       "tts_text": "へえ。",
+       "audio_ref": "S31",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "へえ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "講師は背筋を伸ばし、カメラをまっすぐ見る。",
+       "tts_text": "講師はせすじを伸ばし、カメラを、まっすぐ見る。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "講師は背筋を伸ばし",
+          "カメラをまっすぐ見る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "言葉につっかえない。図もちょうどいいところで出てくる。",
+       "tts_text": "言葉に、つっかえない。図も、ちょうどいいところで出てくる。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "言葉につっかえない",
+          "図もちょうどいいところで出てくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l06",
+       "speaker": "タクヤ（心の声）",
+       "voice": "Fenrir",
+       "display_text": "わかる。めちゃくちゃわかる。",
+       "tts_text": "わかる。めちゃくちゃわかる。",
+       "audio_ref": "S32",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "わかる",
+          "めちゃくちゃわかる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3本目が終わるころには、ベッドの上で正座していた。",
+       "tts_text": "さんぼんめが終わるころには、ベッドの上で、せいざしていた。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3本目が終わるころには",
+          "ベッドの上で正座していた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l08",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "完全に理解した！",
+       "tts_text": "完全に理解した！",
+       "audio_ref": "S33",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "完全に理解した！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l09",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読み物は、一度も開かなかった。",
+       "tts_text": "読み物は、いちども開かなかった。",
+       "audio_ref": "N5-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読み物は、一度も開かなかった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c03",
+     "title": "シーン3｜火曜、廊下の続き｜火曜 16:10／第3章と同じ廊下のカットを、タクヤの側から",
+     "shot": "hallway",
+     "scene": 3,
+     "changed_from_prev": "第3章ではアキラ側から撮っていた。今回はタクヤの肩越し。タクヤのカバンから、タブレットの角がのぞいている",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "アキラが歩き出す。タクヤは一歩遅れて、立ち止まる",
+       "at_line": "s4_c03_l07"
+      },
+      {
+       "text": "タクヤ、カバンからタブレットを出し、3本目の動画を再生。講師がなめらかに話しはじめる",
+       "at_line": "s4_c03_l10"
+      },
+      {
+       "text": "タクヤ、帽子のつばを引く。一時停止ボタンを押す。講師の顔が、口を開けたまま止まる",
+       "at_line": "s4_c03_l11"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c03_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "なあタクヤ。チョウチンアンコウの、光るやつ。あれ、何だっけ？",
+       "tts_text": "なあ、タクヤ。チョウチンアンコウの、光るやつ。あれ、なんだっけ？",
+       "audio_ref": "D06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なあタクヤ",
+          "チョウチンアンコウの、光るやつ"
+         ]
+        },
+        {
+         "lines": [
+          "あれ、何だっけ？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l02",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "あー、あれね。動画で言ってた。えーっと。",
+       "tts_text": "あー、あれね。動画で言ってた。えーっと。",
+       "audio_ref": "D06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あー、あれね",
+          "動画で言ってた"
+         ]
+        },
+        {
+         "lines": [
+          "えーっと"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "講師の顔は、はっきり浮かぶ。",
+       "tts_text": "講師の顔は、はっきり浮かぶ。",
+       "audio_ref": "N5-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "講師の顔は、はっきり浮かぶ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "声も、図が出たタイミングも覚えている。",
+       "tts_text": "声も、図が出たタイミングも、覚えている。",
+       "audio_ref": "N5-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "声も、図が出たタイミングも覚えている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "なのに、肝心の言葉だけが出てこない。",
+       "tts_text": "なのに、かんじんの言葉だけが、出てこない。",
+       "audio_ref": "N5-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なのに、肝心の言葉だけが出てこない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l06",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "まあ、本番になったら出てくるっしょ。",
+       "tts_text": "まあ、本番になったら、出てくるっしょ。",
+       "audio_ref": "D07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まあ、本番になったら出てくるっしょ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l07",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "ちょっと待って。説明させて。",
+       "tts_text": "ちょっと待って。説明させて。",
+       "audio_ref": "D07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ちょっと待って",
+          "説明させて"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l08",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "深海はさ、光が届かないから、自分で光る生き物がいて。で、チョウチンアンコウは、その光で、その光で。",
+       "tts_text": "しんかいはさ、光が届かないから、自分で光る生き物がいて。で、チョウチンアンコウは、その光で、<short pause> その光で。",
+       "audio_ref": "D07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "深海はさ、光が届かないから",
+          "自分で光る生き物がいて"
+         ]
+        },
+        {
+         "lines": [
+          "で、チョウチンアンコウは",
+          "その光で、その光で"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l09",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "いや、俺も覚えてないけど。",
+       "tts_text": "いや、俺も、覚えてないけど。",
+       "audio_ref": "D07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いや、俺も覚えてないけど"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l10",
+       "speaker": "講師（動画の中）",
+       "voice": "なし（字幕のみ）",
+       "display_text": "チョウチンアンコウの、この光る部分。ここがポイントです。",
+       "tts_text": "",
+       "audio_ref": "SUB-L2",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "チョウチンアンコウの、この光る部分",
+          "ここがポイントです"
+         ]
+        }
+       ],
+       "subtitle_only": true,
+       "subtitle_hold_sec": 4.7,
+       "note": "音声なし。タブレット画面の講師が口を動かし、字幕だけを表示する。動画の環境音のみ"
+      },
+      {
+       "line_id": "s4_c03_l11",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "わかったのは、動画のほうだったのかも。",
+       "tts_text": "<short pause> わかったのは、動画のほうだったのかも。",
+       "audio_ref": "S34",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "わかったのは、動画のほうだったのかも"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "タクヤが「動画を見た＝わかった」から「わかっていたのは講師のほう」に変わる",
+     "turning_point_beats": "台詞 タクヤ「ちょっと待って、説明させて」→ アキラ「いや、俺も覚えてないけど」→ 結果：タクヤが自分で動画を止める"
+    },
+    {
+     "cut_id": "s4_c04",
+     "title": "シーン4｜話し方だけを変えた実験（Carpenter ら 2013）｜図解：濃紺パネル。白紙の枠を左右2つ。ナレに合わせて、講師のシルエットと評価の札を1つずつ置く",
+     "shot": "diagram_panel",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "同じ内容の科学解説動画／話し方だけがちがう2パターン（2つの実験）",
+       "show_with_line": "s4_c04_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "覚えられそう・講師の評価：なめらかな講師のほうが高い",
+       "show_with_line": "s4_c04_l09",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "実際に覚えていた量・勉強した時間：はっきりした差なし",
+       "show_with_line": "s4_c04_l09",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Carpenter, Wilford, Kornell & Mullaney (2013), Psychonomic Bulletin & Review",
+       "show_with_line": "s4_c04_l09",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "左：なめらか／右：たどたどしい　のシルエットが並ぶ",
+       "at_line": "s4_c04_l05"
+      },
+      {
+       "text": "左側にだけ「覚えられそう↑」「講師の評価↑」の札が置かれる",
+       "at_line": "s4_c04_l07"
+      },
+      {
+       "text": "左右の枠の下に、同じ高さの線が1本引かれる",
+       "at_line": "s4_c04_l08"
+      },
+      {
+       "text": "画面：一時停止された講師の顔のアップに戻る",
+       "at_line": "s4_c04_l13"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ中身の解説動画を、話し方だけ変えて見せた実験がある。",
+       "tts_text": "同じ中身の解説動画を、話し方だけ変えて見せた実験がある。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ中身の解説動画を",
+          "話し方だけ変えて見せた実験がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "理科の短い解説。台本は同じ。",
+       "tts_text": "理科の短い解説。だいほんは同じ。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "理科の短い解説",
+          "台本は同じ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ひとつは、背筋を伸ばして目を合わせ、メモを見ずになめらかに話す講師。",
+       "tts_text": "ひとつは、せすじを伸ばして目を合わせ、メモを見ずに、なめらかに話す講師。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ひとつは、背筋を伸ばして目を合わせ",
+          "メモを見ずになめらかに話す講師"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "もうひとつは、猫背で目をそらし、メモを見ながらたどたどしく話す講師。",
+       "tts_text": "もうひとつは、ねこぜで目をそらし、メモを見ながら、たどたどしく話す講師。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "もうひとつは、猫背で目をそらし",
+          "メモを見ながらたどたどしく話す講師"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "見終わった人に、どれくらい覚えていられそうかと、講師の評価を聞いた。",
+       "tts_text": "見終わった人に、どれくらい覚えていられそうかと、講師の評価を聞いた。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見終わった人に",
+          "どれくらい覚えていられそうかと"
+         ]
+        },
+        {
+         "lines": [
+          "講師の評価を聞いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "なめらかな講師を見た人のほうが、「たくさん覚えられそう」と答え、講師の評価も高かった。",
+       "tts_text": "なめらかな講師を見た人のほうが、「たくさん覚えられそう」と答え、講師の評価も、高かった。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なめらかな講師を見た人のほうが",
+          "「たくさん覚えられそう」と答え"
+         ]
+        },
+        {
+         "lines": [
+          "講師の評価も高かった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "実際に覚えていた量は、どうだったか。",
+       "tts_text": "実際に覚えていた量は、どうだったか。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "実際に覚えていた量は、どうだったか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "はっきりした差はなかった。",
+       "tts_text": "はっきりした差は、なかった。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "はっきりした差はなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l09",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "別の実験で、そのあと自分で勉強する時間を測ったが、そこでも差はなかった。",
+       "tts_text": "別の実験で、そのあと自分で勉強する時間を測ったが、そこでも差はなかった。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "別の実験で",
+          "そのあと自分で勉強する時間を測ったが"
+         ]
+        },
+        {
+         "lines": [
+          "そこでも差はなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l10",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "動画がだめだという話じゃない。",
+       "tts_text": "動画がだめだ、という話じゃない。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "動画がだめだという話じゃない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l11",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "なめらかでもたどたどしくても、残った量はほぼ同じだった。",
+       "tts_text": "なめらかでも、たどたどしくても、残った量は、ほぼ同じだった。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なめらかでもたどたどしくても",
+          "残った量はほぼ同じだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l12",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "上手な講義が上げるのは、まず「わかった気」だ。",
+       "tts_text": "じょうずな講義が上げるのは、まず、「わかった気」だ。",
+       "audio_ref": "N5-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "上手な講義が上げるのは",
+          "まず「わかった気」だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l13",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "うまく説明してもらえると、自分がうまく説明できる気になるんだな。",
+       "tts_text": "うまく説明してもらえると、自分がうまく説明できる気に、なるんだな。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "うまく説明してもらえると",
+          "自分がうまく説明できる気になるんだな"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c05",
+     "title": "シーン5｜水曜、白紙を1枚｜水曜 12:40／教室。昼休み。ミホの机の横",
+     "shot": "classroom_medium",
+     "scene": 5,
+     "changed_from_prev": "ミホの机に「月」の白紙。その横に、新しい白紙が1枚",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "タクヤ、帽子のつばを後ろに回す。ペンが動き、すぐ止まる",
+       "at_line": "s4_c05_l05"
+      },
+      {
+       "text": "タクヤ、書けなかったところにだけ印をつけ、動画の該当部分だけを再生する",
+       "at_line": "s4_c05_l07"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c05_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "ミホ。それ、1枚もらっていい？",
+       "tts_text": "ミホ。それ、いちまい、もらってもいいかな？",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ",
+          "それ、1枚もらっていい？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l02",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "どうぞ。",
+       "tts_text": "どうぞ。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どうぞ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "書けなかったところだけ、あとで見ればいいよ。",
+       "tts_text": "書けなかったところだけ、あとで見ればいいよ。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "書けなかったところだけ",
+          "あとで見ればいいよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "水曜。タクヤは初めて動画を閉じ、白紙に向かった。",
+       "tts_text": "水曜。タクヤは、はじめて動画を閉じ、白紙に向かった。",
+       "audio_ref": "N5-08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "水曜"
+         ]
+        },
+        {
+         "lines": [
+          "タクヤは初めて動画を閉じ",
+          "白紙に向かった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "書けたのは、30個のうち半分ほど。",
+       "tts_text": "書けたのは、さんじゅっこのうち、半分ほど。",
+       "audio_ref": "N5-08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "書けたのは、30個のうち半分ほど"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l06",
+       "speaker": "タクヤ（心の声）",
+       "voice": "Fenrir",
+       "display_text": "3本も見たのに、半分。",
+       "tts_text": "さんぼんも見たのに、半分。",
+       "audio_ref": "S35",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3本も見たのに、半分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "書けなかったところだけ、動画で確かめる。",
+       "tts_text": "書けなかったところだけ、動画で確かめる。",
+       "audio_ref": "N5-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "書けなかったところだけ",
+          "動画で確かめる"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c06",
+     "title": "シーン6｜木曜、2枚目｜木曜 21:00／タクヤの部屋。白紙に日付「木」",
+     "shot": "room_night",
+     "scene": 6,
+     "changed_from_prev": "タクヤの机に、白紙が2枚。タブレットは画面を伏せて置かれている",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "タクヤ、「水」と「木」の2枚を並べる。机の端に、ミホから送られてきた写真。日付入りの白紙が3枚、クリップで留まっている",
+       "at_line": "s4_c06_l03"
+      },
+      {
+       "text": "タクヤ、帽子のつばを引いて、電気を消す",
+       "at_line": "cut_end"
+      },
+      {
+       "text": "カット：暗い部屋。伏せられたタブレットと、2枚の白紙 → 終盤（翌週金曜）へ",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "木曜。もう1枚。",
+       "tts_text": "木曜。もう、いちまい。",
+       "audio_ref": "N5-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "木曜",
+          "もう1枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "今度は、半分より少し多く書けた。",
+       "tts_text": "今度は、半分より、少し多く書けた。",
+       "audio_ref": "N5-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今度は、半分より少し多く書けた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "タクヤの白紙は2枚。ミホは3枚。",
+       "tts_text": "タクヤの白紙は、にまい。ミホは、さんまい。",
+       "audio_ref": "N5-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤの白紙は2枚",
+          "ミホは3枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "始めたのは、ミホより5日遅かった。",
+       "tts_text": "始めたのは、ミホより、いつか遅かった。",
+       "audio_ref": "N5-09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "始めたのは、ミホより5日遅かった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l05",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "間に合う、かな？",
+       "tts_text": "間に合う、かな？",
+       "audio_ref": "S36",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "間に合う、かな？"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s5",
+   "title": "終盤 翌週金曜「封筒の中の数字」と最後の問いかけ",
+   "turning_point": "アキラが「手応え＝覚えた」から「手応えは、その日のもの」に変わる ／ リョウが「ノートを作れば覚える」から「ノートは、閉じてから使う」に変わる",
+   "cuts": [
+    {
+     "cut_id": "s5_c01",
+     "title": "シーン1｜冒頭のカットを、ミホの側から｜翌週金曜 16:00／白紙テスト中。冒頭と同じカットを、今度はミホの肩越しに",
+     "shot": "classroom_test",
+     "scene": 1,
+     "changed_from_prev": "冒頭ではリョウの手元から撮っていた同じ瞬間。ミホの白紙は、すでに半分以上埋まっている",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "ミホのペンが一度止まり、また動く。奥で、リョウのペンは止まったまま",
+       "at_line": "s5_c01_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c01_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "冒頭のあの瞬間。今度はミホの側から。",
+       "tts_text": "冒頭の、あの瞬間。今度は、ミホのがわから。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "冒頭のあの瞬間",
+          "今度はミホの側から"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l02",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "あと一個。「光る」の、次。",
+       "tts_text": "あと、いっこ。光る、の、次。",
+       "audio_ref": "S37",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あと一個",
+          "「光る」の、次"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l03",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "はい、そこまで。",
+       "tts_text": "はい、そこまで。",
+       "audio_ref": "S38",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "はい、そこまで"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c02",
+     "title": "シーン2｜点数の入れかわり｜4席の引き構図。先輩がホワイトボードに、金曜（Day0）の順位と今日の点数を並べて書く",
+     "shot": "four_seat_wide",
+     "scene": 2,
+     "changed_from_prev": "机の上に、白紙の答案が4枚。リョウの3色ノート、アキラの引き出しから出した輪ゴムの束、タクヤのタブレット、ミホの日付入りの白紙が、そのまま残っている",
+     "screen_text": [
+      {
+       "text": "今日の白紙テスト（30点満点）",
+       "show_with_line": "s5_c01_l03",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "ミホ 24／タクヤ 17／アキラ 13／リョウ 12",
+       "show_with_line": "s5_c01_l03",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s5_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "先週、最下位だったミホが1位。",
+       "tts_text": "先週、さいかいだったミホが、いちい。",
+       "audio_ref": "N6-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先週、最下位だったミホが1位"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1位だったリョウが最下位。",
+       "tts_text": "いちいだったリョウが、さいかい。",
+       "audio_ref": "N6-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1位だったリョウが最下位"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ちょっと待ってください。",
+       "tts_text": "<short pause> ちょっと待ってください。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ちょっと待ってください"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "俺、土曜に30枚、ぜんぶ連続で正解したんすよ。",
+       "tts_text": "俺、土曜に、さんじゅうまい、ぜんぶ連続で正解したんすよ。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺、土曜に30枚",
+          "ぜんぶ連続で正解したんすよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l05",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "うん。あれは本当だったと思うよ。",
+       "tts_text": "うん。あれは、本当だったと思うよ。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "うん",
+          "あれは本当だったと思うよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l06",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "じゃあ、なんで13点なんすか。",
+       "tts_text": "じゃあ、なんで、じゅうさんてんなんすか。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "じゃあ、なんで13点なんすか"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c03",
+     "title": "シーン3｜アキラの種明かし（Kornell 2009）｜図解：濃紺パネル。白紙の枠に、ナレに合わせて1つずつ置く",
+     "shot": "diagram_panel",
+     "scene": 3,
+     "screen_text": [
+      {
+       "text": "単語カード学習の実験（3つの実験）",
+       "show_with_line": "s5_c03_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "左「間を空けて回す」／右「まとめて回す」",
+       "show_with_line": "s5_c03_l02",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "参加者の90%で「間を空けた」ほうが成績が高い",
+       "show_with_line": "s5_c03_l03",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "72%が「まとめて」のほうが効果的と回答",
+       "show_with_line": "s5_c03_l05",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Kornell (2009), Applied Cognitive Psychology",
+       "show_with_line": "s5_c03_l05",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "アキラ、鉢巻の結び目を締め直す。輪ゴムを外し、30枚のカードを3つの束に分けて、それぞれに「月」「水」「金」と書く",
+       "at_line": "s5_c03_l10"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c03_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "画面の単語カードで、言葉のペアを覚える実験がある。",
+       "tts_text": "画面の単語カードで、言葉のペアを覚える実験がある。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "画面の単語カードで",
+          "言葉のペアを覚える実験がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じカードを、間を空けて回すか、まとめて続けて回すか。",
+       "tts_text": "同じカードを、あいだをあけて回すか、まとめて続けて回すか。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じカードを、間を空けて回すか",
+          "まとめて続けて回すか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "テストの成績が高かったのは、間を空けたほう。参加者の90%でそうだった。",
+       "tts_text": "テストの成績が高かったのは、あいだをあけたほう。参加者の、きゅうじゅっパーセントで、そうだった。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "テストの成績が高かったのは",
+          "間を空けたほう"
+         ]
+        },
+        {
+         "lines": [
+          "参加者の90%でそうだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "でも、最初の回が終わったあと。",
+       "tts_text": "でも、最初の回が終わったあと。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、最初の回が終わったあと"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "72%の人が、「まとめてやるほうが効いた」と答えていた。",
+       "tts_text": "ななじゅうにパーセントの人が、「まとめてやるほうが効いた」と答えていた。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "72%の人が",
+          "「まとめてやるほうが効いた」"
+         ]
+        },
+        {
+         "lines": [
+          "と答えていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "まとめてやった直後の「完璧」は、その日の完璧だった。",
+       "tts_text": "まとめてやった直後の「完璧」は、その日の完璧だった。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まとめてやった直後の「完璧」は",
+          "その日の完璧だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l07",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "俺の「完璧っす」は、その72%のほうだったってことか。",
+       "tts_text": "俺の「完璧っす」は、そのななじゅうにパーセントのほうだったってことか。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺の「完璧っす」は",
+          "その72%のほうだったってことか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l08",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "でもアキラ、火曜にはもう、チョウチンアンコウ忘れてたよね。",
+       "tts_text": "でもアキラ、火曜にはもう、チョウチンアンコウ、忘れてたよね。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でもアキラ、火曜にはもう",
+          "チョウチンアンコウ忘れてたよね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l09",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "言うな！",
+       "tts_text": "言うな！",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "言うな！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l10",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "一気にやる分を、3日に割る。気合いは、3回に分けて使う。",
+       "tts_text": "いっきにやる分を、みっかに割る。気合いは、さんかいに分けて使う。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "一気にやる分を、3日に割る",
+          "気合いは、3回に分けて使う"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "アキラが「手応え＝覚えた」から「手応えは、その日のもの」に変わる",
+     "turning_point_beats": "台詞 アキラ「俺の完璧っすは、72%のほう」→ タクヤ「でも火曜には、もう忘れてたよね」→ 結果：アキラが輪ゴムを外す"
+    },
+    {
+     "cut_id": "s5_c04",
+     "title": "シーン4｜封筒の中の数字（Karpicke & Roediger 2008）",
+     "shot": "classroom_medium",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "予測カード「1週間後、30個のうちいくつ書ける？」",
+       "show_with_line": "s5_c04_l01",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "リョウ 16／アキラ 15／タクヤ 15／ミホ 14",
+       "show_with_line": "s5_c04_l01",
+       "timing": "ナレーションの直後に後出し"
+      }
+     ],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "先輩が、先週の封筒から予測カードを4枚出し、机に並べる",
+       "at_line": "s5_c04_l02"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c04_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "じゃあ、開けようか。",
+       "tts_text": "じゃあ、開けようか。",
+       "audio_ref": "D11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "じゃあ、開けようか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l02",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "全員、だいたい半分じゃん。",
+       "tts_text": "全員、だいたい半分じゃん。",
+       "audio_ref": "D11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "全員、だいたい半分じゃん"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "私も、自分が一番書けるとは思ってなかった。",
+       "tts_text": "わたしも、自分がいちばん書けるとは、思ってなかった。",
+       "audio_ref": "S39",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "私も",
+          "自分が一番書けるとは思ってなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "やり方は4人とも違った。なのに予測はほとんど同じだった。",
+       "tts_text": "やり方は、よにんとも違った。なのに予測は、ほとんど同じだった。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "やり方は4人とも違った",
+          "なのに予測はほとんど同じだった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c05",
+     "title": "図解：白紙の枠。左に「予測」、右に「1週間後の実際」の列を作り、ナレに合わせて置いていく",
+     "shot": "diagram_panel",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "予測：どのグループも約50%前後",
+       "show_with_line": "s5_c05_l03",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "1週間後の実際：33%〜約80%",
+       "show_with_line": "s5_c05_l04",
+       "timing": "ナレーションの直後に後出し"
+      },
+      {
+       "text": "出典：Karpicke & Roediger (2008), Science",
+       "show_with_line": "s5_c05_l04",
+       "timing": "出典キャプション。パネル下部に小さく常時表示"
+      }
+     ],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s5_c05_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "外国語の単語ペアを40組覚える実験がある。",
+       "tts_text": "外国語の単語のペアを、よんじゅっくみ覚える実験がある。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "外国語の単語ペアを",
+          "40組覚える実験がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "覚え方の違うグループに、1週間後どれくらい覚えているか予測してもらった。",
+       "tts_text": "覚え方の違うグループに、いっしゅうかんご、どれくらい覚えているか、予測してもらった。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "覚え方の違うグループに",
+          "1週間後どれくらい"
+         ]
+        },
+        {
+         "lines": [
+          "覚えているか予測してもらった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "どのグループも、答えは半分くらい。",
+       "tts_text": "どのグループも、答えは、半分くらい。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どのグループも、答えは半分くらい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "実際は、33%から80%まで開いていた。",
+       "tts_text": "実際は、さんじゅうさんパーセントから、はちじゅっパーセントまで、開いていた。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "実際は",
+          "33%から80%まで開いていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "この実験では、予測と結果はほぼ無関係だった。",
+       "tts_text": "この実験では、予測と結果は、ほぼ無関係だった。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "この実験では",
+          "予測と結果はほぼ無関係だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "自分の手応えでは、勉強のよしあしは測れない。",
+       "tts_text": "自分のてごたえでは、勉強のよしあしは、測れない。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "自分の手応えでは",
+          "勉強のよしあしは測れない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c06",
+     "title": "シーン5｜残りの3人に返す一言",
+     "shot": "classroom_medium",
+     "scene": 5,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる。3色ノートを閉じ、表紙と1ページ目のあいだに白紙を1枚はさむ",
+       "at_line": "s5_c06_l05"
+      },
+      {
+       "text": "タクヤ、帽子のつばを引いて、タブレットの解説動画を一時停止にする。その横に白紙を1枚置く",
+       "at_line": "s5_c06_l08"
+      },
+      {
+       "text": "ミホ、髪留めを押さえ直す。開封された自分の予測カード「14」を、日付入りの白紙の束にクリップで留める",
+       "at_line": "s5_c06_l12"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c06_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "リョウ。",
+       "tts_text": "リョウ。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "はい。",
+       "tts_text": "<short pause> はい。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "はい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l03",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "あのノート、すごくきれいだった。今も、そう思うよ。",
+       "tts_text": "あのノート、すごくきれいだった。今も、そう思うよ。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あのノート、すごくきれいだった",
+          "今も、そう思うよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "でも、閉じたら出てこなかったです。",
+       "tts_text": "でも、閉じたら、出てこなかったです。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、閉じたら出てこなかったです"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l05",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "ノートを開く前に、まず白紙。閉じてから、書けるか。",
+       "tts_text": "ノートを開く前に、まず白紙。閉じてから、書けるか。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ノートを開く前に、まず白紙",
+          "閉じてから、書けるか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l06",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "俺は17点。白紙、2枚しかやってないのに。",
+       "tts_text": "俺は、じゅうななてん。白紙、にまいしか、やってないのに。",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺は17点",
+          "白紙、2枚しかやってないのに"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l07",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "2枚で、半分を超えたってことだね。",
+       "tts_text": "にまいで、半分を超えたってことだね。",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "2枚で、半分を超えたってことだね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l08",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "動画は止めて、白紙に説明。それから続きを見る。",
+       "tts_text": "動画は止めて、白紙に説明。それから、続きを見る。",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "動画は止めて、白紙に説明",
+          "それから続きを見る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l09",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホは、もう言うことないだろ。",
+       "tts_text": "ミホは、もう、言うことないだろ。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホは、もう言うことないだろ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l10",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "あるよ。6個、出てこなかった。",
+       "tts_text": "あるよ。ろっこ、出てこなかった。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あるよ",
+          "6個、出てこなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l11",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "それに、私の予測も外れてた。",
+       "tts_text": "それに、わたしの予測も、はずれてた。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それに、私の予測も外れてた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l12",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "書けても、外さない。予測より、白紙の数を信じる。",
+       "tts_text": "書けても、はずさない。予測より、白紙のかずを信じる。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "書けても、外さない",
+          "予測より、白紙の数を信じる"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "リョウが「ノートを作れば覚える」から「ノートは、閉じてから使う」に変わる",
+     "turning_point_beats": "台詞 先輩「今も、そう思うよ」→ リョウ「でも、閉じたら出てこなかった」→ 結果：ノートに白紙がはさまる"
+    },
+    {
+     "cut_id": "s5_c07",
+     "title": "シーン6｜番組のスタンス｜4席の引き構図",
+     "shot": "four_seat_wide",
+     "scene": 6,
+     "changed_from_prev": "リョウのノートに白紙、アキラの3つの束、タクヤの一時停止画面と白紙、ミホの予測カード付きの白紙の束。冒頭では白紙があったのはミホの机だけ。今は4つの机すべてに白紙がある",
+     "screen_text": [],
+     "inserts": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s5_c07_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "スラスラ読める。完全に理解した。連続で正解できる。",
+       "tts_text": "スラスラ読める。完全に理解した。連続で正解できる。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スラスラ読める",
+          "完全に理解した"
+         ]
+        },
+        {
+         "lines": [
+          "連続で正解できる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "どれも、その場の手応えでしかない。1週間後に残るかどうかとは別物だ。",
+       "tts_text": "どれも、その場のてごたえでしかない。いっしゅうかんごに残るかどうかとは、別物だ。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どれも、その場の手応えでしかない",
+          "1週間後に残るかどうかとは別物だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "勉強の手応えは、ウソをつく。",
+       "tts_text": "勉強のてごたえは、ウソをつく。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "勉強の手応えは、ウソをつく"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "信じていいのは、本を閉じて白紙に書けた数だけ。",
+       "tts_text": "信じていいのは、本を閉じて、白紙に書けたかずだけ。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "信じていいのは",
+          "本を閉じて白紙に書けた数だけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "読むのは1回。あとは閉じて書き出す。",
+       "tts_text": "読むのは、いっかい。あとは閉じて、書き出す。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読むのは1回",
+          "あとは閉じて書き出す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1回書けても外さない。日を空けて、もう1回書く。",
+       "tts_text": "いっかい書けても、はずさない。ひをあけて、もういっかい書く。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1回書けても外さない",
+          "日を空けて、もう1回書く"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c08",
+     "title": "シーン7｜最後の問いかけ",
+     "shot": "classroom_medium",
+     "scene": 7,
+     "screen_text": [],
+     "inserts": [],
+     "direction": [
+      {
+       "text": "4つの机の白紙に、ゆっくり寄る。最後はミホの机ではなく、リョウの机の白紙で止まる。1行目に、小さく何かが書きはじめられている",
+       "at_line": "s5_c08_l01"
+      },
+      {
+       "text": "2.5秒の余韻 → 新ED（22.3秒）",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c08_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "あなたが最後に勉強した日。",
+       "tts_text": "あなたが最後に勉強したひ。",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あなたが最後に勉強した日"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "本を閉じていた時間は、何分あったの？",
+       "tts_text": "本を閉じていた時間は、なんぷん、あったの？",
+       "audio_ref": "N6-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "本を閉じていた時間は、何分あったの？"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tts_dictionary": [
+  {
+   "display": "1週間前／1週間後",
+   "reading": "いっしゅうかんまえ／いっしゅうかんご"
+  },
+  {
+   "display": "30分／5分",
+   "reading": "さんじゅっぷん／ごふん"
+  },
+  {
+   "display": "9時／6時半",
+   "reading": "くじ／ろくじはん"
+  },
+  {
+   "display": "あと6日／あと3日／3日に割る／5日遅かった",
+   "reading": "あと、むいか／あと、みっか／みっかに割る／いつか遅かった"
+  },
+  {
+   "display": "1位／最下位",
+   "reading": "いちい／さいかい"
+  },
+  {
+   "display": "2人／4人",
+   "reading": "ふたり／よにん"
+  },
+  {
+   "display": "30個／1個／6個",
+   "reading": "さんじゅっこ／いっこ／ろっこ"
+  },
+  {
+   "display": "30枚／12枚／18枚／1枚／2枚／3枚／何枚",
+   "reading": "さんじゅうまい／じゅうにまい／じゅうはちまい／いちまい／にまい／さんまい／なんまい"
+  },
+  {
+   "display": "1回／3回／4回／何回／もう1回／もう一度",
+   "reading": "いっかい／さんかい／よんかい／なんかい／もういっかい／もういちど"
+  },
+  {
+   "display": "一周／2周／二周目／三周目／四周目",
+   "reading": "いっしゅう／にしゅう／にしゅうめ／さんしゅうめ／よんしゅうめ"
+  },
+  {
+   "display": "3本／3本目／1本",
+   "reading": "さんぼん／さんぼんめ／いっぽん"
+  },
+  {
+   "display": "4ページ／1ページ",
+   "reading": "よんページ／いちページ"
+  },
+  {
+   "display": "2行／2重／2つ／一つ／一言",
+   "reading": "にぎょう／にじゅう／ふたつ／ひとつ／ひとこと"
+  },
+  {
+   "display": "3色",
+   "reading": "さんしょく"
+  },
+  {
+   "display": "1.5倍速",
+   "reading": "いってんごばいそく"
+  },
+  {
+   "display": "180人／177人",
+   "reading": "ひゃくはちじゅうにん／ひゃくななじゅうななにん"
+  },
+  {
+   "display": "260語",
+   "reading": "にひゃくろくじゅうご"
+  },
+  {
+   "display": "40組",
+   "reading": "よんじゅっくみ"
+  },
+  {
+   "display": "10の勉強法／3段階",
+   "reading": "とおのべんきょうほう／さんだんかい"
+  },
+  {
+   "display": "83%／84%／55%／11%／1%",
+   "reading": "はちじゅうさんパーセント／はちじゅうよんパーセント／ごじゅうごパーセント／じゅういちパーセント／いちパーセント"
+  },
+  {
+   "display": "36%／33%／約80%／33%から80%",
+   "reading": "さんじゅうろくパーセント／さんじゅうさんパーセント／やく、はちじゅっパーセント／さんじゅうさんパーセントから、はちじゅっパーセント"
+  },
+  {
+   "display": "90%／72%",
+   "reading": "きゅうじゅっパーセント／ななじゅうにパーセント"
+  },
+  {
+   "display": "13点／17点",
+   "reading": "じゅうさんてん／じゅうななてん"
+  },
+  {
+   "display": "「高」／「低」（評価の段）",
+   "reading": "こう／てい"
+  },
+  {
+   "display": "小テスト",
+   "reading": "しょうテスト"
+  },
+  {
+   "display": "正の字／清書",
+   "reading": "せいのじ／せいしょ"
+  },
+  {
+   "display": "深海／河川敷",
+   "reading": "しんかい／かせんじき"
+  },
+  {
+   "display": "伏せて／裏返す／表に返す／印",
+   "reading": "ふせて／うらがえす／おもてに返す／しるし"
+  },
+  {
+   "display": "表に問題。裏に答え。",
+   "reading": "おもてに問題。うらに答え。"
+  },
+  {
+   "display": "偏り方／要約",
+   "reading": "かたよりかた／ようやく"
+  },
+  {
+   "display": "外す／外さない／外れてた",
+   "reading": "はずす／はずさない／はずれてた"
+  },
+  {
+   "display": "輪ゴム／束",
+   "reading": "わゴム／たば"
+  },
+  {
+   "display": "一気",
+   "reading": "いっき"
+  },
+  {
+   "display": "唱えて／肝心／正座",
+   "reading": "となえて／かんじん／せいざ"
+  },
+  {
+   "display": "背筋／猫背／台本",
+   "reading": "せすじ／ねこぜ／だいほん"
+  },
+  {
+   "display": "上手な",
+   "reading": "じょうずな"
+  },
+  {
+   "display": "手応え",
+   "reading": "てごたえ"
+  },
+  {
+   "display": "別の力",
+   "reading": "べつのちから"
+  },
+  {
+   "display": "ミホの側から",
+   "reading": "ミホのがわから"
+  },
+  {
+   "display": "間を空けて",
+   "reading": "あいだをあけて"
+  },
+  {
+   "display": "日を空けて／書けた日／勉強した日",
+   "reading": "ひをあけて／書けたひ／勉強したひ"
+  },
+  {
+   "display": "数（白紙の数・書けた数・まちがえる数）",
+   "reading": "かず"
+  },
+  {
+   "display": "今日／昨日",
+   "reading": "きょう／きのう"
+  },
+  {
+   "display": "何分／何だっけ／何が起きたのか／何を",
+   "reading": "なんぷん／なんだっけ／なにが起きたのか／なにを"
+  },
+  {
+   "display": "真面目／触らなくても／私",
+   "reading": "まじめ／さわらなくても／わたし"
+  },
+  {
+   "display": "来た来た来た",
+   "reading": "きたきたきた"
+  }
+ ]
+}
