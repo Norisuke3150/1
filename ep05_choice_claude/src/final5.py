@@ -10,7 +10,7 @@ from scenes5 import Engine, Part, PLAN
 SR = audio.SR
 B = os.path.join(ROOT, "build"); OUT = os.path.join(ROOT, "out"); CH = os.path.join(B, "chunks" if RS == 1 else f"chunks_rs{RS:g}")
 COMMON = "/home/user/1/yotsunoseki_common/build"
-OPED = {"OP": (os.path.join(COMMON, "四つの席_OP_v3_4k.mp4"), 240), "ED": (os.path.join(COMMON, "四つの席_ED_v4_4k.mp4"), 669)}
+OPED = {"OP": (os.path.join(COMMON, "四つの席_OP_v3red_4k.mp4"), 240), "ED": (os.path.join(COMMON, "四つの席_ED_v4red_4k.mp4"), 669)}
 TARGET_TP = -1.8
 
 
@@ -89,11 +89,13 @@ def main():
     out = os.path.join(OUT, f"ep05_{ts}" + ("_4K" if RS == 2 else "") + ".mp4")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", m4a,
                     "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", out], check=True)
-    prev = out.replace("_4K", "").replace(".mp4", "_確認用.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "medium",
-                    "-crf", "26", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", prev], check=True)
+    prev = None
+    if not os.environ.get("NO_PREVIEW"):
+        prev = out.replace("_4K", "").replace(".mp4", "_確認用.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "medium",
+                        "-crf", "26", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", prev], check=True)
     marks = {"OP": nf_pre / FPS, "main": (nf_pre + 240) / FPS, "ED": (nf_pre + 240 + nf_main) / FPS, "end": sum(nfs) / FPS}
-    print(json.dumps({"out": out, "preview": prev, "MB": [round(os.path.getsize(p) / 1e6, 1) for p in (out, prev)], "marks": marks},
+    print(json.dumps({"out": out, "preview": prev, "MB": [round(os.path.getsize(p) / 1e6, 1) for p in (out, prev) if p], "marks": marks},
                      ensure_ascii=False), flush=True)
 
 
