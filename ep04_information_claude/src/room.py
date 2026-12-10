@@ -142,7 +142,7 @@ def draw_lamp(ctx, x, on=1.0, aim=0.0, glow_r=430):
 
 class Layers:
     """Pre-rendered static layers at 2x, re-rasterised per camera and cached."""
-    S = 3
+    S = max(3, int(2 * RS))
 
     def __init__(self):
         self.back = self._make(self._draw_back)
@@ -169,14 +169,15 @@ class Layers:
         key = (name,) + tuple(round(v, 2) for v in cam)
         if key in self.cache:
             return self.cache[key]
-        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(W * RS), int(H * RS))
         c = cairo.Context(surf)
+        c.scale(RS, RS)
         apply_cam(c, cam)
         c.scale(1 / self.S, 1 / self.S)
         c.set_source_surface(getattr(self, name), 0, 0)
         c.get_source().set_filter(cairo.FILTER_GOOD)
         c.paint()
-        if len(self.cache) > 40:
+        if len(self.cache) > (40 if RS == 1 else 10):
             self.cache.pop(next(iter(self.cache)))
         self.cache[key] = surf
         return surf
@@ -200,3 +201,10 @@ def cam_lerp(c1, c2, t):
     # interpolate zoom geometrically
     z = c1[0] * (c2[0] / c1[0]) ** t
     return (z,) + tuple(lerp(c1[i], c2[i], t) for i in range(1, 5))
+
+
+def paint_layer(ctx, surf):
+    """paint a pre-rasterised (output-resolution) layer in screen space."""
+    ctx.save(); ctx.scale(1 / RS, 1 / RS)
+    ctx.set_source_surface(surf, 0, 0); ctx.paint()
+    ctx.restore()

@@ -3,7 +3,7 @@ import os, subprocess, math, json, sys
 import numpy as np
 import cairo
 from common import *
-from room import Layers, apply_cam, CAM_FULL, cam_focus, cam_lerp, draw_lamp, LAMP_X, DESK_Y, clock_hands, nameplates
+from room import Layers, paint_layer, apply_cam, CAM_FULL, cam_focus, cam_lerp, draw_lamp, LAMP_X, DESK_Y, clock_hands, nameplates
 from chars import Character, default_pose, signature, idle, REST, HEAD_Y
 
 LEFT_BOX = (60, 96, 830, 764)         # x 60..890, y 96..860   (ep03 zones: left stage x60-880)
@@ -57,7 +57,7 @@ class Engine:
         seats = seats if seats is not None else ORDER
         xoff = xoff or {}
         yoff = yoff or {}
-        ctx.set_source_surface(self.L.get("back", cam), 0, 0); ctx.paint()
+        paint_layer(ctx, self.L.get("back", cam))
         ctx.save(); apply_cam(ctx, cam)
         if clock is not None:
             clock_hands(ctx, 960, 150, 74, clock)
@@ -72,7 +72,7 @@ class Engine:
             if yoff.get(c, 0) < 400:
                 self.C[c].draw_body(ctx, SEAT_X[c] + xoff.get(c, 0), p, t, y=DESK_Y + yoff.get(c, 0))
         ctx.restore()
-        ctx.set_source_surface(self.L.get("front", cam), 0, 0); ctx.paint()
+        paint_layer(ctx, self.L.get("front", cam))
         ctx.save(); apply_cam(ctx, cam)
         nameplates(ctx, plates * (1 - lin(cam[0], 1.03, 1.2)))
         for i, x in enumerate(LAMP_X):
@@ -208,8 +208,9 @@ class Scene:
         raise NotImplementedError
 
     def render_frame(self, t):
-        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(W * RS), int(H * RS))
         ctx = cairo.Context(surf)
+        ctx.scale(RS, RS)
         ctx.set_source_rgba(*BG); ctx.paint()
         self.frame(ctx, t)
         self.draw_subs(ctx, t)
@@ -226,10 +227,10 @@ class Scene:
 def render_video(scene, out_mp4, audio_wav, n=None):
     n = n or int(round(scene.dur * FPS))
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+           "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{int(W * RS)}x{int(H * RS)}", "-r", str(FPS), "-i", "-",
            "-i", audio_wav,
            "-map", "0:v", "-map", "1:a",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS),
+           "-c:v", "libx264", "-preset", "medium", "-crf", os.environ.get("SCENE_CRF", "18"), "-pix_fmt", "yuv420p", "-r", str(FPS),
            "-c:a", "aac", "-b:a", "192k", "-ar", "24000", "-ac", "1",
            "-t", f"{n / FPS:.3f}", "-movflags", "+faststart", out_mp4]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
