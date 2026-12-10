@@ -1,0 +1,4835 @@
+{
+ "series": "4つの席の思考ラボ",
+ "episode": 6,
+ "title": "休憩の取り方",
+ "characters": [
+  {
+   "seat": 1,
+   "name": "リョウ",
+   "color": "#3f7fc4",
+   "item": "丸眼鏡",
+   "habit": "眼鏡のブリッジを押し上げる"
+  },
+  {
+   "seat": 2,
+   "name": "アキラ",
+   "color": "#d9603b",
+   "item": "白い鉢巻",
+   "habit": "鉢巻の結び目を締め直す"
+  },
+  {
+   "seat": 3,
+   "name": "ミホ",
+   "color": "#4fa37a",
+   "item": "黄色の髪留め",
+   "habit": "髪留めを押さえ直す"
+  },
+  {
+   "seat": 4,
+   "name": "タクヤ",
+   "color": "#e0b13e",
+   "item": "緑色の帽子",
+   "habit": "帽子のつばを引く"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "s0",
+   "title": "導入（OP前）",
+   "cuts": [
+    {
+     "cut_id": "s0_c01",
+     "shot": "prop_close",
+     "title": "15時、タイマーが鳴る",
+     "lines": [
+      {
+       "line_id": "s0_c01_l01",
+       "speaker": "先輩",
+       "audio_ref": "D01",
+       "display_text": "前半終了。休憩15分ね。",
+       "tts_text": "前半終了。休憩、じゅうごふんね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "前半終了",
+          "休憩15分ね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l02",
+       "speaker": "先輩",
+       "audio_ref": "D01",
+       "display_text": "後半の20問で、今日の点が決まるよ。",
+       "tts_text": "後半のにじゅうもんで、今日の点が決まるよ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半の20問で、今日の点が決まるよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l03",
+       "speaker": "タクヤ",
+       "audio_ref": "D01",
+       "display_text": "よし。5分だけ。",
+       "tts_text": "よし。ごふんだけ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よし",
+          "5分だけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-01",
+       "display_text": "言い終わる前に、スマホのロックは外れていた。",
+       "tts_text": "言い終わる前に、スマホのロックは外れていた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "言い終わる前に",
+          "スマホのロックは外れていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l05",
+       "speaker": "アキラ",
+       "audio_ref": "S01",
+       "display_text": "休憩いらないっす！",
+       "tts_text": "休憩いらないっす！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩いらないっす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-02",
+       "display_text": "アキラはもう、後半の1枚目をめくっている。",
+       "tts_text": "アキラはもう、後半のいちまいめをめくっている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラはもう",
+          "後半の1枚目をめくっている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l07",
+       "speaker": "リョウ",
+       "audio_ref": "S02",
+       "display_text": "後半の解き順、今のうちに調べとこう。",
+       "tts_text": "後半のときじゅん、今のうちに調べとこう。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半の解き順、今のうちに調べとこう"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-03",
+       "display_text": "検索窓には、もう文字が並んでいる。",
+       "tts_text": "検索窓には、もう文字が並んでいる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "検索窓には、もう文字が並んでいる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-03",
+       "display_text": "ミホは何も言わず、スマホを裏返して窓辺へ歩いた。",
+       "tts_text": "ミホはなにも言わず、スマホを裏返して、まどべへ歩いた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホは何も言わず",
+          "スマホを裏返して窓辺へ歩いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-03",
+       "display_text": "同じ机。同じテスト。同じ15分。休み方は、4人とも違った。",
+       "tts_text": "同じ机。同じテスト。同じじゅうごふん。休み方は、よにんとも違った。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ机",
+          "同じテスト"
+         ]
+        },
+        {
+         "lines": [
+          "同じ15分",
+          "休み方は、4人とも違った"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c02",
+     "shot": "classroom_medium",
+     "title": "15時15分、違和感",
+     "lines": [
+      {
+       "line_id": "s0_c02_l01",
+       "speaker": "先輩",
+       "audio_ref": "D02",
+       "display_text": "後半、スタート。",
+       "tts_text": "後半、スタート。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半、スタート"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l02",
+       "speaker": "タクヤ",
+       "audio_ref": "D02",
+       "display_text": "よーし、いける。",
+       "tts_text": "よーし、いける。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よーし、いける"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l03",
+       "speaker": "タクヤ",
+       "audio_ref": "D02",
+       "display_text": "あれ。さっきより、問題文が入ってこない。",
+       "tts_text": "あれ。さっきより、問題文が入ってこない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あれ",
+          "さっきより、問題文が入ってこない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l04",
+       "speaker": "タクヤ",
+       "audio_ref": "D02",
+       "display_text": "ちゃんと休んだのに。だるさも取れたのに。",
+       "tts_text": "ちゃんと休んだのに。だるさも取れたのに。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ちゃんと休んだのに",
+          "だるさも取れたのに"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "休むと、だるさは減る。",
+       "tts_text": "休むと、だるさは減る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休むと、だるさは減る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "でも、先に戻るのは気分のほうだ。",
+       "tts_text": "でも、先に戻るのは、気分のほうだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、先に戻るのは気分のほうだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "頭のキレまで戻るとは、限らない。",
+       "tts_text": "頭のキレまで戻るとは、限らない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "頭のキレまで戻るとは、限らない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "「休んだ気がする」は、あてにならない。",
+       "tts_text": "休んだ気がする、は、あてにならない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「休んだ気がする」は、あてにならない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c03",
+     "shot": "four_seat_wide",
+     "title": "大きな疑問を残してOPへ",
+     "lines": [
+      {
+       "line_id": "s0_c03_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "同じ15分。",
+       "tts_text": "同じじゅうごふん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ15分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "17時には、4人の答案がまるで違っていた。",
+       "tts_text": "じゅうしちじには、よにんの答案が、まるで違っていた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "17時には",
+          "4人の答案がまるで違っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N1-04",
+       "display_text": "本当の差が出たのは、翌朝だった。",
+       "tts_text": "本当の差が出たのは、よくあさだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "本当の差が出たのは、翌朝だった"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s1",
+   "title": "第1章：タクヤ編「5分だけ、のはずが」",
+   "cuts": [
+    {
+     "cut_id": "s1_c01",
+     "shot": "four_seat_wide",
+     "title": "15時、スマホを開く",
+     "lines": [
+      {
+       "line_id": "s1_c01_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-01",
+       "display_text": "15時。タイマーが動き出す。",
+       "tts_text": "じゅうごじ。タイマーが動き出す。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15時",
+          "タイマーが動き出す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-01",
+       "display_text": "前半の20問をいちばん早く終えたのは、タクヤだった。",
+       "tts_text": "前半のにじゅうもんを、いちばん早く終えたのは、タクヤだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "前半の20問をいちばん早く終えたのは",
+          "タクヤだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l03",
+       "speaker": "タクヤ",
+       "audio_ref": "S03",
+       "display_text": "前半、余裕だったな。後半もこの調子でいくわ。",
+       "tts_text": "前半、余裕だったな。後半もこの調子でいくわ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "前半、余裕だったな",
+          "後半もこの調子でいくわ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l04",
+       "speaker": "タクヤ",
+       "audio_ref": "S03",
+       "display_text": "5分。5分だけね。",
+       "tts_text": "ごふん。ごふんだけね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "5分",
+          "5分だけね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-02",
+       "display_text": "まず、SNS。",
+       "tts_text": "まず、エスエヌエス。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まず、SNS"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l06",
+       "speaker": "タクヤ",
+       "audio_ref": "S04",
+       "display_text": "え、これ新作？",
+       "tts_text": "え、これ新作？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "え、これ新作？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-03",
+       "display_text": "投稿の下に、お店のリンク。",
+       "tts_text": "投稿の下に、おみせのリンク。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "投稿の下に、お店のリンク"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l08",
+       "speaker": "タクヤ",
+       "audio_ref": "S05",
+       "display_text": "見るだけ。見るだけ。",
+       "tts_text": "見るだけ。見るだけ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見るだけ",
+          "見るだけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-04",
+       "display_text": "サイズを選ぶ。色を比べる。カートに入れる。",
+       "tts_text": "サイズを選ぶ。色を比べる。カートに入れる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "サイズを選ぶ",
+          "色を比べる"
+         ]
+        },
+        {
+         "lines": [
+          "カートに入れる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l10",
+       "speaker": "タクヤ",
+       "audio_ref": "S06",
+       "display_text": "買わないよ。入れとくだけ。",
+       "tts_text": "買わないよ。入れとくだけ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "買わないよ",
+          "入れとくだけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l11",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-05",
+       "display_text": "そこへ通知。",
+       "tts_text": "そこへ、通知。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこへ通知"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l12",
+       "speaker": "タクヤ",
+       "audio_ref": "S07",
+       "display_text": "あ、返さなきゃ。",
+       "tts_text": "あ、返さなきゃ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あ、返さなきゃ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l13",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-06",
+       "display_text": "返事を打つ。また通知。また返す。",
+       "tts_text": "返事を打つ。また通知。また返す。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "返事を打つ",
+          "また通知"
+         ]
+        },
+        {
+         "lines": [
+          "また返す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l14",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-06",
+       "display_text": "顔を上げると、アキラはもう後半を解いている。リョウは別の画面で何かを調べている。",
+       "tts_text": "顔を上げると、アキラはもう後半を解いている。リョウは別の画面で、なにかを調べている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "顔を上げると",
+          "アキラはもう後半を解いている"
+         ]
+        },
+        {
+         "lines": [
+          "リョウは別の画面で何かを調べている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l15",
+       "speaker": "タクヤ",
+       "audio_ref": "S08",
+       "display_text": "みんな、休憩なのに真面目か。",
+       "tts_text": "みんな、休憩なのにまじめか。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "みんな、休憩なのに真面目か"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l16",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-07",
+       "display_text": "また画面に戻る。",
+       "tts_text": "また画面に戻る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "また画面に戻る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l17",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-07",
+       "display_text": "気づけば、カートの中身は3つ。",
+       "tts_text": "気づけば、カートの中身はみっつ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "気づけば、カートの中身は3つ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l18",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-07",
+       "display_text": "5分のはずが、12分。",
+       "tts_text": "ごふんのはずが、じゅうにふん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "5分のはずが、12分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l19",
+       "speaker": "タクヤ",
+       "audio_ref": "S09",
+       "display_text": "うわ、12分！　でも、めっちゃリフレッシュしたわ。",
+       "tts_text": "うわ、じゅうにふん！ でも、めっちゃリフレッシュしたわ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "うわ、12分！",
+          "でも、めっちゃリフレッシュしたわ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l20",
+       "speaker": "タクヤ",
+       "audio_ref": "S09",
+       "display_text": "笑ったし、だるさも取れたし。休憩、大成功。",
+       "tts_text": "笑ったし、だるさも取れたし。休憩、大成功。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "笑ったし、だるさも取れたし",
+          "休憩、大成功"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l21",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-08",
+       "display_text": "本人は、本気でそう思っている。",
+       "tts_text": "本人は、本気でそう思っている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "本人は、本気でそう思っている"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c02",
+     "shot": "character_pov",
+     "title": "残り3分、窓辺のミホ",
+     "lines": [
+      {
+       "line_id": "s1_c02_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-08",
+       "display_text": "残り3分。ミホはまだ窓のそばにいる。",
+       "tts_text": "残り、さんぷん。ミホはまだ、窓のそばにいる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "残り3分",
+          "ミホはまだ窓のそばにいる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l02",
+       "speaker": "タクヤ",
+       "audio_ref": "D03",
+       "display_text": "ミホ、ずっと外見てるけど。何かいるの？",
+       "tts_text": "ミホ、ずっと外見てるけど。なにかいるの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、ずっと外見てるけど",
+          "何かいるの？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l03",
+       "speaker": "ミホ",
+       "audio_ref": "D03",
+       "display_text": "木。",
+       "tts_text": "き。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "木"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l04",
+       "speaker": "タクヤ",
+       "audio_ref": "D03",
+       "display_text": "木。",
+       "tts_text": "き。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "木"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-09",
+       "display_text": "タクヤには、もったいない3分に見えた。",
+       "tts_text": "タクヤには、もったいないさんぷんに見えた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤには、もったいない3分に見えた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c03",
+     "shot": "classroom_medium",
+     "title": "後半、21問目で止まる",
+     "lines": [
+      {
+       "line_id": "s1_c03_l01",
+       "speaker": "先輩",
+       "audio_ref": "S10",
+       "display_text": "後半、スタート。",
+       "tts_text": "後半、スタート。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半、スタート"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-10",
+       "display_text": "21問目。文章題。",
+       "tts_text": "にじゅういちもんめ。ぶんしょうだい。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "21問目",
+          "文章題"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l03",
+       "speaker": "タクヤ",
+       "audio_ref": "S11",
+       "display_text": "よし、いける。",
+       "tts_text": "よし、いける。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よし、いける"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-11",
+       "display_text": "一行目を読む。二行目に入る。",
+       "tts_text": "いちぎょうめを読む。にぎょうめに入る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "一行目を読む",
+          "二行目に入る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-11",
+       "display_text": "ポケットの中で、スマホが一回震えた気がした。",
+       "tts_text": "ポケットの中で、スマホがいっかい震えた気がした。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ポケットの中で",
+          "スマホが一回震えた気がした"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l06",
+       "speaker": "タクヤ",
+       "audio_ref": "S12",
+       "display_text": "あれ。もう一回読も。",
+       "tts_text": "あれ。もういっかい読も。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あれ",
+          "もう一回読も"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-12",
+       "display_text": "二回目。数字は追える。でも、何を聞かれているかがつかめない。",
+       "tts_text": "にかいめ。数字は追える。でも、なにを聞かれているかが、つかめない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "二回目",
+          "数字は追える"
+         ]
+        },
+        {
+         "lines": [
+          "でも、何を聞かれているかがつかめない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-12",
+       "display_text": "21問目のまま、3分が過ぎた。",
+       "tts_text": "にじゅういちもんめのまま、さんぷんが過ぎた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "21問目のまま、3分が過ぎた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l09",
+       "speaker": "タクヤ",
+       "audio_ref": "S13",
+       "display_text": "おかしいな。休んだのに。",
+       "tts_text": "おかしいな。休んだのに。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "おかしいな",
+          "休んだのに"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-13",
+       "display_text": "タクヤはその言葉を、二回つぶやいた。",
+       "tts_text": "タクヤはその言葉を、にかい、つぶやいた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤはその言葉を、二回つぶやいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l11",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-13",
+       "display_text": "22問目。23問目。解ける。でも遅い。",
+       "tts_text": "にじゅうにもんめ。にじゅうさんもんめ。解ける。でも、遅い。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "22問目",
+          "23問目"
+         ]
+        },
+        {
+         "lines": [
+          "解ける",
+          "でも遅い"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l12",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-13",
+       "display_text": "26問目。計算は合っている。なのに、答えの欄には途中の数字を書いた。",
+       "tts_text": "にじゅうろくもんめ。計算は合っている。なのに、答えのらんには、途中の数字を書いた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "26問目",
+          "計算は合っている"
+         ]
+        },
+        {
+         "lines": [
+          "なのに",
+          "答えの欄には途中の数字を書いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l13",
+       "speaker": "タクヤ",
+       "audio_ref": "S14",
+       "display_text": "よし、次。",
+       "tts_text": "よし、次。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よし、次"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l14",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-14",
+       "display_text": "本人は気づいていない。",
+       "tts_text": "本人は、気づいていない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "本人は気づいていない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l15",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-14",
+       "display_text": "ペンを置くたび、右手がポケットへ動く。",
+       "tts_text": "ペンを置くたび、みぎてがポケットへ動く。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ペンを置くたび、右手がポケットへ動く"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l16",
+       "speaker": "タクヤ（心の声）",
+       "audio_ref": "S15",
+       "display_text": "いや、今はテスト中。",
+       "tts_text": "いや、今はテスト中。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いや、今はテスト中"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l17",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-15",
+       "display_text": "手を戻し、また一行目から読み直す。",
+       "tts_text": "手を戻し、また、いちぎょうめから読み直す。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "手を戻し、また一行目から読み直す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l18",
+       "speaker": "タクヤ（心の声）",
+       "audio_ref": "S16",
+       "display_text": "まあ、後半はみんな疲れてるし。",
+       "tts_text": "まあ、後半はみんな疲れてるし。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まあ、後半はみんな疲れてるし"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l19",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-16",
+       "display_text": "顔を上げると、アキラのペンが止まらず走っている。",
+       "tts_text": "顔を上げると、アキラのペンが、止まらずに走っている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "顔を上げると",
+          "アキラのペンが止まらず走っている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c03_l20",
+       "speaker": "タクヤ",
+       "audio_ref": "D04",
+       "display_text": "アキラ、休憩してないのに速っ。",
+       "tts_text": "アキラ、休憩してないのに、はやっ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラ、休憩してないのに速っ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c04",
+     "shot": "classroom_medium",
+     "title": "17時、手応えだけがある",
+     "lines": [
+      {
+       "line_id": "s1_c04_l01",
+       "speaker": "先輩",
+       "audio_ref": "D04",
+       "display_text": "そこまで。",
+       "tts_text": "そこまで。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこまで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l02",
+       "speaker": "タクヤ",
+       "audio_ref": "D04",
+       "display_text": "いやー、休憩がうまくいったからさ。後半もいけた気がする！",
+       "tts_text": "いやー、休憩がうまくいったからさ。後半もいけた気がする！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いやー、休憩がうまくいったからさ",
+          "後半もいけた気がする！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l03",
+       "speaker": "先輩",
+       "audio_ref": "D04",
+       "display_text": "タクヤ。休憩、どうだった？",
+       "tts_text": "タクヤ。休憩、どうだったの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤ",
+          "休憩、どうだった？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l04",
+       "speaker": "タクヤ",
+       "audio_ref": "D04",
+       "display_text": "最高でした。ちゃんと休めたんで。",
+       "tts_text": "最高でした。ちゃんと休めたんで。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最高でした",
+          "ちゃんと休めたんで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l05",
+       "speaker": "先輩",
+       "audio_ref": "D04",
+       "display_text": "後半は？",
+       "tts_text": "後半は？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半は？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l06",
+       "speaker": "タクヤ",
+       "audio_ref": "D04",
+       "display_text": "後半は、まあ、まあまあ？",
+       "tts_text": "後半は。 まあ、まあまあ？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半は、まあ、まあまあ？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l07",
+       "speaker": "先輩",
+       "audio_ref": "D04",
+       "display_text": "そっか。",
+       "tts_text": "そっか。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そっか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-17",
+       "display_text": "答案の裏は、まだ誰も見ていない。",
+       "tts_text": "答案の裏は、まだ誰も見ていない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "答案の裏は、まだ誰も見ていない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c05",
+     "shot": "four_seat_wide",
+     "title": "4席の引き構図",
+     "lines": [
+      {
+       "line_id": "s1_c05_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N2-17",
+       "display_text": "一方、休憩を一秒も取らなかった男がいる。",
+       "tts_text": "いっぽう、休憩をいちびょうも取らなかった男がいる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "一方",
+          "休憩を一秒も取らなかった男がいる"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s2",
+   "title": "第2章：アキラ編「止まらない男が止まった3分」",
+   "cuts": [
+    {
+     "cut_id": "s2_c01",
+     "shot": "character_close",
+     "title": "休憩ゼロで後半へ",
+     "lines": [
+      {
+       "line_id": "s2_c01_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-01",
+       "display_text": "15時。タイマーが鳴った瞬間。",
+       "tts_text": "じゅうごじ。タイマーが鳴った瞬間。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15時",
+          "タイマーが鳴った瞬間"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l02",
+       "speaker": "アキラ",
+       "audio_ref": "S17",
+       "display_text": "休憩いらないっす！",
+       "tts_text": "休憩いらないっす！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩いらないっす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-02",
+       "display_text": "アキラは15分を丸ごと問題に使うと決めた。",
+       "tts_text": "アキラは、じゅうごふんを丸ごと、問題に使うと決めた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラは15分を丸ごと",
+          "問題に使うと決めた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l04",
+       "speaker": "アキラ",
+       "audio_ref": "S18",
+       "display_text": "みんなが休んでるうちに、差をつける。",
+       "tts_text": "みんなが休んでるうちに、差をつける。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "みんなが休んでるうちに、差をつける"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-03",
+       "display_text": "21問目。22問目。23問目。",
+       "tts_text": "にじゅういちもんめ。にじゅうにもんめ。にじゅうさんもんめ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "21問目",
+          "22問目"
+         ]
+        },
+        {
+         "lines": [
+          "23問目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-03",
+       "display_text": "速い。止まらない。",
+       "tts_text": "速い。止まらない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "速い",
+          "止まらない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l07",
+       "speaker": "アキラ",
+       "audio_ref": "S19",
+       "display_text": "前半の勢い、まだ残ってる！",
+       "tts_text": "前半の勢い、まだ残ってる！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "前半の勢い、まだ残ってる！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-04",
+       "display_text": "15分後。ほかの3人が戻ったとき、アキラはもう26問目にいた。",
+       "tts_text": "じゅうごふんご。ほかのさんにんが戻ったとき、アキラはもう、にじゅうろくもんめにいた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15分後"
+         ]
+        },
+        {
+         "lines": [
+          "ほかの3人が戻ったとき",
+          "アキラはもう26問目にいた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c02",
+     "shot": "classroom_medium",
+     "title": "28問目でガス欠",
+     "lines": [
+      {
+       "line_id": "s2_c02_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-04",
+       "display_text": "16時10分。28問目。",
+       "tts_text": "じゅうろくじ、じゅっぷん。にじゅうはちもんめ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "16時10分",
+          "28問目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-04",
+       "display_text": "問題文を読む。数字が目に入る。でも頭の中で並ばない。",
+       "tts_text": "問題文を読む。数字が目に入る。でも、頭の中で並ばない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "問題文を読む",
+          "数字が目に入る"
+         ]
+        },
+        {
+         "lines": [
+          "でも頭の中で並ばない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l03",
+       "speaker": "アキラ",
+       "audio_ref": "S20",
+       "display_text": "あれ。",
+       "tts_text": "あれ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あれ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-05",
+       "display_text": "もう一度読む。ペン先が紙の上で止まった。",
+       "tts_text": "もういちど読む。ペンさきが、紙の上で止まった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "もう一度読む",
+          "ペン先が紙の上で止まった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l05",
+       "speaker": "アキラ（心の声）",
+       "audio_ref": "S21",
+       "display_text": "止まるな。気合いだ。",
+       "tts_text": "止まるな。気合いだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "止まるな",
+          "気合いだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-06",
+       "display_text": "叩いても解けない。",
+       "tts_text": "たたいても、解けない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "叩いても解けない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-06",
+       "display_text": "額が熱い。肩が固い。さっきまでの勢いがない。",
+       "tts_text": "ひたいが熱い。肩が固い。さっきまでの勢いがない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "額が熱い",
+          "肩が固い"
+         ]
+        },
+        {
+         "lines": [
+          "さっきまでの勢いがない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l08",
+       "speaker": "先輩",
+       "audio_ref": "D05",
+       "display_text": "アキラ。3分だけ、立って。",
+       "tts_text": "アキラ。さんぷんだけ、立って。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラ",
+          "3分だけ、立って"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l09",
+       "speaker": "アキラ",
+       "audio_ref": "D05",
+       "display_text": "いや、時間がもったいないっす。",
+       "tts_text": "いや、時間がもったいないっす。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いや、時間がもったいないっす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l10",
+       "speaker": "先輩",
+       "audio_ref": "D05",
+       "display_text": "3分。",
+       "tts_text": "さんぷん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l11",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-07",
+       "display_text": "渋々立ち上がり、廊下で伸びをして水を一口。",
+       "tts_text": "しぶしぶ立ち上がり、廊下で伸びをして、水をひとくち。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "渋々立ち上がり",
+          "廊下で伸びをして水を一口"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c03",
+     "shot": "hallway",
+     "title": "廊下のカット",
+     "lines": [
+      {
+       "line_id": "s2_c03_l01",
+       "speaker": "アキラ",
+       "audio_ref": "S22",
+       "display_text": "お。",
+       "tts_text": "お。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "お"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-08",
+       "display_text": "肩が軽い。目が開く。",
+       "tts_text": "肩が軽い。目が開く。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "肩が軽い",
+          "目が開く"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l03",
+       "speaker": "アキラ",
+       "audio_ref": "S23",
+       "display_text": "復活！　3分で戻ったぞ！",
+       "tts_text": "復活！ さんぷんで戻ったぞ！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "復活！",
+          "3分で戻ったぞ！"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c04",
+     "shot": "classroom_medium",
+     "title": "戻ったもの、戻らなかったもの",
+     "lines": [
+      {
+       "line_id": "s2_c04_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-09",
+       "display_text": "席に戻る。28問目、解ける。29問目、30問目。また速い。",
+       "tts_text": "席に戻る。にじゅうはちもんめ、解ける。にじゅうきゅうもんめ、さんじゅうもんめ。また速い。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "席に戻る",
+          "28問目、解ける"
+         ]
+        },
+        {
+         "lines": [
+          "29問目、30問目",
+          "また速い"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l02",
+       "speaker": "アキラ",
+       "audio_ref": "S24",
+       "display_text": "やっぱ休憩なんて、3分で十分なんだよ！",
+       "tts_text": "やっぱ休憩なんて、さんぷんで、じゅうぶんなんだよ！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "やっぱ休憩なんて",
+          "3分で十分なんだよ！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-10",
+       "display_text": "38問目。",
+       "tts_text": "さんじゅうはちもんめ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "38問目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-10",
+       "display_text": "最後の3問は、長い文章と図を組み合わせた重い問題だった。",
+       "tts_text": "最後のさんもんは、長い文章と図を組み合わせた、重い問題だった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最後の3問は、長い文章と",
+          "図を組み合わせた重い問題だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-10",
+       "display_text": "読む。図を見る。また読む。",
+       "tts_text": "読む。図を見る。また読む。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "読む",
+          "図を見る"
+         ]
+        },
+        {
+         "lines": [
+          "また読む"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-10",
+       "display_text": "気力はある。でも、頭が奥まで届かない。",
+       "tts_text": "気力はある。でも、頭が奥まで届かない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "気力はある",
+          "でも、頭が奥まで届かない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l07",
+       "speaker": "先輩",
+       "audio_ref": "D06",
+       "display_text": "そこまで。",
+       "tts_text": "そこまで。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこまで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l08",
+       "speaker": "先輩",
+       "audio_ref": "D06",
+       "display_text": "アキラ。最後の3問は？",
+       "tts_text": "アキラ。最後のさんもんは？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラ",
+          "最後の3問は？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l09",
+       "speaker": "アキラ",
+       "audio_ref": "D06",
+       "display_text": "空欄っす。",
+       "tts_text": "くうらんっす。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "空欄っす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l10",
+       "speaker": "アキラ",
+       "audio_ref": "D06",
+       "display_text": "3分で戻ったはずなのに。なんで最後だけ。",
+       "tts_text": "さんぷんで戻ったはずなのに。なんで最後だけ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3分で戻ったはずなのに",
+          "なんで最後だけ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c05",
+     "shot": "diagram_panel",
+     "title": "データ①　気分は戻る、頭のキレは",
+     "lines": [
+      {
+       "line_id": "s2_c05_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "作業の合間の、10分未満の小さな休憩。",
+       "tts_text": "作業の合間の、じゅっぷんみまんの、小さな休憩。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "作業の合間の、10分未満の小さな休憩"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "その効き目をまとめた研究がある。",
+       "tts_text": "その、ききめをまとめた研究がある。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その効き目をまとめた研究がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "集めたのは19の文献、合わせて2,335人。",
+       "tts_text": "集めたのは、じゅうきゅうのぶんけん。合わせて、にせんさんびゃくさんじゅうごにん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "集めたのは19の文献",
+          "合わせて2,335人"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "小さな休憩のあと、活力は上がった。",
+       "tts_text": "小さな休憩のあと、活力は上がった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "小さな休憩のあと、活力は上がった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "疲れは減った。",
+       "tts_text": "疲れは、減った。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "疲れは減った"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "でも、作業の成績にはっきりした差は出なかった。",
+       "tts_text": "でも、作業の成績に、はっきりした差は出なかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、作業の成績に",
+          "はっきりした差は出なかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "差が出たのは、頭をあまり使わない作業だけ。",
+       "tts_text": "差が出たのは、頭をあまり使わない作業だけ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "差が出たのは",
+          "頭をあまり使わない作業だけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "休憩が長いほど、成績への効き目は大きくなる傾向もあった。",
+       "tts_text": "休憩が長いほど、成績へのききめは、大きくなる傾向もあった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩が長いほど、成績への",
+          "効き目は大きくなる傾向もあった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "短い休憩は、気力を戻す。でも、重い問題を解く力までは戻しきれない。",
+       "tts_text": "短い休憩は、気力を戻す。でも、重い問題を解く力までは、戻しきれない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "短い休憩は、気力を戻す"
+         ]
+        },
+        {
+         "lines": [
+          "でも",
+          "重い問題を解く力までは戻しきれない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-11",
+       "display_text": "重い作業のあとは、10分を超えて休んだほうがいい。",
+       "tts_text": "重い作業のあとは、じゅっぷんを超えて休んだほうがいい。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "重い作業のあとは",
+          "10分を超えて休んだほうがいい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c05_l11",
+       "speaker": "アキラ",
+       "audio_ref": "S25",
+       "display_text": "俺の3分、気合いだけ戻してたのか。",
+       "tts_text": "俺のさんぷん、気合いだけ戻してたのか。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺の3分、気合いだけ戻してたのか"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c06",
+     "shot": "teacher_desk",
+     "title": "第1章の回収　二枚の答案",
+     "lines": [
+      {
+       "line_id": "s2_c06_l01",
+       "speaker": "先輩",
+       "audio_ref": "D07",
+       "display_text": "ちょっと、二人とも。",
+       "tts_text": "ちょっと、ふたりとも。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ちょっと、二人とも"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l02",
+       "speaker": "タクヤ",
+       "audio_ref": "D07",
+       "display_text": "え、俺も？",
+       "tts_text": "え、俺も？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "え、俺も？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "先輩が、二人の後半の答案を並べた。",
+       "tts_text": "先輩が、ふたりの後半の答案を並べた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先輩が、二人の後半の答案を並べた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "休憩を取らなかったアキラ。12分、スマホで休んだタクヤ。",
+       "tts_text": "休憩を取らなかったアキラ。じゅうにふん、スマホで休んだタクヤ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩を取らなかったアキラ",
+          "12分、スマホで休んだタクヤ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "ある大学で、414人の学生が20問の言葉のパズルを解いた。",
+       "tts_text": "ある大学で、よんひゃくじゅうよにんの学生が、にじゅうもんの言葉のパズルを解いた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ある大学で、414人の学生が",
+          "20問の言葉のパズルを解いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "文字を並べ替えて単語を作る問題だ。",
+       "tts_text": "文字を並べ替えて、単語を作る問題だ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "文字を並べ替えて単語を作る問題だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "途中の休憩でやるのは、買い物。",
+       "tts_text": "途中の休憩でやるのは、買い物。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "途中の休憩でやるのは、買い物"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "架空のリストから予算内で3品を選び、理由も書く。",
+       "tts_text": "かくうのリストから、よさんないで、さんぴんを選び、理由も書く。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "架空のリストから予算内で3品を選び",
+          "理由も書く"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "これをスマホでやる人、紙のチラシでやる人、パソコンでやる人。",
+       "tts_text": "これを、スマホでやる人。紙のチラシでやる人。パソコンでやる人。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これをスマホでやる人",
+          "紙のチラシでやる人、パソコンでやる人"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-12",
+       "display_text": "それに、休憩なしで解き続ける人。",
+       "tts_text": "それに、休憩なしで、解き続ける人。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それに、休憩なしで解き続ける人"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l11",
+       "speaker": "タクヤ",
+       "audio_ref": "S26",
+       "display_text": "買い物って、俺がやってたやつじゃん。",
+       "tts_text": "買い物って、俺がやってたやつじゃん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "買い物って、俺がやってたやつじゃん"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l12",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-13",
+       "display_text": "後半のパズル。スマホで休んだ人は、紙やパソコンの人より19%長くかかった。",
+       "tts_text": "後半のパズル。スマホで休んだ人は、紙やパソコンの人より、じゅうきゅうパーセント長くかかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半のパズル",
+          "スマホで休んだ人は"
+         ]
+        },
+        {
+         "lines": [
+          "紙やパソコンの人より",
+          "19%長くかかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l13",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-13",
+       "display_text": "正解数も22%少なかった。",
+       "tts_text": "正解数も、にじゅうにパーセント少なかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "正解数も22%少なかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l14",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-13",
+       "display_text": "スピードと効率は、休憩なしの人と同じレベルだった。",
+       "tts_text": "スピードと効率は、休憩なしの人と、同じレベルだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スピードと効率は",
+          "休憩なしの人と同じレベルだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l15",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-13",
+       "display_text": "スマホでやったのはSNSじゃない。ただの買い物リストだ。",
+       "tts_text": "スマホでやったのは、エスエヌエスじゃない。ただの買い物リストだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スマホでやったのはSNSじゃない",
+          "ただの買い物リストだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l16",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-13",
+       "display_text": "スマホで休んだ時間は、休まなかった時間とほぼ同じだった。",
+       "tts_text": "スマホで休んだ時間は、休まなかった時間と、ほぼ同じだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スマホで休んだ時間は",
+          "休まなかった時間とほぼ同じだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l17",
+       "speaker": "タクヤ",
+       "audio_ref": "D08",
+       "display_text": "12分も休んだのに？",
+       "tts_text": "じゅうにふんも、休んだのに？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "12分も休んだのに？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l18",
+       "speaker": "先輩",
+       "audio_ref": "D08",
+       "display_text": "休んだ気がしたのは、本当だと思うよ。",
+       "tts_text": "休んだ気がしたのは、本当だと思うよ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休んだ気がしたのは、本当だと思うよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l19",
+       "speaker": "タクヤ",
+       "audio_ref": "D08",
+       "display_text": "気分は、戻ってたんだ。",
+       "tts_text": "気分は、戻ってたんだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "気分は、戻ってたんだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l20",
+       "speaker": "アキラ",
+       "audio_ref": "D09",
+       "display_text": "で、頭は戻ってなかったと。",
+       "tts_text": "で、頭は戻ってなかったと。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "で、頭は戻ってなかったと"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l21",
+       "speaker": "タクヤ",
+       "audio_ref": "D09",
+       "display_text": "アキラに言われたくない！",
+       "tts_text": "アキラに言われたくない！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラに言われたくない！"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c07",
+     "shot": "four_seat_wide",
+     "title": "4席へ戻る",
+     "lines": [
+      {
+       "line_id": "s2_c07_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-14",
+       "display_text": "休み方は正反対に見えた二人。でも、後半の答案はよく似ていた。",
+       "tts_text": "休み方は、正反対に見えたふたり。でも、後半の答案は、よく似ていた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休み方は正反対に見えた二人",
+          "でも、後半の答案はよく似ていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c07_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-14",
+       "display_text": "その横で、4人でいちばん迷いのない答案がある。",
+       "tts_text": "その横で、よにんで、いちばん迷いのない答案がある。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その横で",
+          "4人でいちばん迷いのない答案がある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c07_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N3-14",
+       "display_text": "リョウの答案だ。",
+       "tts_text": "リョウの答案だ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウの答案だ"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s3",
+   "title": "第3章：リョウ編「一番いい点と、眠れない夜」",
+   "cuts": [
+    {
+     "cut_id": "s3_c01",
+     "shot": "character_close",
+     "title": "15分を「使う」",
+     "lines": [
+      {
+       "line_id": "s3_c01_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-01",
+       "display_text": "15時。タイマーが鳴る。",
+       "tts_text": "じゅうごじ。タイマーが鳴る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15時",
+          "タイマーが鳴る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l02",
+       "speaker": "リョウ",
+       "audio_ref": "S27",
+       "display_text": "15分か。使い方次第で、得点になるな。",
+       "tts_text": "じゅうごふんか。使い方しだいで、得点になるな。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15分か",
+          "使い方次第で、得点になるな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-02",
+       "display_text": "検索窓に打ち込む。「テスト、後半、時間配分」。",
+       "tts_text": "検索窓に打ち込む。テスト、後半、時間配分。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "検索窓に打ち込む",
+          "「テスト、後半、時間配分」"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-02",
+       "display_text": "記事を3本読み、共通点をノートに書き出す。",
+       "tts_text": "記事をさんぼん読み、共通点を、ノートに書き出す。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "記事を3本読み",
+          "共通点をノートに書き出す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l05",
+       "speaker": "リョウ",
+       "audio_ref": "S28",
+       "display_text": "計算から先に片づける。文章題はその次。図の問題は最後にまとめる。",
+       "tts_text": "計算から先に片づける。ぶんしょうだいは、その次。図の問題は、最後にまとめる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "計算から先に片づける",
+          "文章題はその次"
+         ]
+        },
+        {
+         "lines": [
+          "図の問題は最後にまとめる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-03",
+       "display_text": "後半20問の解き順が、一本の線になった。",
+       "tts_text": "後半にじゅうもんのときじゅんが、いっぽんの線になった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半20問の解き順が",
+          "一本の線になった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l07",
+       "speaker": "リョウ",
+       "audio_ref": "S29",
+       "display_text": "よし。あと7分。",
+       "tts_text": "よし。あと、ななふん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よし",
+          "あと7分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-04",
+       "display_text": "次に開いたのは、明日の予定表。",
+       "tts_text": "次に開いたのは、あしたの予定表。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "次に開いたのは、明日の予定表"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l09",
+       "speaker": "リョウ",
+       "audio_ref": "S30",
+       "display_text": "明日は9時から課題。昼までにレポートの下書き。夕方に資料の確認。",
+       "tts_text": "あしたは、くじから課題。昼までに、レポートのしたがき。夕方に、資料の確認。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "明日は9時から課題",
+          "昼までにレポートの下書き"
+         ]
+        },
+        {
+         "lines": [
+          "夕方に資料の確認"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-05",
+       "display_text": "予定表の空欄が、一つずつ埋まっていく。",
+       "tts_text": "予定表の空欄が、ひとつずつ埋まっていく。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "予定表の空欄が、一つずつ埋まっていく"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l11",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-05",
+       "display_text": "顔を上げると、タクヤはスマホで笑い、ミホは窓の外を見ている。",
+       "tts_text": "顔を上げると、タクヤはスマホで笑い、ミホは窓の外を見ている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "顔を上げると、タクヤはスマホで笑い",
+          "ミホは窓の外を見ている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l12",
+       "speaker": "リョウ（心の声）",
+       "audio_ref": "S31",
+       "display_text": "15分、何もしないのはもったいない。",
+       "tts_text": "じゅうごふん、なにもしないのは、もったいない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15分、何もしないのはもったいない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l13",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-06",
+       "display_text": "リョウはこの15分を、一秒も無駄にしなかった。",
+       "tts_text": "リョウは、このじゅうごふんを、いちびょうも無駄にしなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウはこの15分を",
+          "一秒も無駄にしなかった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c02",
+     "shot": "classroom_medium",
+     "title": "段取りどおりの後半",
+     "lines": [
+      {
+       "line_id": "s3_c02_l01",
+       "speaker": "先輩",
+       "audio_ref": "S32",
+       "display_text": "後半、スタート。",
+       "tts_text": "後半、スタート。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半、スタート"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-07",
+       "display_text": "計算問題から。迷わない。",
+       "tts_text": "計算問題から。迷わない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "計算問題から",
+          "迷わない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-07",
+       "display_text": "文章題も、ノートに書いた順番どおりに進む。",
+       "tts_text": "ぶんしょうだいも、ノートに書いた順番どおりに進む。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "文章題も",
+          "ノートに書いた順番どおりに進む"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-07",
+       "display_text": "タクヤが21問目で止まっていても、アキラが28問目でおでこを叩いていても。",
+       "tts_text": "タクヤが、にじゅういちもんめで止まっていても。アキラが、にじゅうはちもんめで、おでこをたたいていても。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤが21問目で止まっていても",
+          "アキラが28問目で"
+         ]
+        },
+        {
+         "lines": [
+          "おでこを叩いていても"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-07",
+       "display_text": "リョウのペンは走り続けた。",
+       "tts_text": "リョウのペンは、走り続けた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウのペンは走り続けた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-07",
+       "display_text": "最後の図の問題。重い3問。",
+       "tts_text": "最後の図の問題。重いさんもん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最後の図の問題",
+          "重い3問"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l07",
+       "speaker": "リョウ",
+       "audio_ref": "S33",
+       "display_text": "ここに時間を残しておいたんだ。",
+       "tts_text": "ここに時間を残しておいたんだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ここに時間を残しておいたんだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-08",
+       "display_text": "残り12分。3問とも埋まった。",
+       "tts_text": "残り、じゅうにふん。さんもんとも、埋まった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "残り12分",
+          "3問とも埋まった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l09",
+       "speaker": "先輩",
+       "audio_ref": "S34",
+       "display_text": "そこまで。",
+       "tts_text": "そこまで。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこまで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c02_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-09",
+       "display_text": "4人でいちばん高い点は、リョウだった。",
+       "tts_text": "よにんで、いちばん高い点は、リョウだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "4人でいちばん高い点は、リョウだった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c03",
+     "shot": "classroom_medium",
+     "title": "17時、もう明日へ",
+     "lines": [
+      {
+       "line_id": "s3_c03_l01",
+       "speaker": "先輩",
+       "audio_ref": "D10",
+       "display_text": "リョウ、休憩はちゃんと取れた？",
+       "tts_text": "リョウ、休憩はちゃんと取れたの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウ、休憩はちゃんと取れた？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l02",
+       "speaker": "リョウ",
+       "audio_ref": "D10",
+       "display_text": "はい。効率よく使えました。",
+       "tts_text": "はい。効率よく使えました。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "はい",
+          "効率よく使えました"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l03",
+       "speaker": "リョウ",
+       "audio_ref": "D10",
+       "display_text": "明日の段取りも、もう組んであるんで。",
+       "tts_text": "あしたのだんどりも、もう組んであるんで。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "明日の段取りも、もう組んであるんで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l04",
+       "speaker": "ミホ",
+       "audio_ref": "D11",
+       "display_text": "今日は、もう終わりだよ。",
+       "tts_text": "今日は、もう終わりだよ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日は、もう終わりだよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l05",
+       "speaker": "リョウ",
+       "audio_ref": "D11",
+       "display_text": "うん。分かってる。",
+       "tts_text": "うん。分かってる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "うん",
+          "分かってる"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c04",
+     "shot": "station_platform",
+     "title": "駅のホーム。夕方",
+     "lines": [
+      {
+       "line_id": "s3_c04_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-10",
+       "display_text": "帰り道。駅のホームで、リョウはまた予定表を開いた。",
+       "tts_text": "帰り道。駅のホームで、リョウはまた、予定表を開いた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "帰り道"
+         ]
+        },
+        {
+         "lines": [
+          "駅のホームで",
+          "リョウはまた予定表を開いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l02",
+       "speaker": "リョウ",
+       "audio_ref": "S35",
+       "display_text": "レポートの下書き、昼までで足りるか？",
+       "tts_text": "レポートのしたがき、昼までで足りるかな？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "レポートの下書き、昼までで足りるか？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c04_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-11",
+       "display_text": "答えは出ない。電車が来ても、指は画面の上にあった。",
+       "tts_text": "答えは出ない。電車が来ても、指は画面の上にあった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "答えは出ない",
+          "電車が来ても、指は画面の上にあった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c05",
+     "shot": "ryo_room_night",
+     "title": "眠れない夜",
+     "lines": [
+      {
+       "line_id": "s3_c05_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-11",
+       "display_text": "夜11時。電気を消した。",
+       "tts_text": "よる、じゅういちじ。電気を消した。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "夜11時",
+          "電気を消した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-11",
+       "display_text": "体もまぶたも重い。",
+       "tts_text": "体も、まぶたも重い。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "体もまぶたも重い"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-11",
+       "display_text": "なのに、頭の中で明日の予定表が勝手に動き出す。",
+       "tts_text": "なのに、頭の中で、あしたの予定表が、勝手に動き出す。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なのに",
+          "頭の中で明日の予定表が勝手に動き出す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l04",
+       "speaker": "リョウ（心の声）",
+       "audio_ref": "S36",
+       "display_text": "9時から課題。いや、先にメールを返したほうがいい。",
+       "tts_text": "くじから課題。いや、先にメールを返したほうがいい。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "9時から課題",
+          "いや、先にメールを返したほうがいい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l05",
+       "speaker": "リョウ（心の声）",
+       "audio_ref": "S36",
+       "display_text": "それなら、下書きは11時から。資料の確認は、夕方で間に合うか。",
+       "tts_text": "それなら、したがきは、じゅういちじから。資料の確認は、夕方で間に合うか。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それなら、下書きは11時から",
+          "資料の確認は、夕方で間に合うか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-12",
+       "display_text": "組み直す。また組み直す。",
+       "tts_text": "組み直す。また、組み直す。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "組み直す",
+          "また組み直す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-12",
+       "display_text": "夜中の0時半。リョウは枕元のスマホを取った。",
+       "tts_text": "夜中の、れいじはん。リョウは、まくらもとのスマホを取った。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "夜中の0時半",
+          "リョウは枕元のスマホを取った"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l08",
+       "speaker": "リョウ",
+       "audio_ref": "S37",
+       "display_text": "忘れないうちに、書いとこう。",
+       "tts_text": "忘れないうちに、書いとこう。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "忘れないうちに、書いとこう"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-13",
+       "display_text": "予定表を直す。画面の光が天井を白く照らす。",
+       "tts_text": "予定表を直す。画面の光が、天井を白く照らす。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "予定表を直す",
+          "画面の光が天井を白く照らす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-13",
+       "display_text": "スマホを置き、目を閉じる。",
+       "tts_text": "スマホを置き、目を閉じる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スマホを置き、目を閉じる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l11",
+       "speaker": "リョウ（心の声）",
+       "audio_ref": "S38",
+       "display_text": "資料の確認、やっぱり朝イチか。",
+       "tts_text": "資料の確認、やっぱり、あさイチか。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "資料の確認、やっぱり朝イチか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l12",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-14",
+       "display_text": "時計の針が1時を回る。",
+       "tts_text": "時計の針が、いちじを回る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "時計の針が1時を回る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l13",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-14",
+       "display_text": "今日のテストはもう終わっている。",
+       "tts_text": "今日のテストは、もう終わっている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日のテストはもう終わっている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l14",
+       "speaker": "ナレーション",
+       "audio_ref": "N4-14",
+       "display_text": "でも、リョウの休憩はまだ終わっていなかった。",
+       "tts_text": "でも、リョウの休憩は、まだ終わっていなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも",
+          "リョウの休憩はまだ終わっていなかった"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s4",
+   "title": "第4章：ミホ編「最下位スタートの15分」",
+   "cuts": [
+    {
+     "cut_id": "s4_c01",
+     "shot": "character_close",
+     "title": "付箋のルール",
+     "lines": [
+      {
+       "line_id": "s4_c01_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-01",
+       "display_text": "15時。タイマーが鳴る。",
+       "tts_text": "じゅうごじ。タイマーが鳴る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15時",
+          "タイマーが鳴る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-01",
+       "display_text": "ミホは机の端の付箋に目をやった。",
+       "tts_text": "ミホは、つくえのはしの、ふせんに目をやった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホは机の端の付箋に目をやった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-01",
+       "display_text": "一つ。10分以上、休む。",
+       "tts_text": "ひとつ。じゅっぷんいじょう、休む。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "一つ",
+          "10分以上、休む"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-01",
+       "display_text": "二つ。画面を見ない。",
+       "tts_text": "ふたつ。画面を見ない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "二つ",
+          "画面を見ない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-01",
+       "display_text": "三つ。外を見る。",
+       "tts_text": "みっつ。外を見る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "三つ",
+          "外を見る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c01_l06",
+       "speaker": "ミホ",
+       "audio_ref": "S39",
+       "display_text": "休憩のたびに迷いたくないから。先に決めておいた。",
+       "tts_text": "休憩のたびに、迷いたくないから。先に決めておいた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩のたびに迷いたくないから",
+          "先に決めておいた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c02",
+     "shot": "window_side",
+     "title": "窓辺。ミホの背中ごしに窓の外の木",
+     "lines": [
+      {
+       "line_id": "s4_c02_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-02",
+       "display_text": "席を立ち、窓辺へ。",
+       "tts_text": "席を立ち、まどべへ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "席を立ち、窓辺へ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-02",
+       "display_text": "外には一本の木。",
+       "tts_text": "外には、いっぽんの木。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "外には一本の木"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-02",
+       "display_text": "風が吹く。葉が揺れる。枝の向こうを、雲がゆっくり流れていく。",
+       "tts_text": "風が吹く。葉が揺れる。枝の向こうを、雲がゆっくり流れていく。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "風が吹く",
+          "葉が揺れる"
+         ]
+        },
+        {
+         "lines": [
+          "枝の向こうを、雲がゆっくり流れていく"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c02_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-02",
+       "display_text": "何も考えない。目に入るものをただ追う。",
+       "tts_text": "なにも考えない。目に入るものを、ただ追う。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "何も考えない",
+          "目に入るものをただ追う"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c03",
+     "shot": "window_side",
+     "title": "15:12。ミホの背中ごしに、タクヤが声をかける",
+     "lines": [
+      {
+       "line_id": "s4_c03_l01",
+       "speaker": "タクヤ",
+       "audio_ref": "D12",
+       "display_text": "ミホ、ずっと外見てるけど。何かいるの？",
+       "tts_text": "ミホ、ずっと外見てるけど。なにかいるの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、ずっと外見てるけど",
+          "何かいるの？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l02",
+       "speaker": "ミホ",
+       "audio_ref": "D12",
+       "display_text": "木。",
+       "tts_text": "き。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "木"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-03",
+       "display_text": "残りの3分も、ミホは窓辺を離れなかった。",
+       "tts_text": "残りのさんぷんも、ミホは、まどべを離れなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "残りの3分も",
+          "ミホは窓辺を離れなかった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c04",
+     "shot": "classroom_medium",
+     "title": "最下位スタート",
+     "lines": [
+      {
+       "line_id": "s4_c04_l01",
+       "speaker": "先輩",
+       "audio_ref": "S40",
+       "display_text": "後半、スタート。",
+       "tts_text": "後半、スタート。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半、スタート"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-04",
+       "display_text": "席に戻る。21問目。",
+       "tts_text": "席に戻る。にじゅういちもんめ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "席に戻る",
+          "21問目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-04",
+       "display_text": "ペンの出だしが少し重い。頭がまだ窓の外に半分残っている感じだ。",
+       "tts_text": "ペンの出だしが、少し重い。頭がまだ、窓の外に、半分残っている感じだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ペンの出だしが少し重い",
+          "頭がまだ窓の外に半分残っている感じだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-04",
+       "display_text": "アキラはもう26問目。リョウはノートの線どおりに進んでいる。",
+       "tts_text": "アキラはもう、にじゅうろくもんめ。リョウは、ノートの線どおりに進んでいる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラはもう26問目",
+          "リョウはノートの線どおりに進んでいる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c04_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-04",
+       "display_text": "4人の中で、いちばん遅いスタートだった。",
+       "tts_text": "よにんの中で、いちばん遅いスタートだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "4人の中で",
+          "いちばん遅いスタートだった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c05",
+     "shot": "classroom_medium",
+     "title": "15:30／タクヤがミホの答案をのぞきこむ",
+     "lines": [
+      {
+       "line_id": "s4_c05_l01",
+       "speaker": "タクヤ",
+       "audio_ref": "D13",
+       "display_text": "ミホ、まだそこ？　休みすぎたんじゃない？",
+       "tts_text": "ミホ、まだそこ？ 休みすぎたんじゃない？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、まだそこ？",
+          "休みすぎたんじゃない？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l02",
+       "speaker": "ミホ",
+       "audio_ref": "D13",
+       "display_text": "かもね。",
+       "tts_text": "かもね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "かもね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "言い返さない。ペースも上げない。",
+       "tts_text": "言い返さない。ペースも上げない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "言い返さない",
+          "ペースも上げない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "一問ずつ、同じ速さで進む。",
+       "tts_text": "いちもんずつ、同じ速さで進む。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "一問ずつ、同じ速さで進む"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c06",
+     "shot": "classroom_medium",
+     "title": "落ちない後半",
+     "lines": [
+      {
+       "line_id": "s4_c06_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "16時10分。",
+       "tts_text": "じゅうろくじ、じゅっぷん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "16時10分"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "アキラはおでこを叩き、タクヤは問題文を読み直している。",
+       "tts_text": "アキラはおでこをたたき、タクヤは問題文を読み直している。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラはおでこを叩き",
+          "タクヤは問題文を読み直している"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "ミホのペンは、最初と同じ速さのままだった。",
+       "tts_text": "ミホのペンは、最初と同じ速さのままだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホのペンは",
+          "最初と同じ速さのままだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "速くはない。でも落ちない。",
+       "tts_text": "速くはない。でも、落ちない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "速くはない",
+          "でも落ちない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "38問目。",
+       "tts_text": "さんじゅうはちもんめ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "38問目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "アキラが空欄にした重い3問。",
+       "tts_text": "アキラが空欄にした、重いさんもん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラが空欄にした重い3問"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "文章を読む。図を見る。文章に戻る。",
+       "tts_text": "文章を読む。図を見る。文章に戻る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "文章を読む",
+          "図を見る"
+         ]
+        },
+        {
+         "lines": [
+          "文章に戻る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "頭の奥までちゃんと届く。",
+       "tts_text": "頭の奥まで、ちゃんと届く。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "頭の奥までちゃんと届く"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "38問目、埋まる。39問目、埋まる。",
+       "tts_text": "さんじゅうはちもんめ、埋まる。さんじゅうきゅうもんめ、埋まる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "38問目、埋まる",
+          "39問目、埋まる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-05",
+       "display_text": "40問目の最後の一行を書いたところで、タイマーが鳴った。",
+       "tts_text": "よんじゅうもんめの、最後のいちぎょうを書いたところで、タイマーが鳴った。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "40問目の最後の一行を書いたところで",
+          "タイマーが鳴った"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c07",
+     "shot": "classroom_medium",
+     "title": "17:00",
+     "lines": [
+      {
+       "line_id": "s4_c07_l01",
+       "speaker": "先輩",
+       "audio_ref": "D14",
+       "display_text": "そこまで。",
+       "tts_text": "そこまで。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこまで"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l02",
+       "speaker": "アキラ",
+       "audio_ref": "D14",
+       "display_text": "ミホ、最後の3問、どうだった？",
+       "tts_text": "ミホ、最後のさんもん、どうだったの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、最後の3問、どうだった？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l03",
+       "speaker": "ミホ",
+       "audio_ref": "D15",
+       "display_text": "3つとも書けた。",
+       "tts_text": "みっつとも、書けた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つとも書けた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l04",
+       "speaker": "アキラ",
+       "audio_ref": "D15",
+       "display_text": "なんで？　15分、ずっと休んでたのに。",
+       "tts_text": "なんで？ じゅうごふん、ずっと休んでたのに。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "なんで？",
+          "15分、ずっと休んでたのに"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l05",
+       "speaker": "ミホ",
+       "audio_ref": "D15",
+       "display_text": "休んでたから、かな。",
+       "tts_text": "休んでたから、かな。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休んでたから、かな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l06",
+       "speaker": "タクヤ",
+       "audio_ref": "D16",
+       "display_text": "え、ずるくない？　木、見てただけでしょ？",
+       "tts_text": "え、ずるくない？ き、見てただけでしょ？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "え、ずるくない？",
+          "木、見てただけでしょ？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l07",
+       "speaker": "ミホ",
+       "audio_ref": "D16",
+       "display_text": "見てただけ。",
+       "tts_text": "見てただけ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見てただけ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c08",
+     "shot": "diagram_panel",
+     "title": "データ③　自然と街並み",
+     "lines": [
+      {
+       "line_id": "s4_c08_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "アメリカの大学で、2つの実験が行われた。",
+       "tts_text": "アメリカの大学で、ふたつの実験が行われた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アメリカの大学で",
+          "2つの実験が行われた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "まず、聞いた数字を逆の順番で言い返す集中テストを行う。",
+       "tts_text": "まず、聞いた数字を、逆の順番で言い返す、集中テストを行う。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まず、聞いた数字を逆の順番で",
+          "言い返す集中テストを行う"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "そのあと、ある人たちは自然の中を歩くか、自然の写真を見る。",
+       "tts_text": "そのあと、ある人たちは、自然の中を歩くか、自然の写真を見る。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そのあと",
+          "ある人たちは自然の中を歩くか"
+         ]
+        },
+        {
+         "lines": [
+          "自然の写真を見る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "別の人たちは、都市の街並みに触れる。",
+       "tts_text": "別の人たちは、都市の、まちなみに触れる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "別の人たちは、都市の街並みに触れる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "もう一度テストをすると、自然に触れた人のほうが集中力が戻っていた。",
+       "tts_text": "もういちどテストをすると、自然に触れた人のほうが、集中力が戻っていた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "もう一度テストをすると",
+          "自然に触れた人のほうが"
+         ]
+        },
+        {
+         "lines": [
+          "集中力が戻っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "違いは、何が目に入るかだ。",
+       "tts_text": "違いは、なにが目に入るかだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "違いは、何が目に入るかだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "街の車や看板は、こちらの注意を奪いにくる。",
+       "tts_text": "街の車や看板は、こちらの注意を、奪いにくる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "街の車や看板は",
+          "こちらの注意を奪いにくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "自然の刺激は穏やかだ。揺れる葉や流れる雲は、注意を無理に引っぱらない。",
+       "tts_text": "自然の刺激は、おだやかだ。揺れる葉や、流れる雲は、注意を、無理に引っぱらない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "自然の刺激は穏やかだ"
+         ]
+        },
+        {
+         "lines": [
+          "揺れる葉や流れる雲は",
+          "注意を無理に引っぱらない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "そのあいだ、意識して集中する力が休める。",
+       "tts_text": "そのあいだ、意識して集中する力が、休める。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そのあいだ",
+          "意識して集中する力が休める"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "注意を奪うものから離れると、集中力は戻ってくる。",
+       "tts_text": "注意を奪うものから離れると、集中力は、戻ってくる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "注意を奪うものから離れると",
+          "集中力は戻ってくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l11",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "実験で使われたのは、自然の中の散歩と写真だ。",
+       "tts_text": "実験で使われたのは、自然の中の散歩と、写真だ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "実験で使われたのは",
+          "自然の中の散歩と写真だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l12",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "窓の外の木を眺めるのは、ミホがそれを15分に持ち込んだ工夫だった。",
+       "tts_text": "窓の外の木を眺めるのは、ミホがそれを、じゅうごふんに持ち込んだ、くふうだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "窓の外の木を眺めるのは",
+          "ミホがそれを15分に"
+         ]
+        },
+        {
+         "lines": [
+          "持ち込んだ工夫だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l13",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "スマホの画面は、ポケットの中の街並みだ。",
+       "tts_text": "スマホの画面は、ポケットの中の、まちなみだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スマホの画面は",
+          "ポケットの中の街並みだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l14",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-06",
+       "display_text": "通知も、広告も、次の投稿も、全部がこちらの注意を奪いにくる。",
+       "tts_text": "通知も、広告も、次の投稿も。全部が、こちらの注意を、奪いにくる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通知も、広告も、次の投稿も",
+          "全部がこちらの注意を奪いにくる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l15",
+       "speaker": "タクヤ",
+       "audio_ref": "S41",
+       "display_text": "俺、休憩中ずっと、街を歩いてたのか。",
+       "tts_text": "俺、休憩中ずっと、街を歩いてたのか。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺、休憩中ずっと、街を歩いてたのか"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c09",
+     "shot": "four_seat_wide",
+     "title": "夕方の4席、そして夜",
+     "lines": [
+      {
+       "line_id": "s4_c09_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-07",
+       "display_text": "ミホの点は、リョウに次いで2番目だった。",
+       "tts_text": "ミホの点は、リョウに次いで、にばんめだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホの点は",
+          "リョウに次いで2番目だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-07",
+       "display_text": "出だしの遅れは、最後まで取り返しきれなかった。",
+       "tts_text": "出だしの遅れは、最後まで、取り返しきれなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "出だしの遅れは",
+          "最後まで取り返しきれなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-07",
+       "display_text": "でも、ミホは帰り際にこう言った。",
+       "tts_text": "でも、ミホは帰りぎわに、こう言った。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、ミホは帰り際にこう言った"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l04",
+       "speaker": "ミホ",
+       "audio_ref": "D17",
+       "display_text": "今日は、まだもうひと頑張りできそう。",
+       "tts_text": "今日は、まだ、もうひと頑張りできそう。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日は、まだもうひと頑張りできそう"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l05",
+       "speaker": "アキラ",
+       "audio_ref": "D17",
+       "display_text": "俺はもう、一歩も動けねえ。",
+       "tts_text": "俺はもう、いっぽも動けねえ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺はもう、一歩も動けねえ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c10",
+     "shot": "exterior_night",
+     "title": "ミホの部屋の外観",
+     "lines": [
+      {
+       "line_id": "s4_c10_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-08",
+       "display_text": "夜11時。ミホの部屋の電気はもう消えていた。",
+       "tts_text": "よる、じゅういちじ。ミホの部屋の電気は、もう消えていた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "夜11時",
+          "ミホの部屋の電気はもう消えていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c10_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N5-08",
+       "display_text": "同じ時間。リョウはまだ天井を見つめていた。",
+       "tts_text": "同じ時間。リョウはまだ、天井を見つめていた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ時間",
+          "リョウはまだ天井を見つめていた"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s5",
+   "title": "終盤：翌朝の4席と最後の問いかけ",
+   "cuts": [
+    {
+     "cut_id": "s5_c01",
+     "shot": "four_seat_wide",
+     "title": "翌朝、答案の返却",
+     "lines": [
+      {
+       "line_id": "s5_c01_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-01",
+       "display_text": "翌朝。同じ机。同じタイマー。",
+       "tts_text": "よくあさ。同じ机。同じタイマー。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "翌朝",
+          "同じ机"
+         ]
+        },
+        {
+         "lines": [
+          "同じタイマー"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l02",
+       "speaker": "先輩",
+       "audio_ref": "S42",
+       "display_text": "おはよう。昨日の答案、返すね。",
+       "tts_text": "おはよう。きのうの答案、返すね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "おはよう",
+          "昨日の答案、返すね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-02",
+       "display_text": "いちばん高い点は、リョウ。",
+       "tts_text": "いちばん高い点は、リョウ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん高い点は、リョウ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l04",
+       "speaker": "アキラ",
+       "audio_ref": "D18",
+       "display_text": "さすがリョウ！　って、その顔どうした？",
+       "tts_text": "さすがリョウ！ って、その顔、どうしたの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "さすがリョウ！",
+          "って、その顔どうした？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l05",
+       "speaker": "リョウ",
+       "audio_ref": "D18",
+       "display_text": "寝ようとしたら、今日の段取りが止まらなくてさ。",
+       "tts_text": "寝ようとしたら、今日のだんどりが止まらなくてさ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "寝ようとしたら",
+          "今日の段取りが止まらなくてさ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l06",
+       "speaker": "タクヤ",
+       "audio_ref": "S43",
+       "display_text": "いちばん点を取った人が、いちばん疲れてる。",
+       "tts_text": "いちばん点を取った人が、いちばん疲れてる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん点を取った人が",
+          "いちばん疲れてる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l07",
+       "speaker": "先輩",
+       "audio_ref": "D19",
+       "display_text": "リョウ。昨日の休憩、何してたの？",
+       "tts_text": "リョウ。きのうの休憩、なにしてたの？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウ",
+          "昨日の休憩、何してたの？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l08",
+       "speaker": "リョウ",
+       "audio_ref": "D19",
+       "display_text": "後半の解き順を調べて、今日のタスクを並べてました。",
+       "tts_text": "後半のときじゅんを調べて、今日のタスクを並べてました。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "後半の解き順を調べて",
+          "今日のタスクを並べてました"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l09",
+       "speaker": "先輩",
+       "audio_ref": "D19",
+       "display_text": "じゃあ、あの15分も、ずっと作業してたんだね。",
+       "tts_text": "じゃあ、あのじゅうごふんも、ずっと作業してたんだね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "じゃあ、あの15分も",
+          "ずっと作業してたんだね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l10",
+       "speaker": "リョウ",
+       "audio_ref": "D19",
+       "display_text": "あ。",
+       "tts_text": "あ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c02",
+     "shot": "diagram_panel",
+     "title": "リョウの回収（データ④）",
+     "lines": [
+      {
+       "line_id": "s5_c02_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "ドイツで、働く人たちのデータがまとめて調べられた。",
+       "tts_text": "ドイツで、働く人たちのデータが、まとめて調べられた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ドイツで、働く人たちのデータが",
+          "まとめて調べられた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "86本の論文、合わせて3万8千人あまり。",
+       "tts_text": "はちじゅうろっぽんの論文。合わせて、さんまんはっせんにんあまり。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "86本の論文",
+          "合わせて3万8千人あまり"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "休みの時間に、仕事を頭から外せる人ほど、疲れが少なかった。",
+       "tts_text": "休みの時間に、仕事を頭からはずせる人ほど、疲れが少なかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休みの時間に",
+          "仕事を頭から外せる人ほど"
+         ]
+        },
+        {
+         "lines": [
+          "疲れが少なかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "よく眠れてもいた。",
+       "tts_text": "よく眠れてもいた。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "よく眠れてもいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "休みに仕事のことをしている人ほど、頭から外せていなかった。",
+       "tts_text": "休みに仕事のことをしている人ほど、頭からはずせていなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休みに仕事のことをしている人ほど",
+          "頭から外せていなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "一方、仕事の成績との関係はほんのわずかだった。",
+       "tts_text": "いっぽう、仕事の成績との関係は、ほんのわずかだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "一方、仕事の成績との関係は",
+          "ほんのわずかだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l07",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "これは傾向を示すデータで、因果関係までは言い切れない。",
+       "tts_text": "これは傾向を示すデータで、いんがかんけいまでは、言い切れない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これは傾向を示すデータで",
+          "因果関係までは言い切れない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l08",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "でも、偏り方ははっきりしている。",
+       "tts_text": "でも、かたよりかたは、はっきりしている。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、偏り方ははっきりしている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l09",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "考え続けても、その日の点は落ちにくい。代わりに、疲れが翌日まで残りやすい。",
+       "tts_text": "考え続けても、その日の点は、落ちにくい。代わりに、疲れが、よくじつまで残りやすい。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "考え続けても、その日の点は落ちにくい",
+          "代わりに、疲れが翌日まで残りやすい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l10",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-03",
+       "display_text": "リョウは昨日の点数では、それに気づけなかった。",
+       "tts_text": "リョウは、きのうの点数では、それに気づけなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウは昨日の点数では",
+          "それに気づけなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l11",
+       "speaker": "リョウ",
+       "audio_ref": "D20",
+       "display_text": "点数は、いちばんだったんだけどな。",
+       "tts_text": "点数は、いちばんだったんだけどな。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "点数は、いちばんだったんだけどな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l12",
+       "speaker": "ミホ",
+       "audio_ref": "D20",
+       "display_text": "点数には、出ないところだね。",
+       "tts_text": "点数には、出ないところだね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "点数には、出ないところだね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l13",
+       "speaker": "リョウ",
+       "audio_ref": "D20",
+       "display_text": "次は、休憩の前に続きを一行だけ書いておく。で、ここに置いていく。",
+       "tts_text": "次は、休憩の前に、続きをいちぎょうだけ書いておく。で、ここに置いていく。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "次は",
+          "休憩の前に続きを一行だけ書いておく"
+         ]
+        },
+        {
+         "lines": [
+          "で、ここに置いていく"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l14",
+       "speaker": "先輩",
+       "audio_ref": "D21",
+       "display_text": "いいね。頭の中に、置きっぱなしにしない。",
+       "tts_text": "いいね。頭の中に、置きっぱなしにしない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いいね",
+          "頭の中に、置きっぱなしにしない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c03",
+     "shot": "classroom_medium",
+     "title": "アキラとタクヤに返す一言",
+     "lines": [
+      {
+       "line_id": "s5_c03_l01",
+       "speaker": "アキラ",
+       "audio_ref": "D21",
+       "display_text": "俺は3分で復活したと思ったんだけどな。最後の3問、空欄のままだった。",
+       "tts_text": "俺は、さんぷんで復活したと思ったんだけどな。最後のさんもん、くうらんのままだった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺は3分で復活したと思ったんだけどな",
+          "最後の3問、空欄のままだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-04",
+       "display_text": "あの3分で戻ったのは気力だ。",
+       "tts_text": "あのさんぷんで戻ったのは、気力だ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あの3分で戻ったのは気力だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-04",
+       "display_text": "重い問題を解く力には、もっと時間がいる。重い作業のあとは、10分を超えて休むほうがいい。",
+       "tts_text": "重い問題を解く力には、もっと時間がいる。重い作業のあとは、じゅっぷんを超えて休むほうがいい。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "重い問題を解く力には",
+          "もっと時間がいる"
+         ]
+        },
+        {
+         "lines": [
+          "重い作業のあとは",
+          "10分を超えて休むほうがいい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l04",
+       "speaker": "アキラ",
+       "audio_ref": "D22",
+       "display_text": "昨日、これ使わなかったの、俺だけだよな。",
+       "tts_text": "きのう、これ使わなかったの、俺だけだよな。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "昨日、これ使わなかったの",
+          "俺だけだよな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l05",
+       "speaker": "アキラ",
+       "audio_ref": "D22",
+       "display_text": "重い問題のあとは、10分超え。気合いで縮めない。",
+       "tts_text": "重い問題のあとは、じゅっぷんごえ。気合いで、ちぢめない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "重い問題のあとは、10分超え",
+          "気合いで縮めない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l06",
+       "speaker": "タクヤ",
+       "audio_ref": "D22",
+       "display_text": "俺の12分なんて、アキラの0分と同じだったんだもんな。",
+       "tts_text": "俺のじゅうにふんなんて、アキラのゼロふんと、同じだったんだもんな。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺の12分なんて",
+          "アキラの0分と同じだったんだもんな"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l07",
+       "speaker": "アキラ",
+       "audio_ref": "D22",
+       "display_text": "おい！",
+       "tts_text": "おい！",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "おい！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l08",
+       "speaker": "タクヤ",
+       "audio_ref": "D22",
+       "display_text": "いや、事実だから。",
+       "tts_text": "いや、事実だから。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いや、事実だから"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l09",
+       "speaker": "タクヤ",
+       "audio_ref": "D22",
+       "display_text": "休憩は、スマホの外でやる。",
+       "tts_text": "休憩は、スマホの外でやる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩は、スマホの外でやる"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c04",
+     "shot": "classroom_medium",
+     "title": "勝者のルールを一行直す",
+     "lines": [
+      {
+       "line_id": "s5_c04_l01",
+       "speaker": "タクヤ",
+       "audio_ref": "D23",
+       "display_text": "でもさ、ミホのルールは完璧でしょ。「画面を見ない」。",
+       "tts_text": "でもさ、ミホのルールは完璧でしょ。画面を見ない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でもさ、ミホのルールは完璧でしょ",
+          "「画面を見ない」"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l02",
+       "speaker": "先輩",
+       "audio_ref": "D23",
+       "display_text": "そこ、一個だけ直していい？",
+       "tts_text": "そこ、いっこだけ、直してもいいかな？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこ、一個だけ直していい？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-05",
+       "display_text": "昨日のパズル実験を思い出してほしい。",
+       "tts_text": "きのうのパズル実験を、思い出してほしい。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "昨日のパズル実験を思い出してほしい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-05",
+       "display_text": "いちばん消耗していたのは、スマホで休んだ人たちだ。",
+       "tts_text": "いちばん、しょうもうしていたのは、スマホで休んだ人たちだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん消耗していたのは",
+          "スマホで休んだ人たちだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-05",
+       "display_text": "紙やパソコンで休んだ人は、スマホほど落ちなかった。",
+       "tts_text": "紙やパソコンで休んだ人は、スマホほど、落ちなかった。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "紙やパソコンで休んだ人は",
+          "スマホほど落ちなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l06",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-05",
+       "display_text": "敵は画面じゃない。ポケットの中のスマホだ。",
+       "tts_text": "敵は、画面じゃない。ポケットの中の、スマホだ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "敵は画面じゃない",
+          "ポケットの中のスマホだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l07",
+       "speaker": "ミホ",
+       "audio_ref": "S44",
+       "display_text": "画面じゃなくて、スマホ。そういうことね。",
+       "tts_text": "画面じゃなくて、スマホ。そういうことね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "画面じゃなくて、スマホ",
+          "そういうことね"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c05",
+     "shot": "four_seat_wide",
+     "title": "番組のスタンス",
+     "lines": [
+      {
+       "line_id": "s5_c05_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-06",
+       "display_text": "休憩の良し悪しは、長さでも「休んだ気」でもない。",
+       "tts_text": "休憩のよしあしは、長さでも、休んだ気でもない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "休憩の良し悪しは",
+          "長さでも「休んだ気」でもない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-06",
+       "display_text": "作業とスマホから、どれだけ離れたかで決まる。",
+       "tts_text": "作業とスマホから、どれだけ離れたかで、決まる。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "作業とスマホから",
+          "どれだけ離れたかで決まる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l03",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-06",
+       "display_text": "スマホを見る5分は、休憩じゃない。",
+       "tts_text": "スマホを見るごふんは、休憩じゃない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スマホを見る5分は、休憩じゃない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l04",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-06",
+       "display_text": "段取りを考え続ける15分も、休憩じゃない。",
+       "tts_text": "だんどりを考え続けるじゅうごふんも、休憩じゃない。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "段取りを考え続ける15分も",
+          "休憩じゃない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l05",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-06",
+       "display_text": "重い作業のあとは、10分を超えて休む。スマホを置く。作業の続きは頭から出す。これが正解だ。",
+       "tts_text": "重い作業のあとは、じゅっぷんを超えて休む。スマホを置く。作業の続きは、頭から出す。これが正解だ。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "重い作業のあとは、10分を超えて休む",
+          "スマホを置く"
+         ]
+        },
+        {
+         "lines": [
+          "作業の続きは頭から出す",
+          "これが正解だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c06",
+     "shot": "classroom_medium",
+     "title": "冒頭の再演と、最後の一画",
+     "lines": [
+      {
+       "line_id": "s5_c06_l01",
+       "speaker": "先輩",
+       "audio_ref": "S45",
+       "display_text": "今日も前半20問、後半20問。間に休憩15分ね。",
+       "tts_text": "今日も、前半にじゅうもん、後半にじゅうもん。あいだに、休憩じゅうごふんね。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日も前半20問、後半20問",
+          "間に休憩15分ね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l02",
+       "speaker": "先輩",
+       "audio_ref": "S46",
+       "display_text": "前半終了。休憩15分。",
+       "tts_text": "前半終了。休憩、じゅうごふん。",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "前半終了",
+          "休憩15分"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c07",
+     "shot": "window_side",
+     "title": "4人の背中ごしに窓",
+     "lines": [
+      {
+       "line_id": "s5_c07_l01",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-07",
+       "display_text": "あなたがさっき休憩したとき、最初に手に取ったのは何だったかな？",
+       "tts_text": "あなたがさっき休憩したとき、最初に手に取ったのは、なんだったかな？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あなたがさっき休憩したとき",
+          "最初に手に取ったのは何だったかな？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l02",
+       "speaker": "ナレーション",
+       "audio_ref": "N6-07",
+       "display_text": "それは、あなたを作業から離してくれたかな？",
+       "tts_text": "それは、あなたを作業から、はなしてくれたかな？",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それは",
+          "あなたを作業から離してくれたかな？"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
