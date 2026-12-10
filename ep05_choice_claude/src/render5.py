@@ -2,7 +2,7 @@
 import os, sys, subprocess, time, json
 from multiprocessing import Pool
 from common import ROOT, FPS, W, H, RS
-CH = os.path.join(ROOT, "build", "chunks")
+CH = os.path.join(ROOT, "build", "chunks" if RS == 1 else f"chunks_rs{RS:g}")
 CHUNK = 900   # frames
 
 
@@ -16,7 +16,7 @@ def job(args):
     w, h = int(W * RS), int(H * RS)
     t0 = time.time()
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{w}x{h}", "-r", str(FPS), "-i", "-",
-                            "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+                            "-c:v", "libx264", "-preset", "medium", "-crf", os.environ.get("CRF", "17"), "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for f in range(f0, f1):
         s = P.render(f / FPS); s.flush()
         enc.stdin.write(bytes(s.get_data()))

@@ -250,3 +250,35 @@ def item_icon(ctx, kind, x, y, s=1.0):
     elif kind == "tumbler":
         ctx.move_to(-16, -28); ctx.line_to(16, -28); ctx.line_to(12, 26); ctx.line_to(-12, 26); ctx.close_path(); fill_stroke(ctx, hexc("#9aa7bd"), INK, 3)
     ctx.restore()
+
+
+def bread_bag(ctx, x, y, s=1.0, alpha=1.0, rot=-0.08):
+    """empty, crumpled bakery bag (lunch) with a bread crust peeking out."""
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.push_group()
+    ctx.move_to(-46, 40); ctx.line_to(-40, -34); ctx.line_to(-30, -44); ctx.line_to(-14, -36); ctx.line_to(2, -46); ctx.line_to(18, -36)
+    ctx.line_to(34, -44); ctx.line_to(42, -30); ctx.line_to(48, 40); ctx.close_path()
+    fill_stroke(ctx, hexc("#f2e2c4"), INK, 3.5)
+    for dx in (-22, 4, 26):
+        line(ctx, [(dx, -28), (dx + 4, 30)], hexc("#d9c29c"), 2.5)
+    ellipse(ctx, 0, 6, 22, 14); fill_stroke(ctx, hexc("#c98a3e"), INK, 3)
+    line(ctx, [(-10, 2), (-4, 10)], hexc("#8a5a26"), 2.5); line(ctx, [(4, 0), (10, 8)], hexc("#8a5a26"), 2.5)
+    rrect(ctx, -26, 20, 52, 14, 4); ctx.set_source_rgba(*hexc("#e0b13e")); ctx.fill()
+    ctx.pop_group_to_source(); ctx.paint_with_alpha(alpha); ctx.restore()
+
+
+def workbook(ctx, x, y, s=1.0, alpha=1.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.push_group()
+    rrect(ctx, -70, -46, 140, 92, 6); fill_stroke(ctx, hexc("#3f7fc4"), INK, 4)
+    rrect(ctx, -70, -46, 16, 92, 4); ctx.set_source_rgba(*hexc("#2c5f96")); ctx.fill()
+    ctx.pop_group_to_source(); ctx.paint_with_alpha(alpha); ctx.restore()
+    draw_text(ctx, "問題集", x + 8 * s, y, int(26 * s), TEXT, "K", alpha=alpha)
+
+
+def battery(ctx, x, y, level, alpha=1.0, blink=1.0, s=1.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -40, -20, 80, 40, 8); ctx.set_source_rgba(*INK[:3], alpha); ctx.set_line_width(4); ctx.stroke()
+    rrect(ctx, 40, -8, 8, 16, 3); ctx.set_source_rgba(*INK[:3], alpha); ctx.fill()
+    col = hexc("#d8443a") if level < 0.3 else hexc("#4fbf72")
+    if level > 0:
+        rrect(ctx, -34, -14, 68 * level, 28, 5); ctx.set_source_rgba(*col[:3], alpha * blink); ctx.fill()
+    ctx.restore()

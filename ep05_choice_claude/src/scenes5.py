@@ -500,11 +500,19 @@ def _(E, ctx, seg, t):
     if k > 0:
         # morning red circle page, lunch bread bag, coloured stickies
         catalog(ctx, x + 250, y + 330, "open", stickies=0, red=1.0, scale=2.3, alpha=k)
-        rrect(ctx, x + 520, y + 170, 150, 110, 18); fill_stroke(ctx, hexc("#e9d8b6")[:3] + (k,), INK[:3] + (k,), 3)
-        draw_text(ctx, "パン", x + 595, y + 225, 30, hexc("#8a5a36"), "K", alpha=k)
+        tb = seg.L(2, "a")
+        kb = back_out(lin(t, tb, tb + 0.45)) if t > tb else 0
+        if kb > 0:
+            bread_bag(ctx, x + 610, y + 250 - 30 * (1 - min(1, kb)), s=1.7 * min(1.05, kb), alpha=k * min(1, kb))
         for i, (tx, col) in enumerate([("ランチ", STICKY[0]), ("返信", STICKY[2]), ("付箋の色", STICKY[1])]):
-            kk = kin(t, seg.L(2, "a") + i * 0.8)
-            big_sticky(ctx, x + 200 + i * 230, y + 470, tx, col, alpha=kk * k, rot=(-0.06, 0.04, -0.03)[i], w=200)
+            t0 = tb + 0.35 + i * 0.8
+            kk = back_out(lin(t, t0, t0 + 0.35)) if t > t0 else 0
+            if kk <= 0:
+                continue
+            if i == 0:   # the lunch sticky lands on the bread bag
+                big_sticky(ctx, x + 640, y + 310, tx, col, alpha=k * min(1, kk), rot=0.08, w=150, h=56, size=26)
+            else:
+                big_sticky(ctx, x + 170 + (i - 1) * 250, y + 560, tx, col, alpha=k * min(1, kk), rot=(0.04, -0.03)[i - 1], w=210)
     statement(ctx, "削るべきは「数」か、「回数」か", kin(t, seg.L(4, "a") + 0.2), y=820 - 40, size=50)
 
 
@@ -1157,23 +1165,121 @@ def _(E, ctx, seg, t):
 
 @cut("s4_c06")
 def _(E, ctx, seg, t):
-    full_bg(ctx, title="回収", tag="")
-    cards = [("選ぶの、楽しい！", "うそじゃない。でも削られる", 0), ("福袋", "中身を選ばなくていい", 2), ("開かなかった問題集", "怠けではなく、残りの力", 4)]
-    for i, (a, b, li) in enumerate(cards):
-        k = kin(t, seg.L(li, "a"))
-        x = 340 + i * 620
-        rrect(ctx, x - 270, 230, 540, 300, 24); ctx.set_source_rgba(*shade(COL["takuya"], 0.4)[:3], 0.95 * k); ctx.fill_preserve()
-        ctx.set_source_rgba(*COL["takuya"][:3], k); ctx.set_line_width(4); ctx.stroke()
-        label(ctx, a, x, 320, 40, TEXT, k)
-        label(ctx, b, x, 430, 30, GOLD, kin(t, seg.L(li + 1, "a")))
-    k1 = kin(t, seg.L(5, "a"))
-    label(ctx, "ミホが減らしたのは…", 960, 640, 40, TEXT, k1)
-    kx = kin(t, seg.L(6, "a") + 0.5)
-    if k1 > 0:
-        label(ctx, "選択肢の数", 700, 740, 46, MUTED, k1)
+    full_bg(ctx, title="", tag="")
+    L = seg.L
+    tk = COL["takuya"]
+
+    def frame(i, t0, title):
+        k = back_out(lin(t, t0, t0 + 0.45)) if t > t0 else 0.0
+        if k <= 0:
+            return 0.0, 0
+        cx = 340 + i * 620
+        ctx.save(); ctx.translate(cx, 360); ctx.scale(min(1.04, 0.6 + 0.4 * k), min(1.04, 0.6 + 0.4 * k))
+        a = min(1, k)
+        rrect(ctx, -270, -200, 540, 400, 24); ctx.set_source_rgba(*shade(tk, 0.32)[:3], 0.96 * a); ctx.fill_preserve()
+        ctx.set_source_rgba(*tk[:3], a); ctx.set_line_width(4); ctx.stroke()
+        draw_text(ctx, title, 0, -160, 36, TEXT, "K", alpha=a)
+        ctx.restore()
+        return a, cx
+
+    # 1) 選ぶの、楽しい！ — clock runs 9→16, stickies pile up, the "選ぶ力" gauge drains
+    a, cx = frame(0, L(0, "a"), "選ぶの、楽しい！")
+    if a > 0:
+        u = ease(lin(t, L(1, "a"), L(1, "b")))
+        circle(ctx, cx - 170, 300, 50); fill_stroke(ctx, hexc("#f4efe3")[:3] + (a,), INK[:3] + (a,), 4)
+        clock_hands(ctx, cx - 170, 300, 50, 9 + 7 * u)
+        n = 1 + int(10 * u)
+        for j in range(n):
+            big_sticky(ctx, cx - 60 + (j % 4) * 60, 270 + (j // 4) * 50, "", STICKY[j % 5], alpha=a, w=52, h=40, rot=((j * 37) % 7 - 3) * 0.05)
+        draw_text(ctx, "選ぶ力", cx - 180, 450, 24, MUTED, "K", alpha=a)
+        rrect(ctx, cx - 120, 438, 330, 26, 13); ctx.set_source_rgba(1, 1, 1, 0.15 * a); ctx.fill()
+        lv = 1 - 0.85 * u
+        rrect(ctx, cx - 120, 438, 330 * lv, 26, 13)
+        ctx.set_source_rgba(*(hexc("#4fbf72") if lv > 0.35 else hexc("#ff9e7a"))[:3], a); ctx.fill()
+        label(ctx, "うそじゃない。でも削られる", cx, 520, 28, GOLD, kin(t, L(1, "a") + 0.6))
+
+    # 2) 福袋 — bag drops and bounces, tag sways, stamp
+    a, cx = frame(1, L(2, "a") - 0.2, "夜の福袋")
+    if a > 0:
+        td = L(2, "a")
+        dy = -260 * (1 - ease_in(lin(t, td, td + 0.5)))
+        bounce = abs(math.sin(lin(t, td + 0.5, td + 1.1) * math.pi * 2)) * 24 * (1 - lin(t, td + 0.5, td + 1.1))
+        ctx.save(); ctx.rectangle(cx - 268, 190, 536, 396); ctx.clip()
+        ctx.save(); ctx.translate(cx - 40, 360 + dy - bounce)
+        rrect(ctx, -80, -90, 160, 170, 10); fill_stroke(ctx, hexc("#c49a6c"), INK, 4)
+        ctx.move_to(-40, -90); ctx.curve_to(-40, -140, 40, -140, 40, -90); ctx.set_source_rgba(*INK); ctx.set_line_width(5); ctx.stroke()
+        draw_text(ctx, "福", 0, -5, 70, RED, "K")
+        ctx.restore()
+        sw = math.sin(t * 3.2) * 0.18
+        ctx.save(); ctx.translate(cx + 100, 300 + dy - bounce); ctx.rotate(sw)
+        line(ctx, [(0, -40), (0, 0)], INK, 3)
+        rrect(ctx, -60, 0, 120, 60, 8); fill_stroke(ctx, hexc("#fff3c4"), INK, 3)
+        draw_text(ctx, "中身は\nお楽しみ", 0, 30, 18, NAVY_TXT, "B")
+        ctx.restore(); ctx.restore()
+        ks = lin(t, L(3, "a") - 0.4, L(3, "a"))
+        if ks > 0:
+            sc = 1.6 - 0.6 * ease_out(ks)
+            ctx.save(); ctx.translate(cx, 500); ctx.rotate(-0.08); ctx.scale(sc, sc)
+            tw, th = text_size("中身を選ばなくていい", 28, "K")
+            rrect(ctx, -tw / 2 - 16, -th / 2 - 10, tw + 32, th + 20, 8)
+            ctx.set_source_rgba(*RED[:3], ks); ctx.set_line_width(4); ctx.stroke()
+            draw_text(ctx, "中身を選ばなくていい", 0, 0, 28, RED, "K", alpha=ks)
+            ctx.restore()
+
+    # 3) 開かなかった問題集 — the day's stickies rain onto the closed book, battery nearly empty
+    a, cx = frame(2, L(4, "a") - 0.2, "開かなかった問題集")
+    if a > 0:
+        workbook(ctx, cx - 40, 400, 1.3, alpha=a)
+        rng = np.random.default_rng(11)
+        for j in range(9):
+            t0 = L(4, "a") + 0.2 + j * 0.22
+            u = ease_in(lin(t, t0, t0 + 0.4))
+            if u <= 0:
+                continue
+            tx, ty = cx - 100 + rng.uniform(0, 120), 360 + rng.uniform(-30, 20)
+            big_sticky(ctx, tx, 220 + (ty - 220) * u, "", STICKY[j % 5], alpha=a, w=46, h=36, rot=rng.uniform(-0.5, 0.5))
+        blink = 0.4 + 0.6 * (0.5 + 0.5 * math.sin(t * 8))
+        battery(ctx, cx + 170, 300, 0.12, alpha=a, blink=blink)
+        label(ctx, "怠けではなく、残りの力", cx, 520, 28, GOLD, kin(t, L(4, "a") + 1.8))
+
+    # 4) Miho: 30 → 6, then the real cut is the number of times she chose
+    k5 = kin(t, L(5, "a"))
+    if k5 > 0:
+        dim = 1 - 0.35 * k5
+        u = ease(lin(t, L(5, "a") + 0.4, L(5, "a") + 1.6))
+        keep = (0, 3, 8, 14, 21, 27)
+        gx, gy = 330, 640
+        for i in range(30):
+            r, c = divmod(i, 10)
+            kp = i in keep
+            if not kp and u >= 1:
+                continue
+            x0, y0 = gx - 225 + c * 50, gy - 45 + r * 46
+            if kp:
+                j = keep.index(i)
+                x1, y1 = gx - 125 + j * 50, gy
+                x0, y0 = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+            rrect(ctx, x0 - 18, y0 - 16, 36, 32, 6)
+            ctx.set_source_rgba(*(hexc("#9fd8a8") if kp else hexc("#f4efe3"))[:3], k5 * (1 if kp else 1 - u)); ctx.fill()
+        label(ctx, "選択肢の数", gx, 760, 36, MUTED, k5)
+        kx = ease(lin(t, L(6, "a") + 0.5, L(6, "a") + 1.0))
         if kx > 0:
-            line(ctx, [(570, 740), (570 + 260 * kx, 740)], RED, 6)
-        label(ctx, "自分で選ぶ回数", 1240, 740, 54, GOLD, kx)
+            line(ctx, [(gx - 100, 760), (gx - 100 + 200 * kx, 760)], RED, 6)
+        k6 = kin(t, L(6, "a") + 0.3)
+        if k6 > 0:
+            arrow(ctx, 640, 690, 820, 690, MUTED, alpha=k6, lw=6, head=18)
+            m = ease(lin(t, L(6, "a") + 1.2, L(6, "a") + 2.4))
+            # tally of every small choice in a day collapses into one morning choice
+            for j in range(20):
+                tx0, ty0 = 900 + (j % 10) * 40, 620 + (j // 10) * 70
+                tx1, ty1 = 1180, 650
+                xx, yy = tx0 + (tx1 - tx0) * m, ty0 + (ty1 - ty0) * m
+                line(ctx, [(xx, yy - 26), (xx + 6, yy + 26)], TEXT[:3] + (k6 * (1 - m if j else 1),), 5)
+            if m > 0.6:
+                kk = lin(m, 0.6, 1.0)
+                radial_glow(ctx, 1180, 650, 160, GOLD, 0.5 * kk)
+                label(ctx, "朝の1回", 1180, 650, 54, GOLD, kk)
+            label(ctx, "自分で選ぶ回数", 1180, 760, 44, GOLD if m > 0.6 else TEXT, k6)
 
 
 # ----------------------------------------------------------------------------- 終盤

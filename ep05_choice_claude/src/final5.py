@@ -4,11 +4,11 @@ import numpy as np
 from scipy import signal
 from scipy.ndimage import minimum_filter1d, uniform_filter1d
 import audio
-from common import ROOT, FPS
+from common import ROOT, FPS, RS
 from scenes5 import Engine, Part, PLAN
 
 SR = audio.SR
-B = os.path.join(ROOT, "build"); OUT = os.path.join(ROOT, "out"); CH = os.path.join(B, "chunks")
+B = os.path.join(ROOT, "build"); OUT = os.path.join(ROOT, "out"); CH = os.path.join(B, "chunks" if RS == 1 else f"chunks_rs{RS:g}")
 COMMON = "/home/user/1/yotsunoseki_common/build"
 OPED = {"OP": (os.path.join(COMMON, "四つの席_OP_v3_4k.mp4"), 240), "ED": (os.path.join(COMMON, "四つの席_ED_v4_4k.mp4"), 669)}
 TARGET_TP = -1.8
@@ -42,7 +42,7 @@ def concat_part(part):
     fs = sorted(glob.glob(os.path.join(CH, f"{part}_*.mp4")))
     lst = os.path.join(CH, f"{part}.txt")
     open(lst, "w").write("".join(f"file '{f}'\n" for f in fs))
-    out = os.path.join(B, f"{part}_video.mp4")
+    out = os.path.join(B, f"{part}_video_rs{RS:g}.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out], check=True)
     return out
 
@@ -66,21 +66,30 @@ def main():
         full[:n] *= uniform_filter1d(minimum_filter1d(gg, size=2 * L + 1), size=L)
     print("LUFS", round(audio.loudness(full), 2), flush=True)
 
-    vids = [concat_part("pre"), OPED["OP"][0], concat_part("main"), OPED["ED"][0]]
+    # video: chunks are copied as-is; only OP/ED are encoded once to the same format, joined as MPEG-TS (no full re-encode)
+    w, h = int(1920 * RS), int(1080 * RS)
+    crf = os.environ.get("CRF", "17")
+    ts_dir = os.path.join(CH, "ts"); os.makedirs(ts_dir, exist_ok=True)
+    def to_ts(src, name, nf=None):
+        out = os.path.join(ts_dir, name + ".ts")
+        if nf is None:
+            cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c", "copy", "-bsf:v", "h264_mp4toannexb", "-f", "mpegts", out]
+        else:
+            cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", f"scale={w}:{h}:flags=lanczos,setsar=1,fps=30,format=yuv420p",
+                   "-frames:v", str(nf), "-c:v", "libx264", "-preset", "medium", "-crf", crf, "-pix_fmt", "yuv420p", "-f", "mpegts", out]
+        subprocess.run(cmd, check=True)
+        return out
+    order = [to_ts(f, os.path.basename(f)[:-4]) for f in sorted(glob.glob(os.path.join(CH, "pre_*.mp4")))]
+    order.append(to_ts(OPED["OP"][0], "OP", OPED["OP"][1]))
+    order += [to_ts(f, os.path.basename(f)[:-4]) for f in sorted(glob.glob(os.path.join(CH, "main_*.mp4")))]
+    order.append(to_ts(OPED["ED"][0], "ED", OPED["ED"][1]))
+    lst = os.path.join(ts_dir, "list.txt"); open(lst, "w").write("".join(f"file '{f}'\n" for f in order))
     nfs = [nf_pre, OPED["OP"][1], nf_main, OPED["ED"][1]]
     ts = time.strftime("%Y%m%d_%H%M%S")
-    out = os.path.join(OUT, f"ep05_{ts}.mp4")
-    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
-    for p in vids:
-        cmd += ["-i", p]
-    cmd += ["-i", m4a]
-    norm = "scale=1920:1080:flags=lanczos,setsar=1,fps=30,format=yuv420p"
-    fc = [f"[{k}:v]{norm},trim=end_frame={nf},setpts=PTS-STARTPTS[v{k}]" for k, nf in enumerate(nfs)]
-    fc.append("".join(f"[v{k}]" for k in range(4)) + "concat=n=4:v=1:a=0[v]")
-    cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-map", "4:a", "-c:v", "libx264", "-preset", "medium", "-tune", "animation",
-            "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "copy", "-movflags", "+faststart", out]
-    subprocess.run(cmd, check=True)
-    prev = out.replace(".mp4", "_確認用.mp4")
+    out = os.path.join(OUT, f"ep05_{ts}" + ("_4K" if RS == 2 else "") + ".mp4")
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", m4a,
+                    "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", out], check=True)
+    prev = out.replace("_4K", "").replace(".mp4", "_確認用.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "medium",
                     "-crf", "26", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", prev], check=True)
     marks = {"OP": nf_pre / FPS, "main": (nf_pre + 240) / FPS, "ED": (nf_pre + 240 + nf_main) / FPS, "end": sum(nfs) / FPS}
