@@ -15,3 +15,10 @@ actual_sales_log*.csv
 # Python関連
 __pycache__/
 *.pyc
+
+# neta1_gojunoto: 生成物・大きい素材
+neta1_gojunoto/out/
+neta1_gojunoto/clips/*.mp4
+neta1_gojunoto/fonts/
+neta1_gojunoto/audio/
+neta1_gojunoto/se/*.wav

@@ -1,0 +1,57 @@
+{
+  "project": "neta1_gojunoto",
+  "title": "五重塔が地震で倒れない“中の柱”の秘密🤔",
+  "output": {"file": "out/neta1_final.mp4", "width": 1080, "height": 1920, "fps": 30, "duration": 38.0},
+  "audio": {"narration": "audio/narration_neta1.mp3", "narration_duration": 38.0, "bgm": null, "se_mapping": "audio_mapping.txt"},
+  "timing_note": "台本の約35秒配分を38/35倍に伸ばした目安。実際のナレーション音声の文の区切りとはズレる可能性があるため、無音検出や文字起こしで各ビートの開始時刻を取り直し、beat_boundariesを上書きしてからショットを再配分すること。",
+  "beat_boundaries": [
+    {"beat": 1, "start": 0.0, "end": 4.89, "narration": "巨大地震の揺れに、五重塔が左右へ大きくしなっていく。"},
+    {"beat": 2, "start": 4.89, "end": 9.77, "narration": "それなのに、地震で倒れた五重塔の記録は極めて少ない。"},
+    {"beat": 3, "start": 9.77, "end": 15.74, "narration": "秘密は塔の中心を貫く柱「心柱」。しかも塔本体とは切り離されている。"},
+    {"beat": 4, "start": 15.74, "end": 21.17, "narration": "揺れが来ると、心柱は塔と約90度ずれたタイミングで動き出す。"},
+    {"beat": 5, "start": 21.17, "end": 26.6, "narration": "塔が振れた分を、遅れて動く心柱が打ち消すように働くのだ。"},
+    {"beat": 6, "start": 26.6, "end": 31.49, "narration": "この仕組みは今も現役だ。高さ634mの東京スカイツリー。"},
+    {"beat": 7, "start": 31.49, "end": 38.0, "narration": "五重塔を参考に、塔体と切り離した心柱をおもりにして揺れを抑えている。"}
+  ],
+  "style": {
+    "font": "Noto Sans JP Black", "telop_color": "#FFFFFF", "telop_stroke": {"color": "#000000", "width": 6},
+    "sizes_px": {"M": 64, "L": 84, "XL": 110}, "pos_unit": "normalized (0-1, origin top-left, 1080x1920)",
+    "colors": {"tower_blue": "#3FA9F5", "shinbashira_orange": "#FF8A1F", "warning_red": "#E53935"},
+    "default_telop_animation": "fade_up 0.25s", "graphics_animation": "draw 0.4s"
+  },
+  "clip_rules": "Google Flowの生成クリップを各ショットのdurationに先頭からトリミング。足りない場合は末尾フレームを静止で延長せず、0.9倍速スローで調整。",
+  "shots": [
+    {"id": "B1-A", "file": "clips/neta1_b1_a.mp4", "start": 0.0, "end": 2.71, "duration": 2.71, "beat": 1, "fit": "trim_from_start", "telops": [],
+     "graphics": [{"type": "screen_shake", "intensity": "low", "appear_at": 0, "duration": "shot"}]},
+    {"id": "B1-B", "file": "clips/neta1_b1_b.mp4", "start": 2.71, "end": 4.89, "duration": 2.18, "beat": 1, "fit": "trim_from_start", "telops": [], "graphics": []},
+    {"id": "B2-A", "file": "clips/neta1_b2_a.mp4", "start": 4.89, "end": 7.6, "duration": 2.71, "beat": 2, "fit": "trim_from_start", "telops": [], "graphics": []},
+    {"id": "B2-B", "file": "clips/neta1_b2_b.mp4", "start": 7.6, "end": 9.77, "duration": 2.17, "beat": 2, "fit": "trim_from_start",
+     "telops": [{"text": "倒壊は極めて少ない", "pos": {"x": 0.5, "y": 0.85}, "anchor": "center", "size": "M", "appear_at": 0.2, "animation": "fade_up"}], "graphics": []},
+    {"id": "B3-A", "file": "clips/neta1_b3_a.mp4", "start": 9.77, "end": 13.03, "duration": 3.26, "beat": 3, "fit": "trim_from_start",
+     "telops": [{"text": "心柱（しんばしら）", "pos": {"x": 0.75, "y": 0.4}, "anchor": "center", "size": "XL", "appear_at": 0.2, "animation": "fade_up"}],
+     "graphics": [{"type": "arrow", "from": {"x": 0.72, "y": 0.47}, "to": {"x": 0.47, "y": 0.55}, "color": "#FF8A1F", "appear_at": 0.5, "animation": "draw"}]},
+    {"id": "B3-B", "file": "clips/neta1_b3_b.mp4", "start": 13.03, "end": 15.74, "duration": 2.71, "beat": 3, "fit": "trim_from_start",
+     "telops": [{"text": "塔本体とは切り離されている", "pos": {"x": 0.5, "y": 0.86}, "anchor": "center", "size": "M", "appear_at": 0.2, "animation": "fade_up"}],
+     "graphics": [{"type": "circle", "center": {"x": 0.5, "y": 0.45}, "radius": 0.12, "color": "#FFFFFF", "appear_at": 0.6, "animation": "draw", "note": "床と心柱の隙間の位置に合わせて調整"}]},
+    {"id": "B4-A", "file": "clips/neta1_b4_a.mp4", "start": 15.74, "end": 18.46, "duration": 2.72, "beat": 4, "fit": "trim_from_start", "telops": [], "graphics": [], "note": "下1/3は空けたまま。何も乗せない"},
+    {"id": "B4-B", "file": "clips/neta1_b4_b.mp4", "start": 18.46, "end": 21.17, "duration": 2.71, "beat": 4, "fit": "trim_from_start",
+     "telops": [{"text": "約90°のズレ", "pos": {"x": 0.5, "y": 0.55}, "anchor": "center", "size": "L", "appear_at": 0.2, "animation": "fade_up"}],
+     "graphics": [{"type": "waveform_pair", "region": {"x": 0.08, "y": 0.62, "w": 0.84, "h": 0.3},
+       "waves": [{"label": "塔本体", "color": "#3FA9F5", "phase_deg": 0}, {"label": "心柱", "color": "#FF8A1F", "phase_deg": -90}],
+       "period_sec": 1.2, "amplitude": 0.35, "scroll": "right_to_left", "show_legend": true, "appear_at": 0.1, "note": "山の位置を1/4周期ずらす。周期は3D映像の揺れに合わせて調整"}]},
+    {"id": "B5-A", "file": "clips/neta1_b5_a.mp4", "start": 21.17, "end": 23.89, "duration": 2.72, "beat": 5, "fit": "trim_from_start", "telops": [],
+     "graphics": [
+       {"type": "arrow", "from": {"x": 0.72, "y": 0.4}, "to": {"x": 0.92, "y": 0.4}, "color": "#3FA9F5", "label": "塔", "appear_at": 0.3, "duration": 1.5},
+       {"type": "arrow", "from": {"x": 0.92, "y": 0.5}, "to": {"x": 0.72, "y": 0.5}, "color": "#FF8A1F", "label": "心柱", "appear_at": 0.3, "duration": 1.5}]},
+    {"id": "B5-B", "file": "clips/neta1_b5_b.mp4", "start": 23.89, "end": 26.6, "duration": 2.71, "beat": 5, "fit": "trim_from_start", "telops": [], "graphics": []},
+    {"id": "B6-A", "file": "clips/neta1_b6_a.mp4", "start": 26.6, "end": 29.31, "duration": 2.71, "beat": 6, "fit": "trim_from_start",
+     "telops": [{"text": "634m", "pos": {"x": 0.78, "y": 0.3}, "anchor": "center", "size": "XL", "appear_at": 0.2, "animation": "fade_up"}], "graphics": [],
+     "transition_in": {"type": "match_cut", "from": "5B", "note": "五重塔のシルエットからスカイツリーへ。0.3秒のクロスディゾルブでも可"}},
+    {"id": "B6-B", "file": "clips/neta1_b6_b.mp4", "start": 29.31, "end": 31.49, "duration": 2.18, "beat": 6, "fit": "trim_from_start", "telops": [], "graphics": []},
+    {"id": "B7-A", "file": "clips/neta1_b7_a.mp4", "start": 31.49, "end": 34.74, "duration": 3.25, "beat": 7, "fit": "trim_from_start",
+     "telops": [{"text": "心柱制振", "pos": {"x": 0.78, "y": 0.4}, "anchor": "center", "size": "M", "appear_at": 0.2, "animation": "fade_up"}], "graphics": []},
+    {"id": "B7-B", "file": "clips/neta1_b7_b.mp4", "start": 34.74, "end": 38.0, "duration": 3.26, "beat": 7, "fit": "trim_from_start",
+     "telops": [{"text": "五重塔の知恵は、今も現役", "pos": {"x": 0.5, "y": 0.86}, "anchor": "center", "size": "M", "appear_at": 0.8, "animation": "fade_up"}],
+     "graphics": [{"type": "divider_line", "x": 0.5, "y_from": 0.1, "y_to": 0.78, "color": "#FFFFFF", "opacity": 0.6, "appear_at": 0}], "note": "締めテロップは任意。不要なら削除"}
+  ]
+}

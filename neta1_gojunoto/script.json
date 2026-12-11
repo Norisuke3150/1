@@ -1,0 +1,449 @@
+{
+  "project": "neta1_gojunoto",
+  "title": "五重塔が地震で倒れない“中の柱”の秘密🤔",
+  "output": {
+    "file": "out/neta1_final.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 37.99
+  },
+  "audio": {
+    "narration": "audio/narration_neta1.wav",
+    "narration_duration": 37.99,
+    "bgm": null,
+    "se_mapping": "audio_mapping.txt"
+  },
+  "timing_note": "retime.py でナレーションの無音検出から取り直したタイミング（文末無音の終わり-0.20秒でカット）。元の目安は script_original.json。",
+  "beat_boundaries": [
+    {
+      "beat": 1,
+      "start": 0.0,
+      "end": 4.51,
+      "narration": "巨大地震の揺れに、五重塔が左右へ大きくしなっていく。"
+    },
+    {
+      "beat": 2,
+      "start": 4.51,
+      "end": 9.21,
+      "narration": "それなのに、地震で倒れた五重塔の記録は極めて少ない。"
+    },
+    {
+      "beat": 3,
+      "start": 9.21,
+      "end": 16.56,
+      "narration": "秘密は塔の中心を貫く柱「心柱」。しかも塔本体とは切り離されている。"
+    },
+    {
+      "beat": 4,
+      "start": 16.56,
+      "end": 22.12,
+      "narration": "揺れが来ると、心柱は塔と約90度ずれたタイミングで動き出す。"
+    },
+    {
+      "beat": 5,
+      "start": 22.12,
+      "end": 27.1,
+      "narration": "塔が振れた分を、遅れて動く心柱が打ち消すように働くのだ。"
+    },
+    {
+      "beat": 6,
+      "start": 27.1,
+      "end": 32.72,
+      "narration": "この仕組みは今も現役だ。高さ634mの東京スカイツリー。"
+    },
+    {
+      "beat": 7,
+      "start": 32.72,
+      "end": 37.99,
+      "narration": "五重塔を参考に、塔体と切り離した心柱をおもりにして揺れを抑えている。"
+    }
+  ],
+  "style": {
+    "font": "Noto Sans JP Black",
+    "telop_color": "#FFFFFF",
+    "telop_stroke": {
+      "color": "#000000",
+      "width": 6
+    },
+    "sizes_px": {
+      "M": 64,
+      "L": 84,
+      "XL": 110
+    },
+    "pos_unit": "normalized (0-1, origin top-left, 1080x1920)",
+    "colors": {
+      "tower_blue": "#3FA9F5",
+      "shinbashira_orange": "#FF8A1F",
+      "warning_red": "#E53935"
+    },
+    "default_telop_animation": "fade_up 0.25s",
+    "graphics_animation": "draw 0.4s"
+  },
+  "clip_rules": "Google Flowの生成クリップを各ショットのdurationに先頭からトリミング。足りない場合は末尾フレームを静止で延長せず、0.9倍速スローで調整。",
+  "shots": [
+    {
+      "id": "B1-A",
+      "file": "clips/neta1_b1_a.mp4",
+      "start": 0.0,
+      "end": 2.5,
+      "duration": 2.5,
+      "beat": 1,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [
+        {
+          "type": "screen_shake",
+          "intensity": "low",
+          "appear_at": 0,
+          "duration": "shot"
+        }
+      ],
+      "narration": "巨大地震の揺れに、五重塔が左右へ大きくしなっていく。"
+    },
+    {
+      "id": "B1-B",
+      "file": "clips/neta1_b1_b.mp4",
+      "start": 2.5,
+      "end": 4.51,
+      "duration": 2.01,
+      "beat": 1,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [],
+      "narration": "巨大地震の揺れに、五重塔が左右へ大きくしなっていく。"
+    },
+    {
+      "id": "B2-A",
+      "file": "clips/neta1_b2_a.mp4",
+      "start": 4.51,
+      "end": 7.12,
+      "duration": 2.61,
+      "beat": 2,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [],
+      "narration": "それなのに、地震で倒れた五重塔の記録は極めて少ない。"
+    },
+    {
+      "id": "B2-B",
+      "file": "clips/neta1_b2_b.mp4",
+      "start": 7.12,
+      "end": 9.21,
+      "duration": 2.09,
+      "beat": 2,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "倒壊は極めて少ない",
+          "pos": {
+            "x": 0.5,
+            "y": 0.85
+          },
+          "anchor": "center",
+          "size": "M",
+          "appear_at": 0.2,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [],
+      "narration": "それなのに、地震で倒れた五重塔の記録は極めて少ない。"
+    },
+    {
+      "id": "B3-A",
+      "file": "clips/neta1_b3_a.mp4",
+      "start": 9.21,
+      "end": 14.01,
+      "duration": 4.8,
+      "beat": 3,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "心柱（しんばしら）",
+          "pos": {
+            "x": 0.75,
+            "y": 0.4
+          },
+          "anchor": "center",
+          "size": "XL",
+          "appear_at": 3.02,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "arrow",
+          "from": {
+            "x": 0.72,
+            "y": 0.47
+          },
+          "to": {
+            "x": 0.47,
+            "y": 0.55
+          },
+          "color": "#FF8A1F",
+          "appear_at": 3.32,
+          "animation": "draw"
+        }
+      ],
+      "narration": "秘密は塔の中心を貫く柱「心柱」。しかも塔本体とは切り離されている。"
+    },
+    {
+      "id": "B3-B",
+      "file": "clips/neta1_b3_b.mp4",
+      "start": 14.01,
+      "end": 16.56,
+      "duration": 2.55,
+      "beat": 3,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "塔本体とは切り離されている",
+          "pos": {
+            "x": 0.5,
+            "y": 0.86
+          },
+          "anchor": "center",
+          "size": "M",
+          "appear_at": 0.2,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "circle",
+          "center": {
+            "x": 0.5,
+            "y": 0.45
+          },
+          "radius": 0.12,
+          "color": "#FFFFFF",
+          "appear_at": 0.6,
+          "animation": "draw",
+          "note": "床と心柱の隙間の位置に合わせて調整"
+        }
+      ],
+      "narration": "秘密は塔の中心を貫く柱「心柱」。しかも塔本体とは切り離されている。"
+    },
+    {
+      "id": "B4-A",
+      "file": "clips/neta1_b4_a.mp4",
+      "start": 16.56,
+      "end": 19.35,
+      "duration": 2.79,
+      "beat": 4,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [],
+      "note": "下1/3は空けたまま。何も乗せない",
+      "narration": "揺れが来ると、心柱は塔と約90度ずれたタイミングで動き出す。"
+    },
+    {
+      "id": "B4-B",
+      "file": "clips/neta1_b4_b.mp4",
+      "start": 19.35,
+      "end": 22.12,
+      "duration": 2.77,
+      "beat": 4,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "約90°のズレ",
+          "pos": {
+            "x": 0.5,
+            "y": 0.55
+          },
+          "anchor": "center",
+          "size": "L",
+          "appear_at": 0.2,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "waveform_pair",
+          "region": {
+            "x": 0.08,
+            "y": 0.62,
+            "w": 0.84,
+            "h": 0.3
+          },
+          "waves": [
+            {
+              "label": "塔本体",
+              "color": "#3FA9F5",
+              "phase_deg": 0
+            },
+            {
+              "label": "心柱",
+              "color": "#FF8A1F",
+              "phase_deg": -90
+            }
+          ],
+          "period_sec": 1.2,
+          "amplitude": 0.35,
+          "scroll": "right_to_left",
+          "show_legend": true,
+          "appear_at": 0.1,
+          "note": "山の位置を1/4周期ずらす。周期は3D映像の揺れに合わせて調整"
+        }
+      ],
+      "narration": "揺れが来ると、心柱は塔と約90度ずれたタイミングで動き出す。"
+    },
+    {
+      "id": "B5-A",
+      "file": "clips/neta1_b5_a.mp4",
+      "start": 22.12,
+      "end": 24.61,
+      "duration": 2.49,
+      "beat": 5,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [
+        {
+          "type": "arrow",
+          "from": {
+            "x": 0.72,
+            "y": 0.4
+          },
+          "to": {
+            "x": 0.92,
+            "y": 0.4
+          },
+          "color": "#3FA9F5",
+          "label": "塔",
+          "appear_at": 0.3,
+          "duration": 1.5
+        },
+        {
+          "type": "arrow",
+          "from": {
+            "x": 0.92,
+            "y": 0.5
+          },
+          "to": {
+            "x": 0.72,
+            "y": 0.5
+          },
+          "color": "#FF8A1F",
+          "label": "心柱",
+          "appear_at": 0.3,
+          "duration": 1.5
+        }
+      ],
+      "narration": "塔が振れた分を、遅れて動く心柱が打ち消すように働くのだ。"
+    },
+    {
+      "id": "B5-B",
+      "file": "clips/neta1_b5_b.mp4",
+      "start": 24.61,
+      "end": 27.1,
+      "duration": 2.49,
+      "beat": 5,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [],
+      "narration": "塔が振れた分を、遅れて動く心柱が打ち消すように働くのだ。"
+    },
+    {
+      "id": "B6-A",
+      "file": "clips/neta1_b6_a.mp4",
+      "start": 27.1,
+      "end": 30.21,
+      "duration": 3.11,
+      "beat": 6,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "634m",
+          "pos": {
+            "x": 0.78,
+            "y": 0.3
+          },
+          "anchor": "center",
+          "size": "XL",
+          "appear_at": 2.52,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [],
+      "transition_in": {
+        "type": "match_cut",
+        "from": "5B",
+        "note": "五重塔のシルエットからスカイツリーへ。0.3秒のクロスディゾルブでも可"
+      },
+      "narration": "この仕組みは今も現役だ。高さ634mの東京スカイツリー。"
+    },
+    {
+      "id": "B6-B",
+      "file": "clips/neta1_b6_b.mp4",
+      "start": 30.21,
+      "end": 32.72,
+      "duration": 2.51,
+      "beat": 6,
+      "fit": "trim_from_start",
+      "telops": [],
+      "graphics": [],
+      "narration": "この仕組みは今も現役だ。高さ634mの東京スカイツリー。"
+    },
+    {
+      "id": "B7-A",
+      "file": "clips/neta1_b7_a.mp4",
+      "start": 32.72,
+      "end": 35.35,
+      "duration": 2.63,
+      "beat": 7,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "心柱制振",
+          "pos": {
+            "x": 0.78,
+            "y": 0.4
+          },
+          "anchor": "center",
+          "size": "M",
+          "appear_at": 0.2,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [],
+      "narration": "五重塔を参考に、塔体と切り離した心柱をおもりにして揺れを抑えている。"
+    },
+    {
+      "id": "B7-B",
+      "file": "clips/neta1_b7_b.mp4",
+      "start": 35.35,
+      "end": 37.99,
+      "duration": 2.64,
+      "beat": 7,
+      "fit": "trim_from_start",
+      "telops": [
+        {
+          "text": "五重塔の知恵は、今も現役",
+          "pos": {
+            "x": 0.5,
+            "y": 0.86
+          },
+          "anchor": "center",
+          "size": "M",
+          "appear_at": 0.8,
+          "animation": "fade_up"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "divider_line",
+          "x": 0.5,
+          "y_from": 0.1,
+          "y_to": 0.78,
+          "color": "#FFFFFF",
+          "opacity": 0.6,
+          "appear_at": 0
+        }
+      ],
+      "note": "締めテロップは任意。不要なら削除",
+      "narration": "五重塔を参考に、塔体と切り離した心柱をおもりにして揺れを抑えている。"
+    }
+  ]
+}
