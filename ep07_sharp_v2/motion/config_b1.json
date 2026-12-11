@@ -1,0 +1,14 @@
+{
+  "name": "sharp_v2_motion_test_B001",
+  "root": "..",
+  "scene": "scenes_b1.js",
+  "build_dir": "../build/motion_b1",
+  "out_dir": "../out",
+  "from": "B001_01",
+  "to": "B001_12",
+  "title_hold": 4.4,
+  "tail": 1.8,
+  "fps": 24,
+  "moods": {"Beat 1｜Cold Open": "tension", "default": "neutral"},
+  "data": [["jpn", "node_modules/jpn-atlas/japan/japan.json"], ["world", "node_modules/world-atlas/countries-50m.json"]]
+}
