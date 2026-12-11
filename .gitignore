@@ -15,3 +15,13 @@ actual_sales_log*.csv
 # Python関連
 __pycache__/
 *.pyc
+
+# docu_video
+output/
+models/
+assets/**/*.wav
+assets/**/*.mp3
+assets/**/*.mp4
+assets/**/*.mov
+assets/**/*.m4a
+__pycache__/

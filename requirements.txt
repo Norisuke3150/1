@@ -1,0 +1,4 @@
+Pillow>=10
+numpy>=1.24
+# 任意（ASR 同期）: sherpa-onnx  → tools/setup_asr.sh
+# システム: ffmpeg / ffprobe, fonts-noto-cjk（無ければ IPAGothic にフォールバック）

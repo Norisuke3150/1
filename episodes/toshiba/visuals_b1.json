@@ -1,0 +1,139 @@
+{
+  "B1_01": {
+    "kind": "diagram",
+    "est_dur": 3.0,
+    "template": "title_card",
+    "params": {
+      "text": "2023.12.20",
+      "bg": "black",
+      "fade_in": 0.8
+    }
+  },
+  "B1_02": {
+    "kind": "diagram",
+    "est_dur": 10.0,
+    "template": "timeline_rewind",
+    "params": {
+      "from_year": 2023,
+      "to_year": 2006,
+      "rewind_start": 0.4,
+      "rewind_sec": 3.2,
+      "card": {
+        "kicker": "2006年　買収",
+        "title": "米ウェスチングハウス社",
+        "value_prefix": "総額",
+        "value": 54,
+        "value_unit": "億ドル",
+        "value_note": "（約6,210億円）",
+        "accent": "amber"
+      }
+    }
+  },
+  "B1_03": {
+    "kind": "broll",
+    "est_dur": 8.5,
+    "template": "broll",
+    "params": {
+      "label": "2017.2",
+      "items": [
+        {
+          "label": "減損",
+          "value": 7125,
+          "unit": "億円",
+          "accent": "red"
+        }
+      ],
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.02,
+        -0.01
+      ],
+      "darken": 0.42
+    }
+  },
+  "B1_04": {
+    "kind": "diagram",
+    "est_dur": 12.0,
+    "template": "stacked_bar",
+    "params": {
+      "title": "減損 7,125億円 の内訳",
+      "unit": "億円",
+      "total_unit": "億円",
+      "max_value": 8000,
+      "compare_line": true,
+      "bars": [
+        {
+          "label": "2017年 減損額",
+          "segments": [
+            {
+              "label": "S&W社買収に伴うのれん",
+              "value": 6253,
+              "color": "red"
+            },
+            {
+              "label": "既存ののれん",
+              "value": 872,
+              "color": "muted"
+            }
+          ],
+          "total_label": "合計",
+          "total_color": "red"
+        },
+        {
+          "label": "2006年の買値",
+          "top_label": "約6,210億円",
+          "segments": [
+            {
+              "label": "",
+              "value": 6210,
+              "color": "muted"
+            }
+          ]
+        }
+      ],
+      "equation": "6,253 ＋ 872 ＝ 7,125億円"
+    }
+  },
+  "B1_05": {
+    "kind": "broll",
+    "est_dur": 8.0,
+    "template": "broll",
+    "params": {
+      "items": [
+        {
+          "label": "メモリ事業譲渡",
+          "prefix": "約",
+          "value": "2兆3",
+          "unit": "億円",
+          "accent": "amber",
+          "count": false
+        }
+      ],
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "pan": [
+        -0.02,
+        0.0
+      ],
+      "darken": 0.4
+    }
+  },
+  "B1_06": {
+    "kind": "diagram",
+    "est_dur": 7.0,
+    "template": "year_arrow",
+    "params": {
+      "from_label": "2006",
+      "to_label": "2023",
+      "span_years": 17,
+      "span_label": "＋{n}年",
+      "arrow_start": 0.8,
+      "arrow_sec": 2.4
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "東芝回",
+  "root": "../..",
+  "script": "script.json",
+  "audio_mapping": "audio_mapping.txt",
+  "audio": {"per_beat": "assets/audio/toshiba_{beat}.wav", "full": "assets/audio/toshiba_full.wav"},
+  "broll_dir": "assets/b_roll",
+  "bgm_dir": "assets/bgm",
+  "visuals_files": ["visuals_b1.json"]
+}
