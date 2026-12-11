@@ -1,0 +1,5677 @@
+{
+ "series": "4つの席の思考ラボ",
+ "episode": 8,
+ "title": "ジムの定額契約と過信",
+ "theme": "ジムの定額契約と、未来の自分への過信（来場回数の過大予測／解約の先延ばし／自動更新と自動満了）",
+ "stance": "定額で払っているのは、運動の料金じゃない。未来の自分を信じる料金だ。契約は来月の予定ではなく先月の記録で選び、何もしなければ終わる形で入る。",
+ "final_question": "あなたが今払っている毎月の契約。何もしなかったら来月も続くものは、いくつあるの？",
+ "tts": {
+  "model": "gemini_3_8_flash_tts",
+  "language": "ja-JP",
+  "pause_tag": "<short pause>",
+  "narration_voice": "Puck",
+  "narration_style": "calm, clear narration",
+  "dialogue_style": "natural Japanese dialogue, expressive and conversational",
+  "monologue_style": "inner monologue in Japanese, quiet and close, as if thinking to oneself",
+  "voices": {
+   "ナレーション": "Puck",
+   "リョウ": "Charon",
+   "アキラ": "Puck",
+   "ミホ": "Aoede",
+   "タクヤ": "Fenrir",
+   "先輩": "Kore",
+   "受付": "なし（字幕のみ）"
+  },
+  "audio_ref_rule": "N=地の文ブロックの段落、D=2人の掛け合いファイル、S=単独セリフ・心の声、SUB-U=受付の字幕のみ（音声なし）。詳細は audio_mapping.txt"
+ },
+ "visual_style": {
+  "background": "濃紺の教室 #1b2638〜#2c3d5a",
+  "line": "太い黒の輪郭線のフラットベクター",
+  "subtitle": "Noto Sans JP Bold・白 #F8FAFC・半透明の黒帯・最大2行・1行18文字以内",
+  "diagram": "濃紺パネルに白文字・黄 #e0b13e アクセント。白紙の枠に1つずつ置いていく。出典を必ず表示",
+  "forbidden": [
+   "実写寄りの脳画像",
+   "講義番号の意匠"
+  ]
+ },
+ "characters": [
+  {
+   "seat": 1,
+   "name": "リョウ",
+   "color": "#3f7fc4",
+   "item": "丸眼鏡",
+   "habit": "眼鏡のブリッジを押し上げる"
+  },
+  {
+   "seat": 2,
+   "name": "アキラ",
+   "color": "#d9603b",
+   "item": "白い鉢巻",
+   "habit": "鉢巻の結び目を締め直す"
+  },
+  {
+   "seat": 3,
+   "name": "ミホ",
+   "color": "#4fa37a",
+   "item": "黄色の髪留め",
+   "habit": "髪留めを押さえ直す"
+  },
+  {
+   "seat": 4,
+   "name": "タクヤ",
+   "color": "#e0b13e",
+   "item": "緑色の帽子",
+   "habit": "帽子のつばを引く"
+  }
+ ],
+ "supporting_characters": [
+  {
+   "name": "先輩",
+   "role": "4月に同じ入会案内を配り「来月、何回行くと思う？」と聞く。第4章でアキラに1回あたりの値段の紙を見せ、終盤で同じ質問をもう一度する",
+   "voice": "Kore"
+  },
+  {
+   "name": "受付",
+   "role": "駅前のジムの受付スタッフ。架空の人物で、シリーズの絵柄のまま描く。第2章でタクヤに年額の満了を告げ、終盤でリョウの解約を受け付ける",
+   "voice": "なし（字幕のみ）"
+  }
+ ],
+ "common_prop": "先輩が配る同じ入会案内（駅前のジム：月額8,000円・年額80,000円（12か月で満了）・回数券10回10,000円、今月中は入会金0円）",
+ "story_numbers_rule": "物語の数字（円・回の整数・日付）は小物の手書き（prop_text, layer=story_prop）だけに出す。研究の数字（ドル・%・人・小数の回数）は濃紺パネル（screen_text, layer=research_panel）だけに出す。同じフレームに置かず、ドルと円の換算もしない",
+ "recurring_visuals": [
+  {
+   "item": "入会案内",
+   "rule": "導入で4つの机に同じ1枚ずつ。4人が別々の欄に丸（リョウ・アキラ＝月額、タクヤ＝年額、ミホ＝回数券）。第4章でアキラが「回数券」に赤丸を足す"
+  },
+  {
+   "item": "リョウの明細",
+   "rule": "月ごとに1枚ずつ増える。第2章ラストで13枚、第3章で14枚・15枚。後ろの6枚は来場欄が空白。金額の文字は研究パネルと同じフレームでは読めない距離にする"
+  },
+  {
+   "item": "タクヤの金色の年額カード",
+   "rule": "第2章冒頭は傷ひとつない。財布の奥へ押しこまれ、翌年4月にゲートで止まる。その夜ゲームのカードの束に混ざる（角がすれている）"
+  },
+  {
+   "item": "ミホの回数券と手帳",
+   "rule": "回数券の裏に来場日を書く（4月6回・5月8回・6月8回）。3冊目は穴2つ・残り8マスで手帳のポケットへ。4か月目から年額カードと手帳。終盤で残り8回分をアキラに渡す"
+  },
+  {
+   "item": "アキラの「週3」の予定表",
+   "rule": "4月は○で埋まる。夏から×が増え、10月は金曜だけ○。終盤で「週3」を二重線で消し「先月4回」と書く"
+  },
+  {
+   "item": "研究パネルの色分け",
+   "rule": "第3章の「4か月以上放置した20%」はオレンジ、第4章の「元が取れた20%」は青緑、第4章の「20%低下」は棒の間のラベル。2つの「月4.36回」（年額145人の1年目／月額866人の最初の6か月）は同じ画面に並べない"
+  }
+ ],
+ "sources": [
+  "DellaVigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694-719",
+  "LSE Business Review (2016)：Michael D. Grubb の研究に基づく解説記事（消費者の過信を突く契約設計）"
+ ],
+ "data_cautions": [
+  "1997〜2001年の米国ニューイングランド地方の3つのジム（解約は店頭または書面）のデータ。今の日本のサブスクが同じ数字になるとは言わない",
+  "614ドル（支払いの43%）は「同じ回数を10回券で通っていたら」という計算上の比較。10回券利用者の実際の記録ではない",
+  "予想 月9.50回（モールの48人・2002年・カリフォルニア）と実際 月4.17回（ジムの記録7,752人）は別の標本。言い切りは「実際は予想の半分以下だった」まで",
+  "48人中30人が10回券を選んだのは「もし月5回通うと思うなら」という条件つきの質問",
+  "2〜4か月目の10%差と、年額2年目の月5.98回は選別の話。「年額にすると通うようになる」とは描かない。10%差の人数は記載なし",
+  "年額は在籍全体の平均損失がほぼゼロ（差は有意でない）だが、1年目の1回あたりは15.22ドルで、10回券より安かったのは24%。年額を「得」とは描かない",
+  "2.31か月・187ドル・20%（4か月以上）は入会金ゼロの補助なし月額会員。人数は記載なし",
+  "「17%高かった」は一次情報の表現のまま。ポイントに言い換えない",
+  "1,566人（定額20%割引と都度払い6ドルを両方知らされていた会員）が1回平均10.31ドル。言えるのは「情報不足だけでは説明できない」まで。店の勧め方の影響も否定しない",
+  "過信は著者たちの見立てとして描く",
+  "Grubb（LSE Business Review）は数値を出さない。特定の会社・サービス名も出さない",
+  "成功確率に見える円グラフは使わない。帯から対象部分だけを広げる図で母数の切り替えを見せる"
+ ],
+ "stats": {
+  "tts_chars_intro": 512,
+  "tts_chars_main": 5278,
+  "tts_chars_total": 5790,
+  "display_chars_total": 4901,
+  "count_rule": "朗読本文のみ。空白と<short pause>は除く。受付の字幕のみの台詞は含めない",
+  "cuts": 56,
+  "lines": 234,
+  "subtitle_only_lines": 3
+ },
+ "flow": [
+  {
+   "type": "section",
+   "section_id": "s0"
+  },
+  {
+   "type": "insert_common_op",
+   "duration_sec": 8.0
+  },
+  {
+   "type": "section",
+   "section_id": "s1"
+  },
+  {
+   "type": "section",
+   "section_id": "s2"
+  },
+  {
+   "type": "section",
+   "section_id": "s3"
+  },
+  {
+   "type": "section",
+   "section_id": "s4"
+  },
+  {
+   "type": "section",
+   "section_id": "s5"
+  },
+  {
+   "type": "silence",
+   "duration_sec": 2.5,
+   "note": "最後の問いかけ後の余韻。台詞・ナレーションなし。空の「契約中」リストの枠の寄りを保持"
+  },
+  {
+   "type": "insert_common_ed",
+   "duration_sec": 22.3,
+   "note": "締めナレーション音声入り。本編側に締めフレーズは入れない"
+  }
+ ],
+ "sections": [
+  {
+   "section_id": "s0",
+   "title": "導入（OP前）",
+   "turning_point": null,
+   "cuts": [
+    {
+     "cut_id": "s0_c01",
+     "title": "シーン1｜0〜15秒　同じ質問、4つの答え｜4月の放課後。いつもの教室。先輩が4人の机に、同じ入会案内を1枚ずつ置いていく",
+     "shot": "classroom_medium",
+     "scene": 1,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "入会案内（白い紙・手書き風）",
+       "text": "駅前のジム　月額 8,000円／年額 80,000円（12か月）／回数券 10回 10,000円　「今月中、入会金0円」",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "アキラ、鉢巻の結び目を締め直す",
+       "at_line": "s0_c01_l03"
+      },
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる。入会案内の余白に、鉛筆で割り算",
+       "at_line": "s0_c01_l04"
+      },
+      {
+       "text": "タクヤ、帽子のつばを引く。目は「2か月分おトク」の文字に釘付け",
+       "at_line": "s0_c01_l05"
+      },
+      {
+       "text": "ミホ、髪留めを押さえ直す。スマホのカレンダーを、さかのぼってスクロール",
+       "at_line": "s0_c01_l06"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c01_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "駅前のジム、今月中なら入会金ゼロだって。",
+       "tts_text": "駅前のジム、今月中なら、入会金ゼロだって。",
+       "audio_ref": "D01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "駅前のジム",
+          "今月中なら入会金ゼロだって"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l02",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "来月、何回行くと思う？",
+       "tts_text": "来月、なんかい行くと思うかな？",
+       "audio_ref": "D01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月、何回行くと思う？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "12回！ 週3っす！",
+       "tts_text": "じゅうにかい！ しゅうさんっす！",
+       "audio_ref": "D01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "12回！",
+          "週3っす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "月8回で回数券と同じ。俺は10回は行くから月額だ。いつでもやめられるし。",
+       "tts_text": "つき、はっかいで、回数券と同じ。俺は、じゅっかいは行くから、月額だ。いつでもやめられるし。",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月8回で回数券と同じ",
+          "俺は10回は行くから月額だ"
+         ]
+        },
+        {
+         "lines": [
+          "いつでもやめられるし"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l05",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "え、毎日行けばよくない？ 年額だと2か月分タダだって！",
+       "tts_text": "え、毎日行けば、よくない？ 年額だと、にかげつぶん、タダだって！",
+       "audio_ref": "D02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "え、毎日行けばよくない？",
+          "年額だと2か月分タダだって！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l06",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "先月の私は、6回。",
+       "tts_text": "先月の私は、ろっかい。",
+       "audio_ref": "D03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先月の私は、6回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l07",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "先月の話は聞いてないぞ。",
+       "tts_text": "先月の話は、聞いてないぞ。",
+       "audio_ref": "D03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先月の話は聞いてないぞ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c01_l08",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "来月の私は、先月の私だよ。",
+       "tts_text": "来月の私は、先月の私だよ。",
+       "audio_ref": "D03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月の私は、先月の私だよ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c02",
+     "title": "シーン2｜15〜30秒　予想と、実際（アーリー・ペイオフ）｜カット切りかえ。机と入会案内は画面から外れ、濃紺パネルだけになる",
+     "shot": "diagram_panel",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "（左）モールで聞いた48人（2002年・カリフォルニア）「来月、何回行く？」　予想の平均　月9.50回",
+       "show_with_line": "s0_c02_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "（右）3つのジムの記録 7,752人（1997〜2001年・ニューイングランド）　実際の平均　月4.17回",
+       "show_with_line": "s0_c02_l05",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "聞いた相手と、記録の相手は、別の人たち",
+       "show_with_line": "s0_c02_l05",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006), American Economic Review",
+       "show_with_line": "s0_c02_l05",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "パネル左に枠が1つ。ナレに合わせて中身が入る",
+       "at_line": "s0_c02_l02"
+      },
+      {
+       "text": "パネル中央に縦の仕切り線が引かれ、右に枠がもう1つ",
+       "at_line": "s0_c02_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "来月の自分はたいてい、今の自分より働き者だ。",
+       "tts_text": "来月の自分は、たいてい、今の自分より働き者だ。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月の自分はたいてい",
+          "今の自分より働き者だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ショッピングモールで、ジムの利用者48人に「来月、何回行くと思うか」聞いた。",
+       "tts_text": "ショッピングモールで、ジムの利用者、よんじゅうはちにんに、「来月、なんかい行くと思うか」聞いた。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ショッピングモールで",
+          "ジムの利用者48人に"
+         ]
+        },
+        {
+         "lines": [
+          "「来月、何回行くと思うか」",
+          "聞いた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "予想の平均は、月9.50回。",
+       "tts_text": "予想の平均は、つき、きゅうてんごかい。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "予想の平均は、月9.50回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "別の3つのジムの記録。7,752人が実際に何回来ていたか。",
+       "tts_text": "別の、みっつのジムの記録。ななせんななひゃくごじゅうににんが、実際に、なんかい来ていたか。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "別の3つのジムの記録",
+          "7,752人が実際に何回来ていたか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "平均は、月4.17回。",
+       "tts_text": "平均は、つき、よんてんいちななかい。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "平均は、月4.17回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "聞いた相手と、記録の相手は別の人たちだ。",
+       "tts_text": "聞いた相手と、記録の相手は、別の人たちだ。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "聞いた相手と",
+          "記録の相手は別の人たちだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "それでも、実際は予想の半分以下だった。",
+       "tts_text": "それでも、実際は、予想の半分以下だった。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それでも、実際は予想の半分以下だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c02_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "来月の自分の回数は、そのまま信じちゃいけない。",
+       "tts_text": "来月の自分の回数は、そのまま信じちゃいけない。",
+       "audio_ref": "N1-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月の自分の回数は",
+          "そのまま信じちゃいけない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s0_c03",
+     "title": "シーン3｜30〜60秒　別々の欄の丸と、残る疑問｜教室に戻る。4席の引き構図",
+     "shot": "four_seat_wide",
+     "scene": 3,
+     "changed_from_prev": "パネルの前と同じ4つの机。同じ入会案内に、4人が鉛筆で丸をつけていく",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "入会案内の丸（手書き）",
+       "text": "リョウ＝月額／アキラ＝月額／タクヤ＝年額／ミホ＝回数券",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "4つの丸に、ゆっくり寄っていく。最後にリョウの「月額」の丸と、余白の「いつでもやめられる」の走り書きで止まる",
+       "at_line": "s0_c03_l05"
+      },
+      {
+       "text": "新OP（8.0秒）へ",
+       "at_line": "cut_end_transition"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s0_c03_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "ミホ、回数券？ 1回1,000円って、いちばん高くない？",
+       "tts_text": "ミホ、回数券なの？ いっかい、せんえんって、いちばん高くない？",
+       "audio_ref": "D04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、回数券？"
+         ]
+        },
+        {
+         "lines": [
+          "1回1,000円って",
+          "いちばん高くない？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l02",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "いちばん高く見えるだけ。",
+       "tts_text": "いちばん高く見えるだけ。",
+       "audio_ref": "D04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん高く見えるだけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じジム。同じ料金表。同じ4月。",
+       "tts_text": "同じジム。同じ料金表。同じ、しがつ。",
+       "audio_ref": "N1-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じジム",
+          "同じ料金表"
+         ]
+        },
+        {
+         "lines": [
+          "同じ4月"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "15か月後、払った金額も1回あたりの値段も、まるで違っていた。",
+       "tts_text": "じゅうごかげつご、払った金額も、いっかいあたりの値段も、まるで違っていた。",
+       "audio_ref": "N1-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15か月後",
+          "払った金額も1回あたりの値段も"
+         ]
+        },
+        {
+         "lines": [
+          "まるで違っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s0_c03_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "いちばん長く払い続けたのは、「いつでもやめられる」を選んだ人だった。",
+       "tts_text": "いちばん長く払い続けたのは、「いつでもやめられる」を選んだ人だった。",
+       "audio_ref": "N1-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん長く払い続けたのは",
+          "「いつでもやめられる」を"
+         ]
+        },
+        {
+         "lines": [
+          "選んだ人だった"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s1",
+   "title": "第1章 ミホ「割高な回数券」",
+   "turning_point": "ミホが「回数券で様子を見る」から「記録を見て、年額に変える」に変わる",
+   "cuts": [
+    {
+     "cut_id": "s1_c01",
+     "title": "シーン1｜通い放題は、通う人の値段｜4月、入会した日の夕方。駅前のジムの受付。4人が並んでいる。アキラとリョウは月額の会員カード、タクヤは金色の年額カード。ミホの手には、紙の回数券が1冊",
+     "shot": "gym_counter",
+     "scene": 1,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "回数券の裏（手書き）",
+       "text": "4/8",
+       "show_with_line": "s1_c01_l03",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "ミホ、髪留めを押さえ直す",
+       "at_line": "s1_c01_l02"
+      },
+      {
+       "text": "アキラ、鉢巻の結び目を締め直して、もうトレーニングエリアへ走っていく",
+       "at_line": "s1_c01_l04"
+      },
+      {
+       "text": "ミホ、回数券を裏返す。白いマス目に、鉛筆で日付を1つ書く",
+       "at_line": "s1_c01_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c01_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホ、月額なら通い放題だぞ。何回行っても同じ値段。",
+       "tts_text": "ミホ、月額なら、通い放題だぞ。なんかい行っても、同じ値段。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、月額なら通い放題だぞ",
+          "何回行っても同じ値段"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l02",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "通い放題は、通う人の値段だよ。",
+       "tts_text": "通い放題は、通う人の値段だよ。",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通い放題は、通う人の値段だよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "俺は通う人だから、問題なし！",
+       "tts_text": "俺は通う人だから、問題なし！",
+       "audio_ref": "D05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺は通う人だから、問題なし！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c01_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ミホは来るたびに日付を書いた。それだけのルールだ。",
+       "tts_text": "ミホは、来るたびに日付を書いた。それだけのルールだ。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホは来るたびに日付を書いた",
+          "それだけのルールだ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c02",
+     "title": "シーン2｜48人への、2つ目の質問｜カット切りかえ。濃紺パネル。導入で出た「モールで聞いた48人」の枠が、もう一度だけ出る",
+     "shot": "diagram_panel",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "モールで聞いた48人（2002年・カリフォルニア）　2つ目の質問",
+       "show_with_line": "s1_c02_l01",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "月70ドルの定額／100ドルの10回券",
+       "show_with_line": "s1_c02_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "48人中30人が「10回券」",
+       "show_with_line": "s1_c02_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006), American Economic Review",
+       "show_with_line": "s1_c02_l03",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：白紙の枠に、2つの選択肢を1つずつ置く",
+       "at_line": "s1_c02_l03"
+      },
+      {
+       "text": "画面：48個の人型アイコンの帯から、30個に色がつく。円グラフは使わない",
+       "at_line": "s1_c02_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "導入のモールの48人には、もう1つ質問があった。",
+       "tts_text": "導入の、モールの、よんじゅうはちにんには、もうひとつ、質問があった。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "導入のモールの48人には",
+          "もう1つ質問があった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「もし来月、5回通うと思うなら。月70ドルの定額と、100ドルの10回券、どっちにする？」",
+       "tts_text": "「もし来月、ごかい通うと思うなら。つき、ななじゅうドルの定額と、ひゃくドルの、じゅっかいけん、どっちにする？」",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "もし来月、5回通うと思うなら",
+          "月70ドルの定額と"
+         ]
+        },
+        {
+         "lines": [
+          "100ドルの10回券",
+          "どっちにする？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "10回券を選んだのは、48人中30人。",
+       "tts_text": "じゅっかいけんを選んだのは、よんじゅうはちにんちゅう、さんじゅうにん。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "10回券を選んだのは、48人中30人"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ48人が、自分の予想を聞かれたときは月9.50回と答えていた。",
+       "tts_text": "同じ、よんじゅうはちにんが、自分の予想を聞かれたときは、つき、きゅうてんごかいと答えていた。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ48人が",
+          "自分の予想を聞かれたときは"
+         ]
+        },
+        {
+         "lines": [
+          "月9.50回と答えていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "回数を5回と決めてあげれば、多くの人は回数券を選べる。",
+       "tts_text": "回数を、ごかいと決めてあげれば、多くの人は、回数券を選べる。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "回数を5回と決めてあげれば",
+          "多くの人は回数券を選べる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c02_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "間違えるのは計算じゃない。来月の自分の見積もりだ。",
+       "tts_text": "間違えるのは、計算じゃない。来月の自分の、見積もりだ。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "間違えるのは計算じゃない",
+          "来月の自分の見積もりだ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c03",
+     "title": "シーン3｜日付が増えていく｜回数券の裏のアップ。日付が1つずつ書き足されていく。月が変わるごとに、季節の小物（桜 → 若葉 → 梅雨の傘）が背景を通りすぎる",
+     "shot": "prop_insert",
+     "scene": 3,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "回数券の裏（手書き）",
+       "text": "4月：6回",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s1_c03_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1か月目、6回。",
+       "tts_text": "いっかげつめ、ろっかい。",
+       "audio_ref": "N2-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1か月目、6回"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c04",
+     "title": "4月の終わり。トレーニングエリアで、汗だくのアキラが手を振る",
+     "shot": "gym_floor",
+     "scene": 3,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "回数券の裏（手書き）",
+       "text": "5月：8回",
+       "show_with_line": "s1_c04_l03",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "ミホ、何も言わずに回数券の裏に「4/28」と書き足す",
+       "at_line": "s1_c04_l04"
+      },
+      {
+       "text": "1冊目のマスが埋まり、2冊目に替わる",
+       "at_line": "s1_c04_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c04_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホ、まだ6回？ 俺、もう12回っすよ！",
+       "tts_text": "ミホ、まだ、ろっかいなの？ 俺、もう、じゅうにかいっすよ！",
+       "audio_ref": "D06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、まだ6回？",
+          "俺、もう12回っすよ！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l02",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "すごいね。来月も12回なら、アキラは月額が正解だね。",
+       "tts_text": "すごいね。来月も、じゅうにかいなら、アキラは、月額が正解だね。",
+       "audio_ref": "D06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "すごいね"
+         ]
+        },
+        {
+         "lines": [
+          "来月も12回なら",
+          "アキラは月額が正解だね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "当たり前っす！",
+       "tts_text": "当たり前っす！",
+       "audio_ref": "D06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "当たり前っす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c04_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "2か月目、8回。",
+       "tts_text": "にかげつめ、はっかい。",
+       "audio_ref": "N2-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "2か月目、8回"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c05",
+     "title": "5月のある雨の夕方。ミホが教室の窓から外を見ている。カバンの中に回数券",
+     "shot": "classroom_medium",
+     "scene": 3,
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "ミホ、傘を持って立ち上がる",
+       "at_line": "s1_c05_l03"
+      },
+      {
+       "text": "ジムのロッカー室の前で、ミホとリョウがすれ違う",
+       "at_line": "s1_c05_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c05_l01",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "今日行かなくても損はしない。回数券は使った日だけお金がかかる。",
+       "tts_text": "今日行かなくても、損はしない。回数券は、使った日だけ、お金がかかる。",
+       "audio_ref": "S01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日行かなくても損はしない",
+          "回数券は使った日だけお金がかかる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c05_l02",
+       "speaker": "ミホ（心の声）",
+       "voice": "Aoede",
+       "display_text": "だから行く理由は、自分で決める。",
+       "tts_text": "だから、行く理由は、自分で決める。",
+       "audio_ref": "S01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "だから行く理由は、自分で決める"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c05_l03",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "ミホ、回数券もう2冊目か。月額にすれば元が取れたかもしれないぞ。",
+       "tts_text": "ミホ、回数券、もう、にさつめか。月額にすれば、元が取れたかもしれないぞ。",
+       "audio_ref": "D07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホ、回数券もう2冊目か",
+          "月額にすれば元が取れたかもしれないぞ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c05_l04",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "まだ2か月分の記録しかないから。",
+       "tts_text": "まだ、にかげつぶんの記録しかないから。",
+       "audio_ref": "D07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まだ2か月分の記録しかないから"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c06",
+     "title": "6月の終わり。2冊目のマスが埋まり、ミホは受付で3冊目を買う。新しい1冊に、穴が2つ",
+     "shot": "gym_counter",
+     "scene": 3,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "回数券の裏（手書き）",
+       "text": "6月：8回",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s1_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3か月目、また8回。",
+       "tts_text": "さんかげつめ、また、はっかい。",
+       "audio_ref": "N2-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3か月目、また8回"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c07",
+     "title": "6月のロッカー室。ミホが振り返る。4月には毎回いたアキラの姿が、今日はない",
+     "shot": "gym_locker",
+     "scene": 3,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s1_c07_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "6月。ロッカー室でアキラに会う回数が、少し減っていた。",
+       "tts_text": "ろくがつ。ロッカーしつで、アキラに会う回数が、少し減っていた。",
+       "audio_ref": "N2-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "6月"
+         ]
+        },
+        {
+         "lines": [
+          "ロッカー室でアキラに会う回数が",
+          "少し減っていた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c08",
+     "title": "シーン4｜記録を見て、変える｜6月の最後の日。教室。ミホの机の上に、穴の空いた回数券が3冊。ミホは手帳に、3つの数字を縦に書き写す",
+     "shot": "classroom_medium",
+     "scene": 4,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "ミホの手帳（手書き）",
+       "text": "4月 6回／5月 8回／6月 8回",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      },
+      {
+       "prop": "ミホの手帳（手書き）",
+       "text": "年額　満了",
+       "show_with_line": "s1_c08_l08",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる",
+       "at_line": "s1_c08_l06"
+      },
+      {
+       "text": "ミホ、手帳の来年6月のページを開き、最後の日に小さく書く",
+       "at_line": "cut_end"
+      },
+      {
+       "text": "3冊目の回数券（穴が2つ、残り8マス）は、手帳のポケットにしまわれる",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c08_l01",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "3か月、8回が続いた。だったら、変える。",
+       "tts_text": "さんかげつ、はっかいが続いた。<short pause> だったら、変える。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3か月、8回が続いた",
+          "だったら、変える"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l02",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "え、ミホが定額？ 裏切り？",
+       "tts_text": "え、ミホが定額なの？ 裏切り？",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "え、ミホが定額？",
+          "裏切り？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "裏切りじゃないよ。答えが出たの。",
+       "tts_text": "裏切りじゃないよ。答えが出たの。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "裏切りじゃないよ",
+          "答えが出たの"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l04",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "でも3冊目、買ったばっかりじゃん。",
+       "tts_text": "でも、さんさつめ、買ったばっかりじゃん。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも3冊目、買ったばっかりじゃん"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l05",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "あまりは、あまり。月8回なら年額のほうが安い。",
+       "tts_text": "あまりは、あまり。つき、はっかいなら、年額のほうが安い。",
+       "audio_ref": "D08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あまりは、あまり",
+          "月8回なら年額のほうが安い"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l06",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "月8回なら、月額でも同じだろう。いつでもやめられるし。",
+       "tts_text": "つき、はっかいなら、月額でも同じだろう。いつでもやめられるし。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月8回なら、月額でも同じだろう",
+          "いつでもやめられるし"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l07",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "だから、年額。",
+       "tts_text": "だから、年額。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "だから、年額"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c08_l08",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "月額は、私が行かなくなっても止まらない。年額は12か月で止まる。",
+       "tts_text": "月額は、私が行かなくなっても、止まらない。年額は、じゅうにかげつで止まる。",
+       "audio_ref": "D09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月額は",
+          "私が行かなくなっても止まらない"
+         ]
+        },
+        {
+         "lines": [
+          "年額は12か月で止まる"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "ミホが「回数券で様子を見る」から「記録を見て、年額に変える」に変わる",
+     "turning_point_beats": "台詞 ミホ「3か月、8回が続いた。だったら、変える」→ タクヤ「え、ミホが定額？ 裏切り？」→ 結果：ミホは月額ではなく、12か月で終わる年額を選び、満了日を手帳に書く"
+    },
+    {
+     "cut_id": "s1_c09",
+     "title": "シーン5｜通う人が、年額を選んでいた｜カット切りかえ。机と手帳は画面から外れ、濃紺パネルだけになる",
+     "shot": "diagram_panel",
+     "scene": 5,
+     "screen_text": [
+      {
+       "text": "2〜4か月目の来場回数　年額会員 ＞ 月額会員（差 10%）",
+       "show_with_line": "s1_c09_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "よく通う人ほど、年額を選んでいた",
+       "show_with_line": "s1_c09_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006)",
+       "show_with_line": "s1_c09_l02",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：白紙の枠に、2本の棒を1本ずつ置く",
+       "at_line": "s1_c09_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c09_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3つのジムの記録には、こんな差もあった。",
+       "tts_text": "みっつのジムの記録には、こんな差もあった。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つのジムの記録には",
+          "こんな差もあった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c09_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "入ってから2〜4か月目。年額の人は月額の人より、平均で10%多く来ていた。",
+       "tts_text": "入ってから、にかげつめから、よんかげつめ。年額の人は、月額の人より、平均で、じゅっパーセント多く来ていた。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "入ってから2〜4か月目"
+         ]
+        },
+        {
+         "lines": [
+          "年額の人は月額の人より",
+          "平均で10%多く来ていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c09_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "年額にしたから通ったんじゃない。よく通う人が年額を選んでいた。",
+       "tts_text": "年額にしたから、通ったんじゃない。よく通う人が、年額を選んでいた。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額にしたから通ったんじゃない",
+          "よく通う人が年額を選んでいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c09_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "定額に入っていいのは、「通うつもりの人」じゃない。「通った記録がある人」だ。",
+       "tts_text": "定額に入っていいのは、「通うつもりの人」じゃない。「通った記録がある人」だ。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "定額に入っていいのは",
+          "「通うつもりの人」じゃない"
+         ]
+        },
+        {
+         "lines": [
+          "「通った記録がある人」だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s1_c10",
+     "title": "シーン6｜章の締め｜教室に戻る。4席の引き構図",
+     "shot": "four_seat_wide",
+     "scene": 6,
+     "changed_from_prev": "4月は、ミホの机にだけ紙の回数券があった。今は、ミホの机の回数券が、年額のカードと手帳に替わっている。手帳のポケットから、穴が2つだけの回数券の端がのぞく",
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "ミホ、手帳を閉じる。カメラはそのまま、隣のタクヤの机へ。金色の年額カードの「2か月分おトク」の文字",
+       "at_line": "s1_c10_l02"
+      },
+      {
+       "text": "第2章 タクヤへ",
+       "at_line": "cut_end_transition"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s1_c10_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ミホが選んだのは、自分の記録に合った契約。何もしなければ終わる契約だった。",
+       "tts_text": "ミホが選んだのは、自分の記録に合った契約。何もしなければ終わる契約だった。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホが選んだのは",
+          "自分の記録に合った契約"
+         ]
+        },
+        {
+         "lines": [
+          "何もしなければ終わる契約だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s1_c10_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ年額を、まったく別の理由で選んだ人がいる。",
+       "tts_text": "同じ年額を、まったく別の理由で選んだ人がいる。",
+       "audio_ref": "N2-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ年額を",
+          "まったく別の理由で選んだ人がいる"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s2",
+   "title": "第2章 タクヤ「2か月分タダ」",
+   "turning_point": "タクヤが「得してるはず」と思っていた年額が、何もしないうちに勝手に終わっている",
+   "cuts": [
+    {
+     "cut_id": "s2_c01",
+     "title": "シーン1｜「2か月分おトク」｜第1章の最後のカットから続く。タクヤの机の上の金色のカード。カメラが引くと、4月、入会した日の受付",
+     "shot": "gym_counter",
+     "scene": 1,
+     "changed_from_prev": "第1章ラストのカードと同じもの。ここでは、まだ傷ひとつない",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "受付のポスター（手書き風）",
+       "text": "年額プラン　10か月分のお値段で12か月！　2か月分おトク",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "タクヤ、帽子のつばを引いて、金色のカードを光にかざす",
+       "at_line": "s2_c01_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c01_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "2か月分タダって、入った瞬間に得してるってことでしょ。",
+       "tts_text": "にかげつぶんタダって、入った瞬間に、得してるってことでしょ。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "2か月分タダって",
+          "入った瞬間に得してるってことでしょ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "年額は12か月、縛られるぞ。",
+       "tts_text": "年額は、じゅうにかげつ、しばられるぞ。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額は12か月、縛られるぞ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l03",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "行かなくなったら、そのとき考えればいいっしょ。",
+       "tts_text": "行かなくなったら、そのとき考えればいいっしょ。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "行かなくなったら",
+          "そのとき考えればいいっしょ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l04",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "見て、金色。もう強そう。",
+       "tts_text": "見て、きんいろ。もう強そう。",
+       "audio_ref": "D10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "見て、金色",
+          "もう強そう"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c01_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ミホは3か月の記録を見て、タクヤはポスターの文字を見て年額を選んだ。",
+       "tts_text": "ミホは、さんかげつの記録を見て、タクヤは、ポスターの文字を見て、年額を選んだ。",
+       "audio_ref": "N3-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホは3か月の記録を見て",
+          "タクヤはポスターの文字を見て"
+         ]
+        },
+        {
+         "lines": [
+          "年額を選んだ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c02",
+     "title": "シーン2｜10回、そして財布の奥｜4月。ジムのトレーニングエリア。タクヤがランニングマシンで、隣のアキラと競っている",
+     "shot": "gym_floor",
+     "scene": 2,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "スマホのジムアプリ（画面）",
+       "text": "4月の来場 10回",
+       "show_with_line": "s2_c02_l02",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s2_c02_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "タクヤ、今日で何回目だ！",
+       "tts_text": "タクヤ、今日で、なんかいめだ！",
+       "audio_ref": "D11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤ、今日で何回目だ！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l02",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "数えてないけど、たぶん毎日！",
+       "tts_text": "数えてないけど、たぶん毎日！",
+       "audio_ref": "D11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "数えてないけど、たぶん毎日！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c02_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最初の月、タクヤは10回通った。",
+       "tts_text": "最初の月、タクヤは、じゅっかい通った。",
+       "audio_ref": "N3-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の月、タクヤは10回通った"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c03",
+     "title": "5月。連休明け。タクヤの部屋。スマホにゲームのイベント告知、シフトの通知、窓の外は雨",
+     "shot": "room_night",
+     "scene": 2,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s2_c03_l01",
+       "speaker": "タクヤ（心の声）",
+       "voice": "Fenrir",
+       "display_text": "今日はイベント最終日だし。明日はバイトだし。雨だし。",
+       "tts_text": "今日はイベント最終日だし。<short pause> あしたはバイトだし。<short pause> 雨だし。",
+       "audio_ref": "S02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日はイベント最終日だし",
+          "明日はバイトだし"
+         ]
+        },
+        {
+         "lines": [
+          "雨だし"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "5月の連休が明けると、行かない理由はいくらでも見つかった。",
+       "tts_text": "ごがつの連休が明けると、行かない理由は、いくらでも見つかった。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "5月の連休が明けると",
+          "行かない理由はいくらでも見つかった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c04",
+     "title": "財布のアップ。金色のカードが、ポイントカードとレシートの後ろへ、少しずつ押しこまれていく。季節が変わるたびに、カードの前のレシートが増える",
+     "shot": "prop_insert",
+     "scene": 2,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s2_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "金色のカードは財布の奥へ。",
+       "tts_text": "きんいろのカードは、財布の奥へ。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "金色のカードは財布の奥へ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c04_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "夏が終わるころには、自分が年額会員だということを、ほとんど思い出さなくなっていた。",
+       "tts_text": "夏が終わるころには、自分が年額会員だということを、ほとんど思い出さなくなっていた。",
+       "audio_ref": "N3-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "夏が終わるころには",
+          "自分が年額会員だということを"
+         ]
+        },
+        {
+         "lines": [
+          "ほとんど思い出さなくなっていた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c05",
+     "title": "シーン3｜ゲートが止まる｜翌年の4月。駅前のジムの入口。春の服のタクヤが、財布の奥から金色のカードを引っぱり出す",
+     "shot": "gym_entrance",
+     "scene": 3,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s2_c05_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "久しぶりに、ちょっと走るか。",
+       "tts_text": "久しぶりに、ちょっと走るか。",
+       "audio_ref": "S03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "久しぶりに、ちょっと走るか"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c06",
+     "title": "ゲートにカードをかざす。ピッ。ゲートが止まったまま開かない",
+     "shot": "gym_entrance",
+     "scene": 3,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "利用明細（紙・手書き風の数字）",
+       "text": "年額会員　ご来場 22回",
+       "show_with_line": "s2_c06_l02",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "受付が、1枚の紙をカウンターに出す",
+       "at_line": "s2_c06_l03"
+      },
+      {
+       "text": "タクヤ、帽子のつばを引く。手の中の金色のカードと、明細の「22回」を交互に見る",
+       "at_line": "s2_c06_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c06_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "あれ？",
+       "tts_text": "<short pause> あれ？",
+       "audio_ref": "S03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あれ？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c06_l02",
+       "speaker": "受付",
+       "voice": "なし（字幕のみ）",
+       "display_text": "年額の期間、先月末で終わってますね。",
+       "tts_text": "",
+       "audio_ref": "SUB-U1",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額の期間、先月末で終わってますね"
+         ]
+        }
+       ],
+       "subtitle_only": true,
+       "subtitle_hold_sec": 3.2,
+       "note": "音声なし。受付スタッフ（架空の人物・シリーズの絵柄）の口元を動かし、字幕だけを表示する。ジムの環境音のみ"
+      },
+      {
+       "line_id": "s2_c06_l03",
+       "speaker": "受付",
+       "voice": "なし（字幕のみ）",
+       "display_text": "再契約されますか？",
+       "tts_text": "",
+       "audio_ref": "SUB-U1",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "再契約されますか？"
+         ]
+        }
+       ],
+       "subtitle_only": true,
+       "subtitle_hold_sec": 1.8,
+       "note": "音声なし。受付スタッフ（架空の人物・シリーズの絵柄）の口元を動かし、字幕だけを表示する。ジムの環境音のみ"
+      },
+      {
+       "line_id": "s2_c06_l04",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "今日は、いいです。",
+       "tts_text": "<short pause> 今日は、いいです。",
+       "audio_ref": "S04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日は、いいです"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "タクヤが「得してるはず」と思っていた年額が、何もしないうちに勝手に終わっている",
+     "turning_point_beats": "台詞 受付「再契約されますか？」→ タクヤが財布の中の金色のカードを見つめる → 結果：「……今日は、いいです」と断り、タクヤの支払いはここで止まる"
+    },
+    {
+     "cut_id": "s2_c07",
+     "title": "ジムの外。コンビニの袋からアイスを出して、ひと口",
+     "shot": "street_outside",
+     "scene": 3,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s2_c07_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "まあ、走るのはアイス食べてからでいいか。",
+       "tts_text": "まあ、走るのは、アイス食べてからでいいか。",
+       "audio_ref": "S04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まあ",
+          "走るのはアイス食べてからでいいか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c07_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "タクヤは何も決めていない。ただ、契約のほうが先に終わっていた。",
+       "tts_text": "タクヤは、何も決めていない。ただ、契約のほうが、先に終わっていた。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤは何も決めていない",
+          "ただ、契約のほうが先に終わっていた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c08",
+     "title": "シーン4｜年額でも、1回あたりは割高｜カット切りかえ。小物は画面から外れ、濃紺パネルだけになる",
+     "shot": "diagram_panel",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "補助なしの年額会員 145人（1年目）",
+       "show_with_line": "s2_c08_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "年額会員の1年目　1回あたり 平均15.22ドル／10回券　1回10ドル",
+       "show_with_line": "s2_c08_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006), American Economic Review",
+       "show_with_line": "s2_c08_l04",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：白紙の枠に、2本の棒を1本ずつ置く",
+       "at_line": "s2_c08_l04"
+      },
+      {
+       "text": "画面：145人の帯から、24%の部分にだけ色がつく。円グラフは使わない",
+       "at_line": "s2_c08_l05"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c08_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "タクヤは得をしたのか。3つのジムの記録で見てみる。",
+       "tts_text": "タクヤは、得をしたのか。みっつのジムの記録で、見てみる。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤは得をしたのか",
+          "3つのジムの記録で見てみる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c08_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "会社の補助なしで年額を払った145人の1年目。",
+       "tts_text": "会社の補助なしで年額を払った、ひゃくよんじゅうごにんの、いちねんめ。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "会社の補助なしで",
+          "年額を払った145人の1年目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c08_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1回あたりに払った金額は、平均15.22ドル。10回券なら1回10ドルだ。",
+       "tts_text": "いっかいあたりに払った金額は、平均、じゅうごてんにーにードル。じゅっかいけんなら、いっかい、じゅうドルだ。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1回あたりに払った金額は",
+          "平均15.22ドル"
+         ]
+        },
+        {
+         "lines": [
+          "10回券なら1回10ドルだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c08_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "10回券より安く通えたのは、24%だけ。",
+       "tts_text": "じゅっかいけんより安く通えたのは、にじゅうよんパーセントだけ。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "10回券より安く通えたのは",
+          "24%だけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c08_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "年額でも1回あたりで見れば、たいてい割高だった。タクヤは勝ったわけじゃない。",
+       "tts_text": "年額でも、いっかいあたりで見れば、たいてい割高だった。タクヤは、勝ったわけじゃない。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額でも1回あたりで見れば",
+          "たいてい割高だった"
+         ]
+        },
+        {
+         "lines": [
+          "タクヤは勝ったわけじゃない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c09",
+     "title": "シーン5｜通わない人は、1年で抜けていく｜パネルのまま。白紙の枠に、1年目と2年目の2つの箱を置く",
+     "shot": "diagram_panel",
+     "scene": 5,
+     "screen_text": [
+      {
+       "text": "年額会員の来場　1年目 月平均4.36回 → 2年目も続けた人 月平均5.98回（1年目は2年目より27%低い）",
+       "show_with_line": "s2_c09_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "年額会員の1年目（145人）と、その後も続けた人",
+       "show_with_line": "s2_c09_l02",
+       "timing": "母数・グループのラベル。数字と同時に表示し、パネルを出している間は残す",
+       "layer": "research_panel"
+      },
+      {
+       "text": "通わない人は、1年の満了で自然に抜けていた",
+       "show_with_line": "s2_c09_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006)",
+       "show_with_line": "s2_c09_l02",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：1年目の箱に人型アイコンがたくさん入っている。満了のラインを越えるとき、一部のアイコンが箱の外へ出ていく。2年目の箱に残るのは、一部だけ",
+       "at_line": "s2_c09_l02"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c09_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ただ、年額は12か月で勝手に終わる。続けるなら、自分で再契約する仕組みだ。",
+       "tts_text": "ただ、年額は、じゅうにかげつで、勝手に終わる。続けるなら、自分で再契約する仕組みだ。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ただ、年額は12か月で勝手に終わる",
+          "続けるなら、自分で再契約する仕組みだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c09_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "その結果、2年目まで残ったのはよく通う人たちだった。",
+       "tts_text": "その結果、にねんめまで残ったのは、よく通う人たちだった。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その結果、2年目まで",
+          "残ったのはよく通う人たちだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c09_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "通わない人は、1年の満了で自然に抜けていた。",
+       "tts_text": "通わない人は、いちねんの満了で、自然に抜けていた。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通わない人は",
+          "1年の満了で自然に抜けていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c09_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ジムにいた期間全体で比べると、年額の人と10回券との差はほとんどなかった。",
+       "tts_text": "ジムにいた期間全体で比べると、年額の人と、じゅっかいけんとの差は、ほとんどなかった。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ジムにいた期間全体で比べると",
+          "年額の人と10回券との差は"
+         ]
+        },
+        {
+         "lines": [
+          "ほとんどなかった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c09_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "タクヤを止めたのは意志じゃない。契約の終わり方だ。",
+       "tts_text": "タクヤを止めたのは、意志じゃない。契約の、終わり方だ。",
+       "audio_ref": "N3-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤを止めたのは意志じゃない",
+          "契約の終わり方だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s2_c10",
+     "title": "シーン6｜章の締め（リョウへの橋）｜その日の夜。タクヤの部屋。机の上に、ゲームのカードの束。タクヤは期限切れの金色のカードを、その束の真ん中に何気なく差しこむ",
+     "shot": "room_night",
+     "scene": 6,
+     "changed_from_prev": "タクヤの机の「混ざった金色のカード」と、リョウの机の「13枚の明細」を、左右に並べた一枚絵で止める",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "タクヤのスマホ（グループトーク画面）",
+       "text": "「ジム、勝手に終わってたｗ」",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      },
+      {
+       "prop": "リョウのスマホ（通知・手書き風の数字）",
+       "text": "4月分 会費のお知らせ　8,000円",
+       "show_with_line": "s2_c10_l02",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：",
+       "at_line": "s2_c10_l03"
+      },
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げて、通知を閉じる。机の上の明細の束に、13枚目が重なる",
+       "at_line": "s2_c10_l03"
+      },
+      {
+       "text": "第3章 リョウへ",
+       "at_line": "cut_end_transition"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s2_c10_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "得したのか損したのか、よくわかんないけど、まあいっか。",
+       "tts_text": "得したのか、損したのか、よくわかんないけど、まあいっか。",
+       "audio_ref": "S05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "得したのか損したのか",
+          "よくわかんないけど、まあいっか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c10_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "タクヤは何もしなかった。それで止まった。",
+       "tts_text": "タクヤは、何もしなかった。それで、止まった。",
+       "audio_ref": "N3-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤは何もしなかった",
+          "それで止まった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s2_c10_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ夜。同じように何もしなかったリョウには、13枚目の明細が届いていた。",
+       "tts_text": "同じ夜。同じように何もしなかったリョウには、じゅうさんまいめの明細が、届いていた。",
+       "audio_ref": "N3-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ夜"
+         ]
+        },
+        {
+         "lines": [
+          "同じように何もしなかったリョウには",
+          "13枚目の明細が届いていた"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s3",
+   "title": "第3章 リョウ「いつでもやめられる」",
+   "turning_point": "リョウが「まだ通っている側」のつもりから、「半年、行っていない」と自分の数字で知る。それでも、やめない",
+   "cuts": [
+    {
+     "cut_id": "s3_c01",
+     "title": "シーン1｜13枚目から、4月へ｜第2章ラストの一枚絵から続く。右半分、リョウの部屋。机の上に13枚の明細。リョウはノートパソコンを開く｜ノートパソコンの画面。表計算のファイル名「ジム_損益.xlsx」。カメラが画面に吸いこまれ、1年前の4月の同じファイルへ巻き戻る",
+     "shot": "laptop_insert",
+     "scene": 1,
+     "changed_from_prev": "第2章ラストと同じ13枚の明細。カメラはリョウの側だけに寄る",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "4月の表計算（画面・手入力の数字）",
+       "text": "月額 8,000円／回数券 1回1,000円／分岐点 月8回",
+       "show_with_line": "s3_c01_l01",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "（前置きの映像）第2章ラストの一枚絵から続く。右半分、リョウの部屋。机の上に13枚の明細。リョウはノートパソコンを開く",
+       "at_line": "cut_start"
+      },
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる",
+       "at_line": "s3_c01_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c01_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1年前の4月。リョウはこの表から始めた。",
+       "tts_text": "いちねんまえの、しがつ。リョウは、この表から始めた。",
+       "audio_ref": "N4-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1年前の4月",
+          "リョウはこの表から始めた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "年額は12か月縛られる。",
+       "tts_text": "年額は、じゅうにかげつ、しばられる。",
+       "audio_ref": "S06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額は12か月縛られる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l03",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "月額はいつでもやめられる。解約は受付で書類1枚、10分で終わる。",
+       "tts_text": "月額は、いつでもやめられる。解約は、受付で書類いちまい。じゅっぷんで終わる。",
+       "audio_ref": "S06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月額はいつでもやめられる",
+          "解約は受付で書類1枚、10分で終わる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "柔軟性のぶん、月額が合理的だ。",
+       "tts_text": "柔軟性のぶん、月額が合理的だ。",
+       "audio_ref": "S06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "柔軟性のぶん、月額が合理的だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c01_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "計算は正しかった。ただ、その表には「やめる日」の行がなかった。",
+       "tts_text": "計算は、正しかった。ただ、その表には、「やめる日」の、ぎょうがなかった。",
+       "audio_ref": "N4-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "計算は正しかった"
+         ]
+        },
+        {
+         "lines": [
+          "ただ",
+          "その表には「やめる日」の行がなかった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c02",
+     "title": "シーン2｜8、7、6｜表計算の「来場回数」の列に、月ごとの数字が1つずつ入っていく。リョウがキーを打つたびに、セルが1つ埋まる",
+     "shot": "laptop_insert",
+     "scene": 2,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "表計算（画面）",
+       "text": "4月 8回／5月 7回／6月 6回",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最初の月、8回。次の月、7回。その次、6回。",
+       "tts_text": "最初の月、はっかい。次の月、ななかい。その次、ろっかい。",
+       "audio_ref": "N4-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の月、8回",
+          "次の月、7回"
+         ]
+        },
+        {
+         "lines": [
+          "その次、6回"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c03",
+     "title": "7月の夜。リョウが表を見ながら、心の声",
+     "shot": "room_night",
+     "scene": 2,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "表計算（画面）",
+       "text": "7月 5回／8月 4回／9月 3回／10月 2回／11月 1回",
+       "show_with_line": "s3_c03_l01",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c03_l01",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "分岐点を割った。でも来月は試験が終わる。来月行けば取り戻せる。",
+       "tts_text": "分岐点を割った。<short pause> でも、来月は試験が終わる。来月行けば、取り戻せる。",
+       "audio_ref": "S07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "分岐点を割った",
+          "でも来月は試験が終わる"
+         ]
+        },
+        {
+         "lines": [
+          "来月行けば取り戻せる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「来月行けば」は毎月、次の月へ送られた。",
+       "tts_text": "「来月行けば」は、毎月、次の月へ送られた。",
+       "audio_ref": "N4-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「来月行けば」は毎月",
+          "次の月へ送られた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c04",
+     "title": "12月の最初の週。ジムのロッカー室。リョウが一人で、マフラーを巻きながら出ていく。ゲートの記録が小さく光る",
+     "shot": "gym_locker",
+     "scene": 2,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "表計算（画面）",
+       "text": "12月 1回",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c04_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "12月の最初の週。それが最後の1回になった。",
+       "tts_text": "じゅうにがつの、最初の週。それが、最後のいっかいになった。",
+       "audio_ref": "N4-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "12月の最初の週",
+          "それが最後の1回になった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c05",
+     "title": "シーン3｜0が並ぶ｜1月、2月、3月。表計算の来場回数の列に「0」が並んでいく。その横で、机の明細が1枚ずつ増える",
+     "shot": "laptop_insert",
+     "scene": 3,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c05_l01",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "1月は寒い。2月は期末。3月は新学期の準備。",
+       "tts_text": "いちがつは寒い。にがつは期末。さんがつは、新学期の準備。",
+       "audio_ref": "S08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1月は寒い",
+          "2月は期末"
+         ]
+        },
+        {
+         "lines": [
+          "3月は新学期の準備"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c05_l02",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "解約は10分で終わる。だから、いつでもできる。",
+       "tts_text": "解約は、じゅっぷんで終わる。<short pause> だから、いつでもできる。",
+       "audio_ref": "S08",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "解約は10分で終わる",
+          "だから、いつでもできる"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c06",
+     "title": "4月。第2章と同じ夜のカット。タクヤの「ジム、勝手に終わってたｗ」の通知。リョウは通知を閉じ、13枚目の明細を重ねる",
+     "shot": "room_night",
+     "scene": 3,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "いつでもできることは、いつまでもしなくていいことになった。",
+       "tts_text": "いつでもできることは、いつまでも、しなくていいことになった。",
+       "audio_ref": "N4-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いつでもできることは",
+          "いつまでもしなくていいことになった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c07",
+     "title": "シーン4｜最後に行ったの、いつ？｜6月の最初の週。放課後の教室。リョウの机の上に、14枚の明細。ミホが自分の手帳を閉じて、ふと聞く",
+     "shot": "classroom_medium",
+     "scene": 4,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "会員アプリ（画面）",
+       "text": "最終来場：12月の最初の週",
+       "show_with_line": "s3_c07_l02",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "リョウ、スマホの会員アプリを開く。来場履歴の画面。いちばん上の日付まで、指でスクロールしていく。指が止まる",
+       "at_line": "s3_c07_l03"
+      },
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げたまま、しばらく動かない",
+       "at_line": "s3_c07_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c07_l01",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "リョウ。最後に行ったの、いつ？",
+       "tts_text": "リョウ。最後に行ったの、いつ？",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウ",
+          "最後に行ったの、いつ？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "最後、先月、いや、その前か。",
+       "tts_text": "最後<short pause> 先月、いや、その前か。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最後、先月、いや、その前か"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "半年前だね。",
+       "tts_text": "はんとしまえ、だね。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "半年前だね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "来月、行く。",
+       "tts_text": "<short pause> 来月、行く。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月、行く"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l05",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "来月の分も、もう払うことになるよ。",
+       "tts_text": "来月のぶんも、もう払うことになるよ。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月の分も、もう払うことになるよ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l06",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "わかってる。",
+       "tts_text": "わかってる。",
+       "audio_ref": "D12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "わかってる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c07_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "全部わかっていた。わかったまま、リョウはやめなかった。",
+       "tts_text": "全部、わかっていた。わかったまま、リョウは、やめなかった。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "全部わかっていた",
+          "わかったまま、リョウはやめなかった"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "リョウが「まだ通っている側」のつもりから、「半年、行っていない」と自分の数字で知る。それでも、やめない",
+     "turning_point_beats": "台詞 ミホ「最後に行ったの、いつ？」→ リョウがアプリで半年前と気づき、眼鏡を押し上げたまま固まる → 結果：「……来月、行く」と言い張り、15枚目の明細が届く"
+    },
+    {
+     "cut_id": "s3_c08",
+     "title": "シーン5｜最後の1回から、解約まで｜カット切りかえ。机も明細もアプリも画面から外れ、濃紺パネルだけになる。横に1本の時間軸",
+     "shot": "diagram_panel",
+     "scene": 5,
+     "screen_text": [
+      {
+       "text": "入会金ゼロ・補助なしの月額会員",
+       "show_with_line": "s3_c08_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "最後の来場 → 契約の終了　平均2.31か月（約70日）",
+       "show_with_line": "s3_c08_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "その間の支払い　平均187ドル",
+       "show_with_line": "s3_c08_l04",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "このうち20%は、4か月以上（120日超）解約しなかった",
+       "show_with_line": "s3_c08_l05",
+       "timing": "母数・グループのラベル。数字と同時に表示し、パネルを出している間は残す",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006), American Economic Review",
+       "show_with_line": "s3_c08_l05",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "時間軸の左に「最後の来場」の点が置かれる。そこから右へ、空白の帯が伸びていく",
+       "at_line": "s3_c08_l03"
+      },
+      {
+       "text": "画面：帯の先にもう1本、さらに長い帯がオレンジで伸びる",
+       "at_line": "s3_c08_l06"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c08_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3つのジムの記録で、行かなくなった人がいつやめたか見てみる。",
+       "tts_text": "みっつのジムの記録で、行かなくなった人が、いつやめたか、見てみる。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つのジムの記録で",
+          "行かなくなった人が"
+         ]
+        },
+        {
+         "lines": [
+          "いつやめたか見てみる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "入会金ゼロで、会社の補助なしの月額会員。",
+       "tts_text": "入会金ゼロで、会社の補助なしの、月額会員。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "入会金ゼロで",
+          "会社の補助なしの月額会員"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最後に来た日から契約終了まで、平均2.31か月、約70日。",
+       "tts_text": "最後に来た日から、契約終了まで、平均、にてんさんいちかげつ。やく、ななじゅうにち。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最後に来た日から契約終了まで",
+          "平均2.31か月、約70日"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "その間に払った会費は、平均187ドル。",
+       "tts_text": "そのあいだに払った会費は、平均、ひゃくはちじゅうななドル。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "その間に払った会費は、平均187ドル"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "20%の人は、4か月以上放っておいた。",
+       "tts_text": "にじゅっパーセントの人は、よんかげつ以上、放っておいた。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "20%の人は、4か月以上放っておいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "行かなくなってすぐやめる人は少ない。",
+       "tts_text": "行かなくなって、すぐやめる人は、少ない。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "行かなくなってすぐやめる人は少ない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c08_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "リョウの空白はもう半年。この20%の側だ。",
+       "tts_text": "リョウの空白は、もう、はんとし。この、にじゅっパーセントのがわだ。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウの空白はもう半年",
+          "この20%の側だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c09",
+     "title": "シーン6｜いつでもやめられる人のほうが、続けていた｜教室に戻る。4席の引きではなく、2つの机だけの寄り。左にタクヤの机（ゲームのカードの束に混ざった、期限切れの金色のカード）、右にリョウの机（明細の束）。明細の金額の文字は読めない距離で撮る",
+     "shot": "two_desk_close",
+     "scene": 6,
+     "changed_from_prev": "第2章ラストの左右の一枚絵と同じ配置。リョウの束だけ、1枚増えている",
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c09_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "タクヤは何もしないで止まり、リョウは何もしないで続いた。",
+       "tts_text": "タクヤは、何もしないで止まり、リョウは、何もしないで続いた。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "タクヤは何もしないで止まり",
+          "リョウは何もしないで続いた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c10",
+     "title": "カット切りかえ。濃紺パネル。2本の線が、入会から右へ伸びる。上の線は「月額」、下の線は「年額」。15か月目の縦線で止まる",
+     "shot": "diagram_panel",
+     "scene": 6,
+     "screen_text": [
+      {
+       "text": "15か月目（入会から14か月経過後）に契約を続けている確率　月額会員のほうが 17%高い",
+       "show_with_line": "s3_c10_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006)",
+       "show_with_line": "s3_c10_l03",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s3_c10_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3つのジムの記録でも同じだった。",
+       "tts_text": "みっつのジムの記録でも、同じだった。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つのジムの記録でも同じだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c10_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "入会から14か月が過ぎた、15か月目。",
+       "tts_text": "入会から、じゅうよんかげつが過ぎた、じゅうごかげつめ。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "入会から14か月が過ぎた、15か月目"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c10_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "月額の人のほうが1年契約の人より、契約を続けている確率が17%高かった。",
+       "tts_text": "月額の人のほうが、いちねん契約の人より、契約を続けている確率が、じゅうななパーセント高かった。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月額の人のほうが1年契約の人より",
+          "契約を続けている確率が17%高かった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c10_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "「いつでもやめられる」は、「いつまでもやめない」に変わりやすい。",
+       "tts_text": "「いつでもやめられる」は、「いつまでもやめない」に、変わりやすい。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「いつでもやめられる」は",
+          "「いつまでもやめない」に変わりやすい"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c10_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "縛られたくなくて選んだ月額が、いちばん長くリョウを縛っていた。",
+       "tts_text": "しばられたくなくて選んだ月額が、いちばん長く、リョウをしばっていた。",
+       "audio_ref": "N4-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "縛られたくなくて選んだ月額が",
+          "いちばん長くリョウを縛っていた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c11",
+     "title": "シーン7｜知っていても、守れない｜パネルのまま。白紙の枠が1つ",
+     "shot": "diagram_panel",
+     "scene": 7,
+     "screen_text": [
+      {
+       "text": "定額なら 20%割引／都度払いなら 1回6ドル",
+       "show_with_line": "s3_c11_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "両方の値段を知らされていた1,566人　1回あたり 平均10.31ドル（都度払いは1回6ドル）",
+       "show_with_line": "s3_c11_l05",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006)",
+       "show_with_line": "s3_c11_l05",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：白紙の枠に、2つの値段を1つずつ置く",
+       "at_line": "s3_c11_l04"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c11_l01",
+       "speaker": "リョウ（心の声）",
+       "voice": "Charon",
+       "display_text": "料金表は全部読んだ。分岐点も計算した。",
+       "tts_text": "料金表は、全部読んだ。分岐点も、計算した。",
+       "audio_ref": "S09",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "料金表は全部読んだ",
+          "分岐点も計算した"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "情報が足りなかったからだろうか。",
+       "tts_text": "情報が足りなかったから、だろうか。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "情報が足りなかったからだろうか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3つのジムには、医療保険の案内で2つの値段を知らされていた会員がいた。",
+       "tts_text": "みっつのジムには、医療保険の案内で、ふたつの値段を知らされていた会員がいた。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つのジムには",
+          "医療保険の案内で"
+         ]
+        },
+        {
+         "lines": [
+          "2つの値段を",
+          "知らされていた会員がいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "定額は20%割引、都度払いなら1回6ドル。両方を知っていた1,566人。",
+       "tts_text": "定額は、にじゅっパーセント割引。つどばらいなら、いっかい、ろくドル。両方を知っていた、せんごひゃくろくじゅうろくにん。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "定額は20%割引",
+          "都度払いなら1回6ドル"
+         ]
+        },
+        {
+         "lines": [
+          "両方を知っていた1,566人"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "それでも、1回あたり平均10.31ドル払っていた。",
+       "tts_text": "それでも、いっかいあたり、平均、じゅってんさんいちドル、払っていた。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "それでも、1回あたり",
+          "平均10.31ドル払っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "店の勧め方の影響がなかったとは言い切れない。",
+       "tts_text": "店の勧め方の影響が、なかったとは言い切れない。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "店の勧め方の影響が",
+          "なかったとは言い切れない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "でも少なくとも、情報が足りなかったから、だけでは説明できない。",
+       "tts_text": "でも、少なくとも、情報が足りなかったから、だけでは説明できない。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも少なくとも",
+          "情報が足りなかったから"
+         ]
+        },
+        {
+         "lines": [
+          "だけでは説明できない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c11_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "料金表を全部読んでいたリョウでも負ける。知っていることと、手続きをすることは別の力だ。",
+       "tts_text": "料金表を全部読んでいたリョウでも、負ける。知っていることと、手続きをすることは、別のちからだ。",
+       "audio_ref": "N4-06",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "料金表を全部読んでいた",
+          "リョウでも負ける"
+         ]
+        },
+        {
+         "lines": [
+          "知っていることと",
+          "手続きをすることは別の力だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s3_c12",
+     "title": "シーン8｜15枚目（アキラへの橋）｜6月の半ば。リョウの部屋。ポストから戻ったリョウが、封筒を開ける。15枚目の明細",
+     "shot": "room_night",
+     "scene": 8,
+     "changed_from_prev": "14枚の束に、15枚目が重なる。机の上に、きれいに15枚が並べられる",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "グループトーク（画面）",
+       "text": "アキラ「今日もジム行ってきたっす！ 15か月、一回も休会なし！」",
+       "show_with_line": "s3_c12_l01",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "リョウ、15枚を机の端から端まで並べる。後ろの6枚だけ、来場欄が空白",
+       "at_line": "s3_c12_l01"
+      },
+      {
+       "text": "スマホが鳴る。グループトーク",
+       "at_line": "s3_c12_l02"
+      },
+      {
+       "text": "第4章 アキラへ",
+       "at_line": "cut_end_transition"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s3_c12_l01",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "15枚。",
+       "tts_text": "<short pause> じゅうごまい。",
+       "audio_ref": "S10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15枚"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c12_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "アキラは、まだ通ってるのか。",
+       "tts_text": "アキラは、まだ通ってるのか。",
+       "audio_ref": "S10",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラは、まだ通ってるのか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c12_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "通わないまま払い続けたリョウ。",
+       "tts_text": "通わないまま、払い続けたリョウ。",
+       "audio_ref": "N4-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通わないまま払い続けたリョウ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s3_c12_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ月額で、15か月一度もやめずに通い続けた男がいる。",
+       "tts_text": "同じ月額で、じゅうごかげつ、いちども、やめずに通い続けた男がいる。",
+       "audio_ref": "N4-07",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ月額で、15か月",
+          "一度もやめずに"
+         ]
+        },
+        {
+         "lines": [
+          "通い続けた男がいる"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s4",
+   "title": "第4章 アキラ「やめなかった男」",
+   "turning_point": "アキラが「やめなかった＝勝った」から「通っていても、割高だった」に変わる",
+   "cuts": [
+    {
+     "cut_id": "s4_c01",
+     "title": "シーン1｜一回もやめていない｜第3章ラストのグループトークから続く。6月、15か月目のある夕方。ジムのロッカー室。汗をぬぐいながらスマホを打つアキラ",
+     "shot": "gym_locker",
+     "scene": 1,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "グループトーク（画面）",
+       "text": "アキラ「今日もジム行ってきたっす！ 15か月、一回も休会なし！」",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "アキラ、鉢巻の結び目を締め直して、鏡の自分にうなずく",
+       "at_line": "s4_c01_l01"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c01_l01",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "リョウは来てない。タクヤは終わった。最後まで残ってるのは俺だ。",
+       "tts_text": "リョウは来てない。タクヤは終わった。<short pause> 最後まで残ってるのは、俺だ。",
+       "audio_ref": "S11",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウは来てない",
+          "タクヤは終わった"
+         ]
+        },
+        {
+         "lines": [
+          "最後まで残ってるのは俺だ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c02",
+     "title": "カメラがアキラのカバンの中へ。折りたたまれた紙。広げると、15か月前の手書きの予定表",
+     "shot": "prop_insert",
+     "scene": 1,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "アキラの予定表（手書き）",
+       "text": "毎週 月・水・金　ジム　「週3！」",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s4_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "15か月前。アキラはこの予定表から始めた。",
+       "tts_text": "じゅうごかげつまえ。アキラは、この予定表から始めた。",
+       "audio_ref": "N5-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15か月前",
+          "アキラはこの予定表から始めた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c03",
+     "title": "シーン2｜12回と、増えていく×｜4月。予定表のマスに、赤ペンの○が次々に入っていく。○が足りなくて、余白にまで○",
+     "shot": "prop_insert",
+     "scene": 2,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "予定表（手書き）",
+       "text": "4月：12回",
+       "show_with_line": "cut_start",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s4_c03_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "週3どころか、週4ペースっす！",
+       "tts_text": "しゅうさんどころか、しゅうよんペースっす！",
+       "audio_ref": "S12",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "週3どころか、週4ペースっす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最初の月、12回。4人の中でダントツだった。",
+       "tts_text": "最初の月、じゅうにかい。よにんの中で、ダントツだった。",
+       "audio_ref": "N5-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の月、12回",
+          "4人の中でダントツだった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c04",
+     "title": "夏。部活のユニフォーム。大会の日程表が予定表の上に貼られる。月・水・金のマスに×が入りはじめる",
+     "shot": "prop_insert",
+     "scene": 2,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s4_c04_l01",
+       "speaker": "アキラ（心の声）",
+       "voice": "Puck",
+       "display_text": "大会前だから部活優先。ジムは大会が終わってから取り戻す。",
+       "tts_text": "大会前だから、部活優先。ジムは、大会が終わってから、取り戻す。",
+       "audio_ref": "S13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "大会前だから部活優先",
+          "ジムは大会が終わってから取り戻す"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c05",
+     "title": "10月の放課後。段ボールを運ぶアキラに、タクヤが声をかける",
+     "shot": "classroom_medium",
+     "scene": 2,
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "予定表（手書き）",
+       "text": "10月：4回　（月・水・金の欄に×、金曜だけ○）",
+       "show_with_line": "s4_c05_l04",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "（前置きの映像）秋。文化祭の準備で、教室に段ボールの山。予定表の×が、○より多くなる",
+       "at_line": "cut_start"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c05_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "アキラ、まだジム行ってんの？",
+       "tts_text": "アキラ、まだジム行ってんの？",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラ、まだジム行ってんの？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "当たり前っす！ やめたら負けっす！",
+       "tts_text": "当たり前っす！ やめたら負けっす！",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "当たり前っす！",
+          "やめたら負けっす！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l03",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "週3？",
+       "tts_text": "しゅうさん、なの？",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "週3？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "週1っす。",
+       "tts_text": "<short pause> しゅういちっす。",
+       "audio_ref": "D13",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "週1っす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "アキラはやめなかった。週1回は必ず行った。",
+       "tts_text": "アキラは、やめなかった。しゅうに、いっかいは、必ず行った。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラはやめなかった",
+          "週1回は必ず行った"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c05_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "ただ、「週3」の行は×で埋まっていった。",
+       "tts_text": "ただ、「しゅうさん」の、ぎょうは、ばつで埋まっていった。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ただ",
+          "「週3」の行は×で埋まっていった"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c06",
+     "title": "シーン3｜月額の人たちの、1年目｜カット切りかえ。予定表は画面から外れ、濃紺パネルだけになる。白紙の枠に、2本の棒を1本ずつ置く",
+     "shot": "diagram_panel",
+     "scene": 3,
+     "screen_text": [
+      {
+       "text": "月額会員の来場回数　最初の6か月 月平均4.36回 → 次の6か月 月平均3.63回",
+       "show_with_line": "s4_c06_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "20%低下",
+       "show_with_line": "s4_c06_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "月額会員（年額会員の数字とは別のグループ）",
+       "show_with_line": "s4_c06_l02",
+       "timing": "母数・グループのラベル。数字と同時に表示し、パネルを出している間は残す",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006), American Economic Review",
+       "show_with_line": "s4_c06_l02",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s4_c06_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3つのジムの記録でも、月額の人の来場は時間とともに減っていた。",
+       "tts_text": "みっつのジムの記録でも、月額の人の来場は、時間とともに、減っていた。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つのジムの記録でも",
+          "月額の人の来場は"
+         ]
+        },
+        {
+         "lines": [
+          "時間とともに減っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最初の6か月は月平均4.36回、次の6か月は3.63回。",
+       "tts_text": "最初の、ろっかげつは、つき平均、よんてんさんろくかい。次の、ろっかげつは、さんてんろくさんかい。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の6か月は月平均4.36回",
+          "次の6か月は3.63回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "20%下がった。",
+       "tts_text": "にじゅっパーセント、下がった。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "20%下がった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "しかも、通わない人ほど自動更新で残り続けていた。",
+       "tts_text": "しかも、通わない人ほど、自動更新で、残り続けていた。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "しかも、通わない人ほど",
+          "自動更新で残り続けていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "通わない人が1年で抜けた年額とは、逆だ。",
+       "tts_text": "通わない人が、いちねんで抜けた年額とは、逆だ。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通わない人が1年で抜けた年額とは",
+          "逆だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c06_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "月額は、通う回数が落ちても、契約だけは落ちない。",
+       "tts_text": "月額は、通う回数が落ちても、契約だけは落ちない。",
+       "audio_ref": "N5-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "月額は、通う回数が落ちても",
+          "契約だけは落ちない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c07",
+     "title": "シーン4｜1回、いくら？｜6月、15か月目。放課後の教室。アキラが一番乗りで席につき、予定表を机に広げている。先輩が入ってくる",
+     "shot": "classroom_medium",
+     "scene": 4,
+     "changed_from_prev": "アキラの机に、×だらけの「週3」の予定表。4月の入会案内も、その横に残っている",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "先輩の紙（手書き）",
+       "text": "15か月の支払い 120,000円／来場 83回／1回あたり 約1,450円　（回数券なら 1回1,000円）",
+       "show_with_line": "s4_c07_l04",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "先輩、1枚の紙を机に置く。15か月分の明細と、来場回数を並べたもの",
+       "at_line": "s4_c07_l05"
+      },
+      {
+       "text": "アキラ、鉢巻の結び目に手をかけたまま、止まる",
+       "at_line": "s4_c07_l05"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c07_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "先輩、俺、一回もやめてないっすよ。15か月、ずっと現役っす。",
+       "tts_text": "先輩、俺、いっかいも、やめてないっすよ。じゅうごかげつ、ずっと現役っす。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先輩、俺、一回もやめてないっすよ",
+          "15か月、ずっと現役っす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l02",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "うん、すごいと思う。",
+       "tts_text": "うん、すごいと思う。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "うん、すごいと思う"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l03",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "アキラ、1回いくらで通ってるか知ってる？",
+       "tts_text": "アキラ、いっかい、いくらで通ってるか、知ってるの？",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラ",
+          "1回いくらで通ってるか知ってる？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "え、通い放題だから、タダみたいなもんっす。",
+       "tts_text": "え、通い放題だから、タダみたいなもんっす。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "え、通い放題だから",
+          "タダみたいなもんっす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l05",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "1,450円。",
+       "tts_text": "<short pause> せんよんひゃくごじゅうえん。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1,450円"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l06",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "回数券より高い。",
+       "tts_text": "回数券より、高い。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "回数券より高い"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l07",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "通い放題は、「通う人の値段」だったね。",
+       "tts_text": "通い放題は、「通う人の値段」だったね。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通い放題は、「通う人の値段」だったね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c07_l08",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "ミホが最初の日に言ってたやつっす。",
+       "tts_text": "ミホが、最初の日に言ってたやつっす。",
+       "audio_ref": "D14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ミホが最初の日に言ってたやつっす"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "アキラが「やめなかった＝勝った」から「通っていても、割高だった」に変わる",
+     "turning_point_beats": "台詞 先輩「1回いくらで通ってるか、知ってる？」→ アキラ「タダみたいなもんっす」→ 結果：紙の「約1,450円」を見て、鉢巻を締め直そうとした手が止まる"
+    },
+    {
+     "cut_id": "s4_c08",
+     "title": "シーン5｜いちばん普通の月額会員｜カット切りかえ。机も紙も画面から外れ、濃紺パネルだけになる。画面いっぱいに横長の帯",
+     "shot": "diagram_panel",
+     "scene": 5,
+     "screen_text": [
+      {
+       "text": "7,752人　（月額 6,875人＝89%／年額 877人）",
+       "show_with_line": "s4_c08_l01",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "補助なし 1,070人（全体の14%）",
+       "show_with_line": "s4_c08_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "補助なしの月額会員 866人",
+       "show_with_line": "s4_c08_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "補助なしの月額会員 866人　最初の6か月　平均 月75.26ドル／月4.36回",
+       "show_with_line": "s4_c08_l04",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "月額会員の数字（第2章の年額会員とは別のグループ）",
+       "show_with_line": "s4_c08_l04",
+       "timing": "母数・グループのラベル。数字と同時に表示し、パネルを出している間は残す",
+       "layer": "research_panel"
+      },
+      {
+       "text": "1回あたり 17.27ドル／10回券 1回10ドル",
+       "show_with_line": "s4_c08_l05",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "元が取れていた会員　20%／10回券のほうが安く済んだ会員　80%",
+       "show_with_line": "s4_c08_l07",
+       "timing": "母数・グループのラベル。数字と同時に表示し、パネルを出している間は残す",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006)",
+       "show_with_line": "s4_c08_l07",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：帯の一部が横いっぱいに広がる",
+       "at_line": "s4_c08_l04"
+      },
+      {
+       "text": "画面：さらにその中の一部が横いっぱいに広がる",
+       "at_line": "s4_c08_l04"
+      },
+      {
+       "text": "画面：白紙の枠に、2本の棒を1本ずつ置く",
+       "at_line": "s4_c08_l06"
+      },
+      {
+       "text": "画面：866人の帯のうち、20%の部分にだけ青緑の色がつく（第3章のオレンジの20%とは別の色）。円グラフは使わない",
+       "at_line": "s4_c08_l08"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c08_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "3つのジムの記録、分析されたのは7,752人。",
+       "tts_text": "みっつのジムの記録。分析されたのは、ななせんななひゃくごじゅうににん。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "3つのジムの記録",
+          "分析されたのは7,752人"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "最初の契約で、89%が月額を選んでいた。",
+       "tts_text": "最初の契約で、はちじゅうきゅうパーセントが、月額を選んでいた。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の契約で",
+          "89%が月額を選んでいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "そこから会社の補助なしで、自分で払っていた人を取り出す。",
+       "tts_text": "そこから、会社の補助なしで、自分で払っていた人を取り出す。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "そこから会社の補助なしで",
+          "自分で払っていた人を取り出す"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "補助なしの月額会員866人。最初の6か月の平均は、月75.26ドル払って月4.36回。",
+       "tts_text": "補助なしの月額会員、はっぴゃくろくじゅうろくにん。最初の、ろっかげつの平均は、つき、ななじゅうごてんにーろくドル払って、つき、よんてんさんろくかい。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "補助なしの月額会員866人"
+         ]
+        },
+        {
+         "lines": [
+          "最初の6か月の平均は",
+          "月75.26ドル払って月4.36回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1回あたり17.27ドル。10回券なら1回10ドルだった。",
+       "tts_text": "いっかいあたり、じゅうななてんにーななドル。じゅっかいけんなら、いっかい、じゅうドルだった。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1回あたり17.27ドル",
+          "10回券なら1回10ドルだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1回10ドルより安く通え、元が取れていたのは20%だけ。",
+       "tts_text": "いっかい、じゅうドルより安く通え、元が取れていたのは、にじゅっパーセントだけ。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1回10ドルより安く通え",
+          "元が取れていたのは20%だけ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "残りの80%は、10回券のほうが安く済んでいた。",
+       "tts_text": "残りの、はちじゅっパーセントは、じゅっかいけんのほうが、安く済んでいた。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "残りの80%は",
+          "10回券のほうが安く済んでいた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "アキラは失敗した人じゃない。",
+       "tts_text": "アキラは、失敗した人じゃない。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "アキラは失敗した人じゃない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c08_l09",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "いちばん普通の月額会員だった。普通に通って、普通に割高。",
+       "tts_text": "いちばん普通の、月額会員だった。普通に通って、普通に割高。",
+       "audio_ref": "N5-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "いちばん普通の月額会員だった",
+          "普通に通って、普通に割高"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c09",
+     "title": "シーン6｜数え直し（終盤への橋）｜教室に戻る。アキラ、紙をしばらく見つめる。それから、急に顔を上げる",
+     "shot": "classroom_medium",
+     "scene": 6,
+     "changed_from_prev": "4月にアキラが丸をつけたのは「月額」。今は、同じ入会案内の「回数券」にも、新しい赤い丸",
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "アキラ、今度こそ鉢巻の結び目を締め直す。横に残っていた4月の入会案内を引き寄せ、「回数券」の欄に、赤ペンで大きな丸をつける",
+       "at_line": "s4_c09_l05"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c09_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "先輩。",
+       "tts_text": "先輩。",
+       "audio_ref": "D15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先輩"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l02",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "うん。",
+       "tts_text": "うん。",
+       "audio_ref": "D15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "うん"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "1,450円って、回数券の1,000円まであと450円っすよね。",
+       "tts_text": "せんよんひゃくごじゅうえんって、回数券の、せんえんまで、あと、よんひゃくごじゅうえんっすよね。",
+       "audio_ref": "D15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1,450円って",
+          "回数券の1,000円まで"
+         ]
+        },
+        {
+         "lines": [
+          "あと450円っすよね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "通う回数で負けたなら、払い方で取り返すっす。",
+       "tts_text": "通う回数で負けたなら、払い方で、取り返すっす。",
+       "audio_ref": "D15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "通う回数で負けたなら",
+          "払い方で取り返すっす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c09_l05",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "数え直しっす。",
+       "tts_text": "<short pause> 数え直しっす。",
+       "audio_ref": "D15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "数え直しっす"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s4_c10",
+     "title": "教室の扉が開く。リョウが明細の束を、タクヤが金色のカードを、ミホが手帳を持って入ってくる",
+     "shot": "classroom_medium",
+     "scene": 6,
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "4席の引き構図へ → 終盤「先輩：ちょうど15か月だね」へ",
+       "at_line": "cut_end_transition"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s4_c10_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "ちょうどいいや。みんなそろったね。",
+       "tts_text": "ちょうどいいや。みんな、そろったね。",
+       "audio_ref": "D15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ちょうどいいや",
+          "みんなそろったね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c10_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じジム。同じ料金表。同じ4月から15か月。",
+       "tts_text": "同じジム。同じ料金表。同じ、しがつから、じゅうごかげつ。",
+       "audio_ref": "N5-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じジム",
+          "同じ料金表"
+         ]
+        },
+        {
+         "lines": [
+          "同じ4月から15か月"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s4_c10_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "4人の机に、それぞれの15か月が並んだ。",
+       "tts_text": "よにんの机に、それぞれの、じゅうごかげつが、並んだ。",
+       "audio_ref": "N5-05",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "4人の机に",
+          "それぞれの15か月が並んだ"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section_id": "s5",
+   "title": "終盤 15か月目「同じ質問、もう一度」と最後の問いかけ",
+   "turning_point": "リョウが「来月行けば元が取れる」から「やめる日を決める」に変わる ／ タクヤが「何もしなくても助かる」から「何もしないと、続く契約もある」に変わる",
+   "cuts": [
+    {
+     "cut_id": "s5_c01",
+     "title": "シーン1｜15か月目の4つの机｜15か月目・6月の放課後。いつもの教室。4席の引き構図。先輩が教卓に腰かけている",
+     "shot": "four_seat_wide",
+     "scene": 1,
+     "changed_from_prev": "4月は4つの机に同じ入会案内が1枚ずつ。今は、リョウの机に明細が15枚。アキラの机に、×だらけの「週3」の予定表と、「回数券」に新しい赤丸がついた入会案内。タクヤの机に、期限切れの金色のカード。ミホの机に、手帳。今日の日付に「満了」の文字",
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "リョウ、明細を1枚ずつ机に並べる。後ろの6枚は、来場欄が空白",
+       "at_line": "s5_c01_l03"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c01_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "ちょうど15か月だね。",
+       "tts_text": "ちょうど、じゅうごかげつだね。",
+       "audio_ref": "D16",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ちょうど15か月だね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "15枚です。",
+       "tts_text": "<short pause> じゅうごまいです。",
+       "audio_ref": "D16",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15枚です"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c01_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "15か月後、机の上に残ったものは、これだけ違っていた。",
+       "tts_text": "じゅうごかげつご、机の上に残ったものは、これだけ違っていた。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15か月後、机の上に残ったものは",
+          "これだけ違っていた"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c02",
+     "title": "シーン2｜研究の全体像（在籍全体の支払いと、計算上の比較）｜カット切りかえ。机の小物は画面から外れ、濃紺パネルだけになる。白紙の枠に、ナレに合わせて1つずつ置く",
+     "shot": "diagram_panel",
+     "scene": 2,
+     "screen_text": [
+      {
+       "text": "補助なしの月額会員　在籍中の支払い　平均1,423ドル",
+       "show_with_line": "s5_c02_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "もし同じ回数を10回券で通っていたら　差 平均614ドル（支払いの43%）",
+       "show_with_line": "s5_c02_l05",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "計算上の比較（10回券の人の実際の記録ではありません）",
+       "show_with_line": "s5_c02_l05",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006), American Economic Review",
+       "show_with_line": "s5_c02_l05",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s5_c02_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "25年以上前、アメリカの3つのジム。",
+       "tts_text": "にじゅうごねん以上前、アメリカの、みっつのジム。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "25年以上前、アメリカの3つのジム"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "会社の補助なしで、自分で月額を払っていた人たち。",
+       "tts_text": "会社の補助なしで、自分で月額を払っていた人たち。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "会社の補助なしで",
+          "自分で月額を払っていた人たち"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "在籍中に払った金額は、平均1,423ドル。",
+       "tts_text": "在籍中に払った金額は、平均、せんよんひゃくにじゅうさんドル。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "在籍中に払った金額は",
+          "平均1,423ドル"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "同じ回数を10回券で通っていたら。",
+       "tts_text": "同じ回数を、じゅっかいけんで通っていたら。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "同じ回数を10回券で通っていたら"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "計算上、平均614ドル多く払っていた。支払いの43%。",
+       "tts_text": "計算上、平均、ろっぴゃくじゅうよんドル、多く払っていた。支払いの、よんじゅうさんパーセント。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "計算上、平均614ドル多く払っていた",
+          "支払いの43%"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c02_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "払ったお金の4割以上は、10回券なら払わずに済んだ計算になる。",
+       "tts_text": "払ったお金の、よんわり以上は、じゅっかいけんなら、払わずに済んだ計算になる。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "払ったお金の4割以上は",
+          "10回券なら払わずに済んだ計算になる"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c03",
+     "title": "シーン3｜2つの過信｜パネルのまま。白紙の枠が2つ並ぶ。ナレに合わせて、1つずつ言葉が入る",
+     "shot": "diagram_panel",
+     "scene": 3,
+     "screen_text": [
+      {
+       "text": "（左の枠）「来月の自分は、もっと通う」",
+       "show_with_line": "s5_c03_l02",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "（右の枠）「行かなくなったら、すぐやめる」",
+       "show_with_line": "s5_c03_l03",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "著者たちの見立て：将来の自分のコントロール力への過信",
+       "show_with_line": "s5_c03_l04",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s5_c03_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "研究した2人は、原因を「未来の自分への過信」と見ている。",
+       "tts_text": "研究した、ふたりは、原因を、「未来の自分への過信」と見ている。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "研究した2人は、原因を",
+          "「未来の自分への過信」と"
+         ]
+        },
+        {
+         "lines": [
+          "見ている"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "1つ目。未来の自分はもっと通う。",
+       "tts_text": "ひとつめ。未来の自分は、もっと通う。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "1つ目",
+          "未来の自分はもっと通う"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "2つ目。行かなくなったらすぐやめる。",
+       "tts_text": "ふたつめ。行かなくなったら、すぐやめる。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "2つ目",
+          "行かなくなったらすぐやめる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "どちらも多めに見積もってしまう。",
+       "tts_text": "どちらも、多めに見積もってしまう。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どちらも多めに見積もってしまう"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "店の勧め方の影響も考えられる。",
+       "tts_text": "店の勧め方の影響も、考えられる。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "店の勧め方の影響も考えられる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "でも、定額の割引と都度払いの値段を両方知らされていた人でも、都度払いより高く払っていた。",
+       "tts_text": "でも、定額の割引と、つどばらいの値段を、両方知らされていた人でも、つどばらいより、高く払っていた。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、定額の割引と",
+          "都度払いの値段を"
+         ]
+        },
+        {
+         "lines": [
+          "両方知らされていた人でも",
+          "都度払いより高く払っていた"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c03_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "知っているだけでは守れない。",
+       "tts_text": "知っているだけでは、守れない。",
+       "audio_ref": "N6-01",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "知っているだけでは守れない"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c04",
+     "title": "シーン4｜同じカウンターで、やめる人と、続ける人｜駅前のジムの受付。リョウとミホが並んで立っている。リョウの手に解約の書類。ミホの手に、年額の再契約の書類",
+     "shot": "gym_counter",
+     "scene": 4,
+     "changed_from_prev": "4月、4人が入会案内に丸をつけたのと同じカウンター",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "リョウの手帳の1行目",
+       "text": "「最後に行ってから1か月で、やめる」",
+       "show_with_line": "s5_c04_l05",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "リョウ、眼鏡のブリッジを押し上げる。書類に名前を書く",
+       "at_line": "s5_c04_l03"
+      },
+      {
+       "text": "ミホ、髪留めを押さえ直す。手帳の来場メモをめくり、再契約の書類に名前を書く",
+       "at_line": "s5_c04_l06"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c04_l01",
+       "speaker": "受付",
+       "voice": "なし（字幕のみ）",
+       "display_text": "リョウさん、最後のご来場は去年の12月ですね。",
+       "tts_text": "",
+       "audio_ref": "SUB-U2",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "リョウさん",
+          "最後のご来場は去年の12月ですね"
+         ]
+        }
+       ],
+       "subtitle_only": true,
+       "subtitle_hold_sec": 3.9,
+       "note": "音声なし。受付スタッフ（架空の人物・シリーズの絵柄）の口元を動かし、字幕だけを表示する。ジムの環境音のみ"
+      },
+      {
+       "line_id": "s5_c04_l02",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "はい。知ってます。",
+       "tts_text": "はい。知ってます。",
+       "audio_ref": "D17",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "はい",
+          "知ってます"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l03",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "「いつでもやめられる」は、「いつまでも、やめない」でした。",
+       "tts_text": "「いつでもやめられる」は、「いつまでも、やめない」でした。",
+       "audio_ref": "D17",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "「いつでもやめられる」は",
+          "「いつまでも、やめない」でした"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l04",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "今日、やめられたね。",
+       "tts_text": "今日、やめられたね。",
+       "audio_ref": "D17",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今日、やめられたね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l05",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "次からは、入る日にやめる日を決める。",
+       "tts_text": "次からは、入る日に、やめる日を決める。",
+       "audio_ref": "D17",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "次からは、入る日にやめる日を決める"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l06",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "先月8回。その前も8回。だから、もう1年。",
+       "tts_text": "先月、はっかい。その前も、はっかい。だから、もう、いちねん。",
+       "audio_ref": "D17",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先月8回",
+          "その前も8回"
+         ]
+        },
+        {
+         "lines": [
+          "だから、もう1年"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c04_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "年額を2年目も続けた人は、1年目の人たちより多く通っていた。",
+       "tts_text": "年額を、にねんめも続けた人は、いちねんめの人たちより、多く通っていた。",
+       "audio_ref": "N6-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額を2年目も続けた人は",
+          "1年目の人たちより多く通っていた"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "リョウが「来月行けば元が取れる」から「やめる日を決める」に変わる",
+     "turning_point_beats": "台詞 受付「最後のご来場は、去年の12月ですね」→ ミホ「今日、やめられたね」→ 結果：リョウが控えを手帳にはさみ、1行目に書く"
+    },
+    {
+     "cut_id": "s5_c05",
+     "title": "カット切りかえ。濃紺パネル",
+     "shot": "diagram_panel",
+     "scene": 4,
+     "screen_text": [
+      {
+       "text": "年額会員の来場　1年目 月平均4.36回 → 2年目も続けた人 月平均5.98回",
+       "show_with_line": "cut_start",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "通わない人は、1年の満了で自然に抜けていた",
+       "show_with_line": "cut_start",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：DellaVigna & Malmendier (2006)",
+       "show_with_line": "cut_start",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "受付カウンターに戻る。ミホの手帳に、次の満了日が書き込まれる",
+       "at_line": "cut_end"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c05_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "でも、これは「残った人」の数字だ。",
+       "tts_text": "でも、これは、「残った人」の数字だ。",
+       "audio_ref": "N6-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、これは「残った人」の数字だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "年額にすれば通うようになる、という話じゃない。",
+       "tts_text": "年額にすれば通うようになる、という話じゃない。",
+       "audio_ref": "N6-02",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "年額にすれば通うようになる",
+          "という話じゃない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c05_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "だから毎年、記録を見て決め直す。更新も、自分の手で。",
+       "tts_text": "だから、毎年、記録を見て決め直す。更新も、自分の手で。",
+       "audio_ref": "D18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "だから毎年、記録を見て決め直す",
+          "更新も、自分の手で"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c06",
+     "title": "シーン5｜アキラと、8回分の回数券｜教室に戻る。4席の引き",
+     "shot": "four_seat_wide",
+     "scene": 5,
+     "changed_from_prev": "リョウの手帳に解約の控え。ミホの手帳に、次の満了日",
+     "screen_text": [],
+     "prop_text": [
+      {
+       "prop": "アキラの予定表",
+       "text": "「先月4回」",
+       "show_with_line": "s5_c06_l04",
+       "layer": "story_prop",
+       "style": "白い紙・鉛筆の手書き（物語の数字。研究パネルと同じフレームに置かない）"
+      }
+     ],
+     "direction": [
+      {
+       "text": "ミホ、手帳から古い回数券を1枚出す。穴が22個。残りのマスが8つ",
+       "at_line": "s5_c06_l03"
+      },
+      {
+       "text": "アキラ、鉢巻の結び目を締め直す。予定表の「週3」を二重線で消し、その上に書く",
+       "at_line": "s5_c06_l05"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c06_l01",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "俺、来月から回数券っす！ 週1で！",
+       "tts_text": "俺、来月から回数券っす！ しゅういちで！",
+       "audio_ref": "D18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "俺、来月から回数券っす！",
+          "週1で！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l02",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "じゃあ、これ。",
+       "tts_text": "じゃあ、これ。",
+       "audio_ref": "D18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "じゃあ、これ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l03",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "最初の3か月で22回。3冊目が8回分あまってたの。",
+       "tts_text": "最初の、さんかげつで、にじゅうにかい。さんさつめが、はっかいぶん、あまってたの。",
+       "audio_ref": "D18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "最初の3か月で22回",
+          "3冊目が8回分あまってたの"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l04",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "8回！ 2か月分じゃないっすか！",
+       "tts_text": "はっかい！ にかげつぶんじゃないっすか！",
+       "audio_ref": "D18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "8回！",
+          "2か月分じゃないっすか！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c06_l05",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "週3の誓いより、先月の回数。",
+       "tts_text": "しゅうさんの誓いより、先月の回数。",
+       "audio_ref": "D18",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "週3の誓いより、先月の回数"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c07",
+     "title": "シーン6｜ジムの外にも、同じ形がある｜タクヤ、期限切れの金色のカードを指でくるくる回している",
+     "shot": "classroom_medium",
+     "scene": 6,
+     "screen_text": [
+      {
+       "text": "同じ形の契約の例　データ容量プラン／カードの無利息期間のあと／申請が必要なキャッシュバック",
+       "show_with_line": "s5_c07_l07",
+       "timing": "ナレーションの直後に後出し",
+       "layer": "research_panel"
+      },
+      {
+       "text": "出典：LSE Business Review (2016)、M. D. Grubb の研究の解説",
+       "show_with_line": "s5_c07_l07",
+       "timing": "出典キャプション。パネル下部に小さく常時表示",
+       "layer": "research_panel"
+      }
+     ],
+     "direction": [
+      {
+       "text": "画面：濃紺パネル。白紙の枠に、アイコンを1つずつ置く。数字は出さない",
+       "at_line": "s5_c07_l05"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c07_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "まあ、俺は助かったし。何もしてないけど。",
+       "tts_text": "まあ、俺は助かったし。何もしてないけど。",
+       "audio_ref": "S14",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "まあ、俺は助かったし",
+          "何もしてないけど"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "これは25年以上前のアメリカの話だ。解約は店に行くか書面だった。",
+       "tts_text": "これは、にじゅうごねん以上前の、アメリカの話だ。解約は、店に行くか、書面だった。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "これは25年以上前のアメリカの話だ",
+          "解約は店に行くか書面だった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "今の日本のサブスクが、同じ数字になるとは言えない。",
+       "tts_text": "今の日本のサブスクが、同じ数字になるとは言えない。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今の日本のサブスクが",
+          "同じ数字になるとは言えない"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "でも、同じ形の契約はジムの外にもある。",
+       "tts_text": "でも、同じ形の契約は、ジムの外にもある。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "でも、同じ形の契約はジムの外にもある"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "スマホのデータ容量プラン。",
+       "tts_text": "スマホの、データ容量プラン。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "スマホのデータ容量プラン"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l06",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "クレジットカードの、無利息期間が終わったあとの金利や延滞手数料。",
+       "tts_text": "クレジットカードの、むりそく期間が終わったあとの、金利や、延滞手数料。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "クレジットカードの",
+          "無利息期間が終わったあとの"
+         ]
+        },
+        {
+         "lines": [
+          "金利や延滞手数料"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c07_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "申請を忘れるキャッシュバック。",
+       "tts_text": "申請を忘れる、キャッシュバック。",
+       "audio_ref": "N6-03",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "申請を忘れるキャッシュバック"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c08",
+     "title": "教室に戻る。タクヤのスマホに通知。タクヤの手が止まる",
+     "shot": "classroom_medium",
+     "scene": 6,
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "タクヤ、帽子のつばを引く。スマホのカレンダーを開き、別のアプリの無料期間の最終日に印をつける",
+       "at_line": "s5_c08_l06"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c08_l01",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "あ。",
+       "tts_text": "<short pause> あ。",
+       "audio_ref": "D19",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l02",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "どうした。",
+       "tts_text": "どうした。",
+       "audio_ref": "D19",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "どうした"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l03",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "動画のサブスク。無料期間、先週で終わってる。",
+       "tts_text": "動画のサブスク。無料期間、先週で終わってる。",
+       "audio_ref": "D19",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "動画のサブスク",
+          "無料期間、先週で終わってる"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "何もしないと、続くほうか。",
+       "tts_text": "何もしないと、続くほうか。",
+       "audio_ref": "D20",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "何もしないと、続くほうか"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l05",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "ジムは勝手に終わってくれたのに！",
+       "tts_text": "ジムは、勝手に終わってくれたのに！",
+       "audio_ref": "D20",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ジムは勝手に終わってくれたのに！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l06",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "得したのは割引じゃなかった。勝手に終わったことだったんだ。",
+       "tts_text": "得したのは、割引じゃなかった。勝手に終わったこと、だったんだ。",
+       "audio_ref": "D20",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "得したのは割引じゃなかった",
+          "勝手に終わったことだったんだ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c08_l07",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "次は、入った日に終わる日を書く。",
+       "tts_text": "次は、入った日に、終わる日を書く。",
+       "audio_ref": "D20",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "次は、入った日に終わる日を書く"
+         ]
+        }
+       ]
+      }
+     ],
+     "turning_point": "タクヤが「何もしなくても助かる」から「何もしないと、続く契約もある」に変わる",
+     "turning_point_beats": "台詞 タクヤ「無料期間、先週で終わってる」→ リョウ「何もしないと、続くほうか」→ 結果：タクヤがカレンダーに日付を書く"
+    },
+    {
+     "cut_id": "s5_c09",
+     "title": "シーン7｜同じ質問、もう一度｜4席の引き構図",
+     "shot": "four_seat_wide",
+     "scene": 7,
+     "changed_from_prev": "4月は4つの机に同じ入会案内。今は、リョウの解約の控え、アキラの「先月4回」とミホの回数券、タクヤのカレンダーの印、ミホの次の満了日。4人の机にあるものは違うが、どれにも「日付」か「回数」が手書きされている",
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "先輩、少し笑う",
+       "at_line": "s5_c09_l07"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c09_l01",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "じゃあ、聞くね。",
+       "tts_text": "じゃあ、聞くね。",
+       "audio_ref": "D21",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "じゃあ、聞くね"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l02",
+       "speaker": "先輩",
+       "voice": "Kore",
+       "display_text": "来月、何回行くと思う？",
+       "tts_text": "来月、なんかい行くと思うかな？",
+       "audio_ref": "D21",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "来月、何回行くと思う？"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l03",
+       "speaker": "アキラ",
+       "voice": "Puck",
+       "display_text": "先月4回なんで、4回っす。",
+       "tts_text": "先月、よんかいなんで、よんかいっす。",
+       "audio_ref": "D21",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先月4回なんで、4回っす"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l04",
+       "speaker": "リョウ",
+       "voice": "Charon",
+       "display_text": "先月0回。だから、やめました。",
+       "tts_text": "先月、ゼロかい。だから、やめました。",
+       "audio_ref": "D22",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先月0回",
+          "だから、やめました"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l05",
+       "speaker": "タクヤ",
+       "voice": "Fenrir",
+       "display_text": "ジムは0回！ そもそも入ってない！",
+       "tts_text": "ジムは、ゼロかい！ そもそも、入ってない！",
+       "audio_ref": "D22",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "ジムは0回！",
+          "そもそも入ってない！"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l06",
+       "speaker": "ミホ",
+       "voice": "Aoede",
+       "display_text": "先月8回。たぶん、8回。",
+       "tts_text": "先月、はっかい。たぶん、はっかい。",
+       "audio_ref": "S15",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "先月8回",
+          "たぶん、8回"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l07",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "15か月前、記録で答えたのはミホだけだった。",
+       "tts_text": "じゅうごかげつまえ、記録で答えたのは、ミホだけだった。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "15か月前",
+          "記録で答えたのはミホだけだった"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c09_l08",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "今は4人とも、先月の自分で答えている。",
+       "tts_text": "今は、よにんとも、先月の自分で答えている。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "今は4人とも、先月の自分で答えている"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c10",
+     "title": "シーン8｜番組のスタンス｜4つの机に、ゆっくり寄っていく",
+     "shot": "four_seat_wide",
+     "scene": 8,
+     "screen_text": [],
+     "direction": [],
+     "lines": [
+      {
+       "line_id": "s5_c10_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "定額で払っているのは、運動の料金じゃない。未来の自分を信じる料金だ。",
+       "tts_text": "定額で払っているのは、運動の料金じゃない。未来の自分を信じる、料金だ。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "定額で払っているのは",
+          "運動の料金じゃない"
+         ]
+        },
+        {
+         "lines": [
+          "未来の自分を信じる料金だ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c10_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "契約は来月の予定で選ぶな。先月の記録で選べ。",
+       "tts_text": "契約は、来月の予定で選ぶな。先月の記録で選べ。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "契約は来月の予定で選ぶな",
+          "先月の記録で選べ"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c10_l03",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "迷ったら回数券でいい。定額は記録が出てからで間に合う。",
+       "tts_text": "迷ったら、回数券でいい。定額は、記録が出てからで間に合う。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "迷ったら回数券でいい",
+          "定額は記録が出てからで間に合う"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c10_l04",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "入るなら、何もしなければ終わる形で入る。",
+       "tts_text": "入るなら、何もしなければ終わる形で入る。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "入るなら",
+          "何もしなければ終わる形で入る"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c10_l05",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "差がつくのは意志の強さじゃない。何もしなかったときに続く契約か、終わる契約か。そこだけだ。",
+       "tts_text": "差がつくのは、意志の強さじゃない。何もしなかったときに続く契約か、終わる契約か。そこだけだ。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "差がつくのは意志の強さじゃない"
+         ]
+        },
+        {
+         "lines": [
+          "何もしなかったときに続く契約か",
+          "終わる契約か"
+         ]
+        },
+        {
+         "lines": [
+          "そこだけだ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cut_id": "s5_c11",
+     "title": "シーン9｜最後の問いかけ｜カメラはリョウの机へ。手帳の1行目「最後に行ってから1か月で、やめる」。そこから視聴者側のスマホ画面を思わせる、空の「契約中」リストの枠へ",
+     "shot": "phone_insert",
+     "scene": 9,
+     "screen_text": [],
+     "direction": [
+      {
+       "text": "2.5秒の余韻 → 新ED（22.3秒）",
+       "at_line": "cut_end_transition"
+      }
+     ],
+     "lines": [
+      {
+       "line_id": "s5_c11_l01",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "あなたが今払っている毎月の契約。",
+       "tts_text": "あなたが今払っている、毎月の契約。",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "あなたが今払っている毎月の契約"
+         ]
+        }
+       ]
+      },
+      {
+       "line_id": "s5_c11_l02",
+       "speaker": "ナレーション",
+       "voice": "Puck",
+       "display_text": "何もしなかったら来月も続くものは、いくつあるの？",
+       "tts_text": "何もしなかったら、来月も続くものは、いくつあるの？",
+       "audio_ref": "N6-04",
+       "subtitle_chunks": [
+        {
+         "lines": [
+          "何もしなかったら来月も続くものは",
+          "いくつあるの？"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tts_dictionary": [
+  {
+   "display": "4月／5月／6月／12月／1月／2月／3月",
+   "reading": "しがつ／ごがつ／ろくがつ／じゅうにがつ／いちがつ／にがつ／さんがつ"
+  },
+  {
+   "display": "15か月／12か月／14か月／6か月／4か月／3か月／2か月分",
+   "reading": "じゅうごかげつ／じゅうにかげつ／じゅうよんかげつ／ろっかげつ／よんかげつ／さんかげつ／にかげつぶん"
+  },
+  {
+   "display": "1か月目／2か月目／3か月目／4か月目／15か月目",
+   "reading": "いっかげつめ／にかげつめ／さんかげつめ／よんかげつめ／じゅうごかげつめ"
+  },
+  {
+   "display": "15か月前／15か月後／1年前／半年前",
+   "reading": "じゅうごかげつまえ／じゅうごかげつご／いちねんまえ／はんとしまえ"
+  },
+  {
+   "display": "1年目／2年目／1年／もう1年／1年契約／25年以上前",
+   "reading": "いちねんめ／にねんめ／いちねん／もう、いちねん／いちねん契約／にじゅうごねん以上前"
+  },
+  {
+   "display": "1回／4回／5回／6回／7回／8回／10回／12回／22回／0回／何回／何回目",
+   "reading": "いっかい／よんかい／ごかい／ろっかい／ななかい／はっかい／じゅっかい／じゅうにかい／にじゅうにかい／ゼロかい／なんかい／なんかいめ"
+  },
+  {
+   "display": "一回も／一度も／8回分",
+   "reading": "いっかいも／いちども／はっかいぶん"
+  },
+  {
+   "display": "週1／週3／週4／週1回",
+   "reading": "しゅういち／しゅうさん／しゅうよん／しゅうに、いっかい"
+  },
+  {
+   "display": "10回券",
+   "reading": "じゅっかいけん"
+  },
+  {
+   "display": "2冊目／3冊目",
+   "reading": "にさつめ／さんさつめ"
+  },
+  {
+   "display": "13枚目／15枚／書類1枚",
+   "reading": "じゅうさんまいめ／じゅうごまい／書類いちまい"
+  },
+  {
+   "display": "10分",
+   "reading": "じゅっぷん"
+  },
+  {
+   "display": "約70日",
+   "reading": "やく、ななじゅうにち"
+  },
+  {
+   "display": "1つ目／2つ目／1つ／2つ／3つ",
+   "reading": "ひとつめ／ふたつめ／ひとつ／ふたつ／みっつ"
+  },
+  {
+   "display": "4人／2人",
+   "reading": "よにん／ふたり"
+  },
+  {
+   "display": "48人／48人中30人／145人／866人／1,566人／7,752人",
+   "reading": "よんじゅうはちにん／よんじゅうはちにんちゅう、さんじゅうにん／ひゃくよんじゅうごにん／はっぴゃくろくじゅうろくにん／せんごひゃくろくじゅうろくにん／ななせんななひゃくごじゅうににん"
+  },
+  {
+   "display": "月9.50回／月4.17回／月平均4.36回／3.63回",
+   "reading": "つき、きゅうてんごかい／つき、よんてんいちななかい／つき平均、よんてんさんろくかい／さんてんろくさんかい"
+  },
+  {
+   "display": "2.31か月",
+   "reading": "にてんさんいちかげつ"
+  },
+  {
+   "display": "月70ドル／100ドル／1回10ドル／1回6ドル",
+   "reading": "つき、ななじゅうドル／ひゃくドル／いっかい、じゅうドル／いっかい、ろくドル"
+  },
+  {
+   "display": "15.22ドル／17.27ドル／10.31ドル／月75.26ドル",
+   "reading": "じゅうごてんにーにードル／じゅうななてんにーななドル／じゅってんさんいちドル／つき、ななじゅうごてんにーろくドル"
+  },
+  {
+   "display": "187ドル／614ドル／1,423ドル",
+   "reading": "ひゃくはちじゅうななドル／ろっぴゃくじゅうよんドル／せんよんひゃくにじゅうさんドル"
+  },
+  {
+   "display": "10%／17%／20%／24%／43%／80%／89%",
+   "reading": "じゅっパーセント／じゅうななパーセント／にじゅっパーセント／にじゅうよんパーセント／よんじゅうさんパーセント／はちじゅっパーセント／はちじゅうきゅうパーセント"
+  },
+  {
+   "display": "4割以上",
+   "reading": "よんわり以上"
+  },
+  {
+   "display": "1回1,000円／1,000円／1,450円／450円",
+   "reading": "いっかい、せんえん／せんえん／せんよんひゃくごじゅうえん／よんひゃくごじゅうえん"
+  },
+  {
+   "display": "2〜4か月目",
+   "reading": "にかげつめから、よんかげつめ"
+  },
+  {
+   "display": "×で埋まって",
+   "reading": "ばつで埋まって"
+  },
+  {
+   "display": "行（表の行）",
+   "reading": "ぎょう"
+  },
+  {
+   "display": "縛る／縛られる",
+   "reading": "しばる／しばられる"
+  },
+  {
+   "display": "側（この20%の側）",
+   "reading": "がわ"
+  },
+  {
+   "display": "金色",
+   "reading": "きんいろ"
+  },
+  {
+   "display": "都度払い",
+   "reading": "つどばらい"
+  },
+  {
+   "display": "無利息期間",
+   "reading": "むりそく期間"
+  },
+  {
+   "display": "ロッカー室",
+   "reading": "ロッカーしつ"
+  },
+  {
+   "display": "明日",
+   "reading": "あした"
+  },
+  {
+   "display": "その間",
+   "reading": "そのあいだ"
+  },
+  {
+   "display": "来月の分",
+   "reading": "来月のぶん"
+  }
+ ]
+}
