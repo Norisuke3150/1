@@ -22,23 +22,40 @@ def _wrap(s, n):
     return lines
 
 
+def _char_class(ch):
+    if re.match(r"[ァ-ヴー・]", ch):
+        return "kata"
+    if re.match(r"[0-9０-９,，.%A-Za-zＡ-Ｚａ-ｚ&/]", ch):
+        return "alnum"
+    return "other"
+
+
+def _break_cost(s, i):
+    """s[:i] / s[i:] で改行する場合のペナルティ（小さいほど良い）."""
+    a, b = s[i - 1], s[i]
+    if b in NO_HEAD or a in NO_TAIL:
+        return 1e9
+    if _char_class(a) == _char_class(b) and _char_class(a) in ("kata", "alnum"):
+        return 1e6                       # 語の途中（カタカナ・数字の連続）は割らない
+    if a in "、。":
+        return 0
+    if a in "はがをにでとのもへや" and _char_class(b) != "other" or (a in "はがをにでとのもへや" and b not in "はがをにでとのもへや"):
+        return 3
+    return 12
+
+
 def _balanced(s, n, max_lines):
-    """行長を均等に近づけた折り返し（読点の直後を優先）."""
-    k = max(1, -(-len(s) // n))
-    target = -(-len(s) // k)
-    lines, cur = [], ""
-    for i, ch in enumerate(s):
-        cur += ch
-        rest = s[i + 1:]
-        if not rest or len(lines) == k - 1:
-            continue
-        good_break = ch in "、。" and len(cur) >= target * 0.6
-        if (len(cur) >= target or good_break) and rest[0] not in NO_HEAD and ch not in NO_TAIL:
-            lines.append(cur)
-            cur = ""
-    if cur:
-        lines.append(cur)
-    return lines if all(len(l) <= n + 1 for l in lines) else _wrap(s, n)
+    """1〜2 行に収める。2 行のときは読点・助詞の後で、長さが近くなる位置を選ぶ."""
+    if len(s) <= n:
+        return [s]
+    best, bi = None, None
+    for i in range(max(1, len(s) - n), min(len(s), n + 1)):
+        c = _break_cost(s, i) + abs(len(s) - 2 * i) * 0.6
+        if best is None or c < best:
+            best, bi = c, i
+    if bi is None or best >= 1e6:
+        return _wrap(s, n)
+    return [s[:bi], s[bi:]]
 
 
 def split_chunks(text, max_chars, max_lines):
@@ -76,18 +93,23 @@ def split_chunks(text, max_chars, max_lines):
     return [_balanced(p, max_chars, max_lines) for p in merged]
 
 
-def schedule(chunks, t0, t1):
-    """チャンクを文字数比例で [t0, t1] に配分 → [(start, end, lines)]."""
+def schedule(chunks, t0, t1, onsets=None, snap=1.0):
+    """チャンクを文字数比例で [t0, t1] に配分し、境界を最寄りの発声開始（−0.05 秒）に吸着 → [(start, end, lines)]."""
     if not chunks:
         return []
     lens = [sum(len(l) for l in c) for c in chunks]
     tot = sum(lens)
-    out, t = [], t0
-    for c, n in zip(chunks, lens):
-        d = (t1 - t0) * n / tot
-        out.append((t, t + d, c))
-        t += d
-    return out
+    bounds, acc = [t0], 0
+    for n in lens[:-1]:
+        acc += n
+        b = t0 + (t1 - t0) * acc / tot
+        if onsets:
+            cand = [o for o in onsets if t0 + 0.5 < o < t1 - 0.5 and abs(o - b) <= snap]
+            if cand:
+                b = min(cand, key=lambda o: abs(o - b)) - 0.05
+        bounds.append(max(b, bounds[-1] + 0.5))
+    bounds.append(t1)
+    return [(bounds[i], bounds[i + 1], c) for i, c in enumerate(chunks)]
 
 
 def render(layer, lines, alpha, size=46):

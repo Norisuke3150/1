@@ -20,7 +20,8 @@ class Cut:
     est_dur: float = 0.0
     template: str = "placeholder"
     params: dict = field(default_factory=dict)
-    trigger: str = ""                     # 冒頭フレーズ（audio_mapping.txt）
+    trigger: str = ""                     # 切替トリガー（漢字表記）
+    trigger_kana: str = ""                # 冒頭フレーズ（音声・かな）
     tc_hint: float | None = None          # audio_mapping.txt のタイムコード
     raw: dict = field(default_factory=dict)
     # 同期後に埋まる
@@ -66,7 +67,7 @@ def load_script(path):
             for x in o:
                 walk(x)
         elif isinstance(o, dict):
-            cid = _first(o, "cut_id", "id", "cut", "cutId")
+            cid = _first(o, "scene_id", "cut_id", "id", "cut", "cutId")
             if isinstance(cid, str) and CUT_ID_RE.fullmatch(cid):
                 rows.append(o)
             else:
@@ -77,7 +78,7 @@ def load_script(path):
     walk(data)
     out = {}
     for r in rows:
-        cid = _first(r, "cut_id", "id", "cut", "cutId")
+        cid = _first(r, "scene_id", "cut_id", "id", "cut", "cutId")
         out[cid] = r
     return out
 
@@ -107,7 +108,11 @@ def load_audio_mapping(path):
             trig = re.sub(r"[|\t,→\-–—:：>＞]+", " ", trig)
             trig = re.sub(r"(切替|トリガー|冒頭|フレーズ|開始|start|trigger)", " ", trig, flags=re.I)
             trig = trig.strip()
-        out[cid] = {"trigger": trig.strip(" 　…."), "tc": tc}
+        kana = ""
+        cols = [c.strip() for c in line.split("|")]
+        if len(cols) >= 7:
+            kana = cols[5]
+        out[cid] = {"trigger": trig.strip(" 　…."), "tc": tc, "kana": kana}
     return out
 
 
@@ -139,6 +144,7 @@ def build_cuts(episode, beat):
             template=v.get("template", "broll" if kind == "broll" else "placeholder"),
             params=v.get("params", {}),
             trigger=mapping.get(cid, {}).get("trigger", ""),
+            trigger_kana=mapping.get(cid, {}).get("kana", ""),
             tc_hint=mapping.get(cid, {}).get("tc"),
             raw=r,
         ))

@@ -42,10 +42,17 @@ def _find_phrase(chars, phrase, expect, prev_t):
         t = seq[i][1]
         if t <= prev_t:
             continue
-        sc = difflib.SequenceMatcher(None, p, text[i:i + L + 2]).ratio()
+        sm = difflib.SequenceMatcher(None, p, text[i:i + L + 2])
+        sc = sm.ratio()
+        blk = sm.get_matching_blocks()[0]
+        if blk.size == 0 or blk.b > 1:
+            continue
+        t = seq[i + blk.b][1]                          # 実際に一致した最初の文字の時刻
+        if t <= prev_t:
+            continue
         if expect is not None:
             sc -= min(0.25, abs(t - expect) / 120)   # 想定時刻から遠いほど減点
-        if sc > best[1]:
+        if sc > best[1] + 1e-6:
             best = (t, sc)
     return best
 
@@ -79,7 +86,7 @@ def solve(cuts, info, episode, beat, cfg, log=print):
             t += d
         report["total"] = t
         report["cuts"] = [_row(c) for c in cuts]
-        return None, 0.0, t, report
+        return None, 0.0, t, report, 0.0
 
     full_dur = probe_duration(path)
     if mode == "full":
@@ -111,11 +118,29 @@ def solve(cuts, info, episode, beat, cfg, log=print):
         nb = info.get("next_beat_first")
         if nb:
             cid, m = nb
-            t_next, sc = _find_phrase(chars, m["trigger"], m["tc"], est_total * 0.6) if chars else (None, 0)
+            t_next, sc = None, 0.0
+            if chars:
+                for ph in (m["trigger"], m.get("kana", "")):
+                    if ph:
+                        tt, ss = _find_phrase(chars, ph, m["tc"], est_total * 0.6)
+                        if tt is not None and ss > sc:
+                            t_next, sc = tt, ss
+            report["next_beat_match"] = {"cut": cid, "t": t_next, "score": round(sc, 2)}
+            if sc < 0.5:
+                t_next = None
             if t_next is None and m["tc"] is not None:
                 t_next = _nearest_onset(m["tc"], onsets, 1.5) or m["tc"]
             if t_next:
-                beat_end = t_next - cfg.lead_sec
+                nb_on = _nearest_onset(t_next, [o for o in onsets if o <= t_next + 0.05], 0.35) or t_next
+                last_end = max([b for a, b in segs if b <= nb_on - 0.05] or [nb_on - cfg.lead_sec])
+                if chars:   # 文字を含む最後の発声区間の終わり（息継ぎ等の短いノイズを除外）
+                    lc = [t for ch, t in chars if t < nb_on - 0.05 and norm(ch)]
+                    if lc:
+                        seg = [b for a, b in segs if a - 0.1 <= lc[-1] <= b + 0.1]
+                        if seg:
+                            last_end = seg[-1]
+                beat_end = min(nb_on - 0.1, last_end + 0.8)
+                report["next_beat_onset"] = round(nb_on, 3)
         if beat_end is None:
             ps = pauses(segs, 0.4)
             beat_end = min(ps, key=lambda p: abs(p[0] - est_total))[0] + 0.3 if ps else est_total
@@ -130,8 +155,13 @@ def solve(cuts, info, episode, beat, cfg, log=print):
             onset = onsets[0] if onsets else 0.0
             method = "first-cut (t=0)"
         else:
-            if chars and c.trigger:
-                t, sc = _find_phrase(chars, c.trigger, expect, prev + 0.3)
+            if chars and (c.trigger or c.trigger_kana):
+                t, sc = None, 0.0
+                for ph in (c.trigger, c.trigger_kana):
+                    if ph:
+                        tt, ss = _find_phrase(chars, ph, expect, prev + 0.3)
+                        if tt is not None and ss > sc:
+                            t, sc = tt, ss
                 if t is not None and sc >= 0.5:
                     snap = _nearest_onset(t, [o for o in onsets if o <= t + 0.05], 0.35)
                     onset, method = (snap if snap is not None else t), f"asr-match({sc:.2f})"
@@ -149,17 +179,27 @@ def solve(cuts, info, episode, beat, cfg, log=print):
         c.start = 0.0 if i == 0 else max(prev + 0.5, onset - cfg.lead_sec)
         prev = c.start
         cum += c.est_dur or est_total / len(cuts)
+    lead = float(episode.get("lead_in_silence", {}).get(beat, 0.0))
+    if lead:
+        for c in cuts:
+            if c.speech_onset is not None:
+                c.speech_onset += lead
+            if c is not cuts[0]:
+                c.start += lead
+        beat_end += lead
+    report["lead_in_silence"] = lead
+    report["speech_onsets"] = [round(o + lead, 3) for o in onsets if o + lead <= beat_end]
     for a, b in zip(cuts, cuts[1:]):
         a.end = b.start
     cuts[-1].end = beat_end
     report["total"] = beat_end
     report["audio_offset"] = offset
     report["cuts"] = [_row(c) for c in cuts]
-    return path, offset, beat_end, report
+    return path, offset, beat_end, report, lead
 
 
 def _row(c):
     return {"cut": c.cut_id, "template": c.template, "start": round(c.start, 3),
             "end": round(c.end, 3), "dur": round(c.end - c.start, 3),
             "speech_onset": None if c.speech_onset is None else round(c.speech_onset, 3),
-            "trigger": c.trigger, "method": c.sync_method}
+            "trigger": c.trigger, "trigger_kana": c.trigger_kana, "method": c.sync_method}

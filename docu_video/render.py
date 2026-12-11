@@ -22,26 +22,26 @@ def find_bgm(bgm_dir):
     return files[0] if files else None
 
 
-def build_subtitle_schedule(cuts, cfg):
+def build_subtitle_schedule(cuts, cfg, onsets=None):
     sched = []
     for c in cuts:
         chunks = subtitles.split_chunks(c.narration, cfg.subtitle_max_chars, cfg.subtitle_max_lines)
         t0 = c.speech_onset if c.speech_onset is not None else c.start + 0.2
         t0 = max(c.start, t0 - 0.05)
         t1 = c.end - 0.1
-        for s, e, lines in subtitles.schedule(chunks, t0, t1):
+        for s, e, lines in subtitles.schedule(chunks, t0, t1, onsets):
             sched.append((s, e, lines))
     return sched
 
 
 def render(cuts, total, out_path, ctx, cfg: RenderConfig, audio=None, audio_offset=0.0,
-           bgm=None, log=print):
+           bgm=None, log=print, audio_delay=0.0, onsets=None):
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     tmp_video = out_path.with_suffix(".video.mp4")
     fps = cfg.fps
     nframes = int(round(total * fps))
-    sched = build_subtitle_schedule(cuts, cfg)
+    sched = build_subtitle_schedule(cuts, cfg, onsets)
 
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
@@ -97,10 +97,11 @@ def render(cuts, total, out_path, ctx, cfg: RenderConfig, audio=None, audio_offs
     # 音声: ナレーション（無ければ無音）＋ BGM(-25dB)
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(tmp_video)]
     if audio:
-        cmd += ["-ss", f"{audio_offset:.3f}", "-t", f"{total:.3f}", "-i", str(audio)]
+        cmd += ["-ss", f"{audio_offset:.3f}", "-t", f"{max(0.1, total - audio_delay):.3f}", "-i", str(audio)]
     else:
         cmd += ["-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]
-    filters = ["[1:a]aresample=48000,aformat=channel_layouts=stereo,apad[nar]"]
+    dl = int(round(audio_delay * 1000))
+    filters = [f"[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay={dl}|{dl},apad[nar]"]
     mix = "[nar]"
     if bgm:
         cmd += ["-stream_loop", "-1", "-i", str(bgm)]

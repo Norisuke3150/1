@@ -30,7 +30,7 @@ def main():
         raise SystemExit(f"{a.beat} のカットが見つかりません")
     print(f"[input] script.json: {'OK' if info['script_found'] else 'MISSING'} / "
           f"audio_mapping.txt: {'OK' if info['mapping_found'] else 'MISSING'} / cuts: {len(cuts)}")
-    audio, off, total, report = solve(cuts, info, ep, a.beat, cfg)
+    audio, off, total, report, lead = solve(cuts, info, ep, a.beat, cfg)
     print(f"[sync] audio={report['audio_mode']} total={total:.2f}s asr={report.get('asr', False)}")
     for r in report["cuts"]:
         print(f"  {r['cut']:7s} {r['start']:7.2f} → {r['end']:7.2f} ({r['dur']:5.2f}s)  "
@@ -43,7 +43,8 @@ def main():
         return
     bgm = find_bgm(root / ep["bgm_dir"])
     ctx = {"root": root, "broll_dir": root / ep["broll_dir"], "fps": cfg.fps}
-    res = render(cuts, total, out, ctx, cfg, audio=audio, audio_offset=off, bgm=bgm)
+    res = render(cuts, total, out, ctx, cfg, audio=audio, audio_offset=off, bgm=bgm, audio_delay=lead,
+                 onsets=report.get("speech_onsets"))
     report.update(res)
     report["bgm"] = str(bgm) if bgm else None
     report["output"] = str(out)
