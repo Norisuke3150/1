@@ -1,0 +1,7271 @@
+{
+  "meta": {
+    "project": "sharp_v2",
+    "title": "世界初の工場が、会社を売らせた ― シャープ「堺」3,800億円の決断",
+    "format": "2人掛け合い（解説＝host／聞き手＝ask）",
+    "runtime_target": "約17分15秒",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "style": {
+      "theme": "dark",
+      "background": {
+        "gradient": [
+          "#1b2638",
+          "#2c3d5a"
+        ],
+        "alt_charcoal": "#1F2328"
+      },
+      "text": "#F8FAFC",
+      "highlight": "#e0b13e",
+      "warning": "#d9603b",
+      "panel": "濃紺パネル（#2c3d5a）に白文字。強調はゴールド、下落・赤字・警告は警告レッド",
+      "characters": "立ち絵・キャラクター演出なし。話者は字幕上の話者バッジで示す"
+    },
+    "speakers": [
+      {
+        "id": "host",
+        "label": "解説",
+        "badge": {
+          "text": "解説",
+          "text_color": "#1b2638",
+          "fill": "#F8FAFC",
+          "accent_bar": "#e0b13e",
+          "position": "subtitle_left"
+        }
+      },
+      {
+        "id": "ask",
+        "label": "聞き手",
+        "badge": {
+          "text": "聞き手",
+          "text_color": "#e0b13e",
+          "fill": "transparent",
+          "outline": "#e0b13e",
+          "position": "subtitle_left"
+        }
+      }
+    ],
+    "subtitle_rules": {
+      "font": "Noto Sans JP Bold",
+      "max_lines": 2,
+      "max_chars_per_line": 18,
+      "color": "#F8FAFC",
+      "position": "bottom_center",
+      "background": "rgba(27,38,56,0.85)"
+    },
+    "annotation_rules": {
+      "note": "visuals[].annotation は字幕注記。メイン字幕とは別に画面右下へ小さく表示し、読み上げない",
+      "font": "Noto Sans JP Bold",
+      "size": "small",
+      "color": "#CBD5E1"
+    },
+    "timing_note": "visual_steps は長いcueの途中で、指定の字幕カードが出る瞬間にパネル内の強調を切り替える指定。start_est は audio_mapping.txt と同じ概算。実際の尺は音声ファイルの長さで前から詰める（cue間0.3秒、ブロック間0.6秒を推奨）。subtitles の各カードは cue の音声長を文字数比で配分。visuals は timing=cue_start なら cue の音声開始と同時、cue_end なら cue の音声終了と同時に切り替え、次の visual まで表示を続ける。",
+    "part": "全編（001〜175／B001〜B008）",
+    "merge_note": "final_v2_script_前半.json と final_v2_script_後半.json は同じ構造。cues 配列をつなげると final_v2_script.json（全175本）と同じになる"
+  },
+  "cues": [
+    {
+      "order": 1,
+      "id": "B001_01",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_01_host.wav",
+      "start_est": "0:00",
+      "start_sec_est": 0.0,
+      "duration_sec_est": 6.6,
+      "display_text": "2025年3月。大阪・堺の工場の土地と建物が、ソフトバンクに売られました。",
+      "tts_text": "にせんにじゅうごねんさんがつ。おおさか・さかいの工場の土地と建物が、ソフトバンクに売られました。",
+      "subtitles": [
+        [
+          "2025年3月",
+          "大阪・堺の工場の土地と建物が、"
+        ],
+        [
+          "ソフトバンクに売られました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V001",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2025年3月 堺工場の土地・建物譲渡を伝える報道カード",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "B001_02",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_02_host.wav",
+      "start_est": "0:06",
+      "start_sec_est": 6.6,
+      "duration_sec_est": 2.1,
+      "display_text": "価格は――1,000億円。",
+      "tts_text": "かかくは――せんおくえん。",
+      "subtitles": [
+        [
+          "価格は――1,000億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V002",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「1,000億円」をゴールドでカウントアップ",
+          "timing": "cue_start",
+          "animation": [
+            "count_up"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "B001_03",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_03_host.wav",
+      "start_est": "0:08",
+      "start_sec_est": 8.7,
+      "duration_sec_est": 5.0,
+      "display_text": "畳5枚分のガラスを流す、世界初の第10世代工場でした。",
+      "tts_text": "たたみごまいぶんのガラスを流す、せかいはつのだいじゅっせだい工場でした。",
+      "subtitles": [
+        [
+          "畳5枚分のガラスを流す、",
+          "世界初の第10世代工場でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V003",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "第10世代ガラス基板と畳5枚を並べた比較図",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": "B001_04",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B001_04_ask.wav",
+      "start_est": "0:13",
+      "start_sec_est": 13.7,
+      "duration_sec_est": 5.7,
+      "display_text": "計画時は3,800億円ですよね。差し引き、いくら損したんですか？",
+      "tts_text": "けいかくじは、さんぜんはっぴゃくおくえんですよね。さしひき、いくら損したんですか？",
+      "subtitles": [
+        [
+          "計画時は3,800億円ですよね",
+          "差し引き、いくら損したんですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V004",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "左に「3,800億円（2007年 総投資予定額）」、右に「1,000億円（2025年 土地・建物の譲渡額）」のカード",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "B001_05",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_05_host.wav",
+      "start_est": "0:19",
+      "start_sec_est": 19.4,
+      "duration_sec_est": 2.5,
+      "display_text": "……その引き算は、できません。",
+      "tts_text": "……そのひきざんは、できません。",
+      "subtitles": [
+        [
+          "……その引き算は、できません"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V005",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "2枚のカードの間に警告レッドの「≠」スタンプ",
+          "timing": "cue_start",
+          "animation": [
+            "stamp_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "id": "B001_06",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_06_host.wav",
+      "start_est": "0:21",
+      "start_sec_est": 21.9,
+      "duration_sec_est": 6.8,
+      "display_text": "片方は工場全体の投資予定額。もう片方は土地と建物だけの譲渡額。中身が違います。",
+      "tts_text": "かたほうは工場全体のとうしよていがく。もうかたほうは土地と建物だけのじょうとがく。なかみが違います。",
+      "subtitles": [
+        [
+          "片方は工場全体の投資予定額",
+          "もう片方は土地と建物だけの譲渡額"
+        ],
+        [
+          "中身が違います"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V006",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "左カードに「工場全体」、右カードに「土地・建物のみ」のラベルが付く",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "B001_07",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B001_07_ask.wav",
+      "start_est": "0:28",
+      "start_sec_est": 28.8,
+      "duration_sec_est": 2.8,
+      "display_text": "じゃあ、何なら数えられるんですか？",
+      "tts_text": "じゃあ、なになら数えられるんですか？",
+      "subtitles": [
+        [
+          "じゃあ、何なら数えられるんですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V007",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "2枚のカードがフェードアウト。黒背景に空の数字枠が3つ",
+          "timing": "cue_start",
+          "animation": [
+            "fade_out"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "id": "B001_08",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_08_host.wav",
+      "start_est": "0:31",
+      "start_sec_est": 31.5,
+      "duration_sec_est": 6.7,
+      "display_text": "その間に消えたものです。2期合計で9,214億円の純損失。",
+      "tts_text": "そのあいだに消えたものです。にきごうけいで、きゅうせんにひゃくじゅうよんおくえんのじゅんそんしつ。",
+      "subtitles": [
+        [
+          "その間に消えたものです",
+          "2期合計で9,214億円の純損失"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V008",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "1つ目の枠に「9,214億円（2期合計の純損失）」が赤く点灯",
+          "timing": "cue_start",
+          "animation": [
+            "light_up"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "id": "B001_09",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_09_host.wav",
+      "start_est": "0:38",
+      "start_sec_est": 38.2,
+      "duration_sec_est": 2.6,
+      "display_text": "約5,000人の削減計画。",
+      "tts_text": "やくごせんにんのさくげんけいかく。",
+      "subtitles": [
+        [
+          "約5,000人の削減計画"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V009",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "2つ目の枠に「約5,000人（削減計画）」が赤く点灯",
+          "timing": "cue_start",
+          "animation": [
+            "light_up"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "id": "B001_10",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_10_host.wav",
+      "start_est": "0:40",
+      "start_sec_est": 40.9,
+      "duration_sec_est": 3.5,
+      "display_text": "議決権の66.1％。",
+      "tts_text": "ぎけつけんの、ろくじゅうろくてんいちぱーせんと。",
+      "subtitles": [
+        [
+          "議決権の66.1％"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V010",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3つ目の枠に「議決権 66.1％」が赤く点灯",
+          "timing": "cue_start",
+          "animation": [
+            "light_up"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "id": "B001_11",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B001_11_ask.wav",
+      "start_est": "0:44",
+      "start_sec_est": 44.4,
+      "duration_sec_est": 2.9,
+      "display_text": "国内トップだった会社が、なぜそこまで？",
+      "tts_text": "国内トップだった会社が、なぜそこまで？",
+      "subtitles": [
+        [
+          "国内トップだった会社が、",
+          "なぜそこまで？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V011",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "工場のシルエットに「価格」「為替」「規模」の3本の鍵が刺さる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "id": "B001_12",
+      "block": "B001",
+      "section": "Beat 1｜Cold Open",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B001_12_host.wav",
+      "start_est": "0:47",
+      "start_sec_est": 47.3,
+      "duration_sec_est": 5.3,
+      "display_text": "答えは工場そのものじゃない。工場に埋め込まれた、3つの前提にあります。",
+      "tts_text": "答えは工場そのものじゃない。工場に埋め込まれた、みっつのぜんていにあります。",
+      "subtitles": [
+        [
+          "答えは工場そのものじゃない",
+          "工場に埋め込まれた、"
+        ],
+        [
+          "3つの前提にあります"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V012",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3本の鍵がゴールドに光る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        },
+        {
+          "id": "V013",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "タイトル「世界初の工場が、会社を売らせた」を表示",
+          "timing": "cue_end",
+          "animation": [
+            "title_card"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "id": "B002_01",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_01_host.wav",
+      "start_est": "0:52",
+      "start_sec_est": 52.6,
+      "duration_sec_est": 7.9,
+      "display_text": "始まりは1998年6月。シャープの町田勝彦社長が、ひとつの宣言をします。",
+      "tts_text": "始まりは、せんきゅうひゃくきゅうじゅうはちねんろくがつ。シャープのまちだかつひこしゃちょうが、ひとつの宣言をします。",
+      "subtitles": [
+        [
+          "始まりは1998年6月",
+          "シャープの町田勝彦社長が、"
+        ],
+        [
+          "ひとつの宣言をします"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V014",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "1998年6月 町田勝彦社長の「液晶化」宣言を伝える報道引用カード",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "id": "B002_02",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_02_host.wav",
+      "start_est": "1:00",
+      "start_sec_est": 60.4,
+      "duration_sec_est": 4.8,
+      "display_text": "「2005年までに、国内で販売するすべてのテレビを、液晶にする」。",
+      "tts_text": "「にせんごねんまでに、国内で販売するすべてのテレビを、液晶にする」。",
+      "subtitles": [
+        [
+          "「2005年までに、国内で販売する",
+          "すべてのテレビを、液晶にする」"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V015",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "引用文を一語ずつハイライト",
+          "timing": "cue_start",
+          "animation": [
+            "highlight"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "id": "B002_03",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_03_ask.wav",
+      "start_est": "1:05",
+      "start_sec_est": 65.2,
+      "duration_sec_est": 3.1,
+      "display_text": "当時はまだ、ほとんどブラウン管ですよね？",
+      "tts_text": "当時はまだ、ほとんどブラウンかんですよね？",
+      "subtitles": [
+        [
+          "当時はまだ、",
+          "ほとんどブラウン管ですよね？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V016",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "ブラウン管テレビのシルエット",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "id": "B002_04",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_04_host.wav",
+      "start_est": "1:08",
+      "start_sec_est": 68.3,
+      "duration_sec_est": 7.5,
+      "display_text": "ただ、液晶パネルの世界生産能力は、約7割が日本メーカーでした。土俵は日本にあったんです。",
+      "tts_text": "ただ、液晶パネルのせかいせいさんのうりょくは、やくななわりが日本メーカーでした。どひょうは日本にあったんです。",
+      "subtitles": [
+        [
+          "ただ、液晶パネルの世界生産能力は、",
+          "約7割が日本メーカーでした"
+        ],
+        [
+          "土俵は日本にあったんです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V017",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "世界地図。日本に「液晶パネル世界生産能力 約7割」のラベル",
+          "timing": "cue_start",
+          "animation": [
+            "map_pan_zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "id": "B002_05",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_05_host.wav",
+      "start_est": "1:15",
+      "start_sec_est": 75.8,
+      "duration_sec_est": 8.2,
+      "display_text": "翌1999年3月、20型の液晶テレビを定価35万円で発売します。",
+      "tts_text": "よく、せんきゅうひゃくきゅうじゅうきゅうねんさんがつ、にじゅうがたの液晶テレビを、ていかさんじゅうごまんえんで発売します。",
+      "subtitles": [
+        [
+          "翌1999年3月、20型の",
+          "液晶テレビを定価35万円で発売します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V018",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "1999年3月 20型液晶テレビ 定価35万円",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "id": "B002_06",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_06_ask.wav",
+      "start_est": "1:24",
+      "start_sec_est": 84.1,
+      "duration_sec_est": 3.0,
+      "display_text": "35万円……高くないですか？",
+      "tts_text": "さんじゅうごまんえん……高くないですか？",
+      "subtitles": [
+        [
+          "35万円……高くないですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V019",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「35万円」の数字がズームイン",
+          "timing": "cue_start",
+          "animation": [
+            "zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "id": "B002_07",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_07_host.wav",
+      "start_est": "1:27",
+      "start_sec_est": 87.1,
+      "duration_sec_est": 3.8,
+      "display_text": "同サイズのブラウン管の、2倍から3倍です。",
+      "tts_text": "どうサイズのブラウンかんの、にばいからさんばいです。",
+      "subtitles": [
+        [
+          "同サイズのブラウン管の、",
+          "2倍から3倍です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V020",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "同じサイズのブラウン管との価格比較バー（2〜3倍）",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "id": "B002_08",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_08_host.wav",
+      "start_est": "1:30",
+      "start_sec_est": 90.8,
+      "duration_sec_est": 7.3,
+      "display_text": "それでも1999年時点で、テレビ売上高の2割が液晶になっていました。",
+      "tts_text": "それでも、せんきゅうひゃくきゅうじゅうきゅうねんじてんで、テレビうりあげだかのにわりが液晶になっていました。",
+      "subtitles": [
+        [
+          "それでも1999年時点で、",
+          "テレビ売上高の2割が"
+        ],
+        [
+          "液晶になっていました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V021",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "円グラフ「1999年 テレビ売上高に占める液晶テレビ 2割」",
+          "timing": "cue_start",
+          "animation": [
+            "pie_chart_morph"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "id": "B002_09",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_09_host.wav",
+      "start_est": "1:38",
+      "start_sec_est": 98.2,
+      "duration_sec_est": 2.6,
+      "display_text": "2001年、「AQUOS」発売。",
+      "tts_text": "にせんいちねん、「あくおす」発売。",
+      "subtitles": [
+        [
+          "2001年、「AQUOS」発売"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V022",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2001年 液晶テレビ「AQUOS」発売",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "id": "B002_10",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_10_host.wav",
+      "start_est": "1:40",
+      "start_sec_est": 100.8,
+      "duration_sec_est": 9.8,
+      "display_text": "2002年度、全社売上高は約2兆円。うち液晶テレビは約850億円、出荷は約90万台。",
+      "tts_text": "にせんにねんど、ぜんしゃうりあげだかは、やくにちょうえん。うち液晶テレビは、やくはっぴゃくごじゅうおくえん、しゅっかは、やくきゅうじゅうまんだい。",
+      "subtitles": [
+        [
+          "2002年度、全社売上高は約2兆円",
+          "うち液晶テレビは約850億円、"
+        ],
+        [
+          "出荷は約90万台"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V023",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "2002年度の数字パネル「全社売上高 約2兆円／液晶テレビ売上高 約850億円／出荷 約90万台」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "id": "B002_11",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_11_host.wav",
+      "start_est": "1:50",
+      "start_sec_est": 110.6,
+      "duration_sec_est": 4.9,
+      "display_text": "液晶事業への依存率は17％。まだ会社の一部です。",
+      "tts_text": "液晶事業へのいぞんりつは、じゅうななぱーせんと。まだ会社のいちぶです。",
+      "subtitles": [
+        [
+          "液晶事業への依存率は17％",
+          "まだ会社の一部です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V024",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「液晶事業への依存率 17％」を黄色でハイライト",
+          "timing": "cue_start",
+          "animation": [
+            "highlight"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "id": "B002_12",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_12_ask.wav",
+      "start_est": "1:55",
+      "start_sec_est": 115.5,
+      "duration_sec_est": 3.9,
+      "display_text": "17％なら、外れても会社は傾きませんね。",
+      "tts_text": "じゅうななぱーせんとなら、外れても会社は傾きませんね。",
+      "subtitles": [
+        [
+          "17％なら、",
+          "外れても会社は傾きませんね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V025",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "17％の円グラフが小さく画面の隅に残る",
+          "timing": "cue_start",
+          "animation": [
+            "pie_chart_morph"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "id": "B002_13",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_13_host.wav",
+      "start_est": "1:59",
+      "start_sec_est": 119.4,
+      "duration_sec_est": 2.5,
+      "display_text": "この数字、覚えておいてください。",
+      "tts_text": "この数字、覚えておいてください。",
+      "subtitles": [
+        [
+          "この数字、覚えておいてください"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V026",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "17％の数字に「…」のマークが点滅",
+          "timing": "cue_start",
+          "animation": [
+            "blink"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "id": "B002_14",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_14_host.wav",
+      "start_est": "2:01",
+      "start_sec_est": 121.9,
+      "duration_sec_est": 5.4,
+      "display_text": "2004年1月、三重県亀山市で亀山工場が稼働します。",
+      "tts_text": "にせんよねんいちがつ、みえけんかめやましで、かめやまこうじょうがかどうします。",
+      "subtitles": [
+        [
+          "2004年1月、",
+          "三重県亀山市で亀山工場が稼働します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V027",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "日本地図から三重県亀山市へズーム",
+          "timing": "cue_start",
+          "animation": [
+            "zoom",
+            "map_pan_zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "id": "B002_15",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_15_host.wav",
+      "start_est": "2:07",
+      "start_sec_est": 127.3,
+      "duration_sec_est": 2.6,
+      "display_text": "投資額、1,500億円。",
+      "tts_text": "とうしがく、せんごひゃくおくえん。",
+      "subtitles": [
+        [
+          "投資額、1,500億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V028",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「投資額 1,500億円」をカウントアップ",
+          "timing": "cue_start",
+          "animation": [
+            "count_up"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "id": "B002_16",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_16_host.wav",
+      "start_est": "2:09",
+      "start_sec_est": 130.0,
+      "duration_sec_est": 6.6,
+      "display_text": "2006年、亀山第2工場が稼働。世界初の第8世代マザーガラスです。",
+      "tts_text": "にせんろくねん、かめやまだいにこうじょうがかどう。せかいはつの、だいはちせだいマザーガラスです。",
+      "subtitles": [
+        [
+          "2006年、亀山第2工場が稼働",
+          "世界初の第8世代マザーガラスです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V029",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2006年 亀山第2工場 稼働（世界初の第8世代マザーガラス）",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "id": "B002_17",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_17_host.wav",
+      "start_est": "2:16",
+      "start_sec_est": 136.5,
+      "duration_sec_est": 4.4,
+      "display_text": "投資額は、追加投資を含めて3,500億円。",
+      "tts_text": "とうしがくは、ついかとうしを含めて、さんぜんごひゃくおくえん。",
+      "subtitles": [
+        [
+          "投資額は、",
+          "追加投資を含めて3,500億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V030",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「3,500億円（追加投資を含む）」をカウントアップ",
+          "timing": "cue_start",
+          "animation": [
+            "count_up"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "id": "B002_18",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_18_ask.wav",
+      "start_est": "2:20",
+      "start_sec_est": 140.9,
+      "duration_sec_est": 2.6,
+      "display_text": "最初の工場の、倍以上ですか。",
+      "tts_text": "最初の工場の、ばいいじょうですか。",
+      "subtitles": [
+        [
+          "最初の工場の、倍以上ですか"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V031",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "1,500億円と3,500億円の棒を並べる",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow",
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "id": "B002_19",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_19_host.wav",
+      "start_est": "2:23",
+      "start_sec_est": 143.6,
+      "duration_sec_est": 7.0,
+      "display_text": "亀山工場の帳簿価額は、2006年3月末に1,617億円。",
+      "tts_text": "かめやまこうじょうのちょうぼかがくは、にせんろくねんさんがつまつに、せんろっぴゃくじゅうななおくえん。",
+      "subtitles": [
+        [
+          "亀山工場の帳簿価額は、",
+          "2006年3月末に1,617億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V032",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "亀山工場の帳簿価額の棒グラフ「2006年3月末 1,617億円」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "id": "B002_20",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_20_host.wav",
+      "start_est": "2:30",
+      "start_sec_est": 150.5,
+      "duration_sec_est": 8.6,
+      "display_text": "1年後に2,689億円、2008年3月末には3,581億円。",
+      "tts_text": "いちねんごに、にせんろっぴゃくはちじゅうきゅうおくえん、にせんはちねんさんがつまつには、さんぜんごひゃくはちじゅういちおくえん。",
+      "subtitles": [
+        [
+          "1年後に2,689億円、",
+          "2008年3月末には3,581億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V033",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "棒が「2007年3月末 2,689億円」「2008年3月末 3,581億円」へ順に伸びる",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "id": "B002_21",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_21_host.wav",
+      "start_est": "2:39",
+      "start_sec_est": 159.2,
+      "duration_sec_est": 7.1,
+      "display_text": "働く人も、同じ2年で1,816人から2,782人へ増えました。",
+      "tts_text": "働く人も、同じにねんで、せんはっぴゃくじゅうろくにんから、にせんななひゃくはちじゅうににんへ増えました。",
+      "subtitles": [
+        [
+          "働く人も、同じ2年で1,816人から",
+          "2,782人へ増えました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V034",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "従業員数の棒グラフ「1,816人 → 2,202人 → 2,782人」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "id": "B002_22",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_22_host.wav",
+      "start_est": "2:46",
+      "start_sec_est": 166.2,
+      "duration_sec_est": 8.1,
+      "display_text": "2006年度の連結売上高は3兆1,277億円。初の3兆円超えです。",
+      "tts_text": "にせんろくねんどのれんけつうりあげだかは、さんちょうせんにひゃくななじゅうななおくえん。はつの、さんちょうえんごえです。",
+      "subtitles": [
+        [
+          "2006年度の連結売上高は",
+          "3兆1,277億円"
+        ],
+        [
+          "初の3兆円超えです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V035",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2007年3月期 決算「連結売上高 3兆1,277億円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "id": "B002_23",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_23_host.wav",
+      "start_est": "2:54",
+      "start_sec_est": 174.4,
+      "duration_sec_est": 6.1,
+      "display_text": "営業利益は1,865億円で、4年連続の過去最高。",
+      "tts_text": "えいぎょうりえきは、せんはっぴゃくろくじゅうごおくえんで、よねんれんぞくのかこさいこう。",
+      "subtitles": [
+        [
+          "営業利益は1,865億円で、",
+          "4年連続の過去最高"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V036",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「営業利益 1,865億円・4年連続過去最高」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          },
+          "annotation": {
+            "text": "会計処理変更による増加111億円を含む",
+            "position": "bottom_right_small",
+            "color": "#CBD5E1",
+            "read_aloud": false
+          }
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "id": "B002_24",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_24_host.wav",
+      "start_est": "3:00",
+      "start_sec_est": 180.4,
+      "duration_sec_est": 3.4,
+      "display_text": "当期純利益は1,017億円。",
+      "tts_text": "とうきじゅんりえきは、せんじゅうななおくえん。",
+      "subtitles": [
+        [
+          "当期純利益は1,017億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V037",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「当期純利益 1,017億円（前年比14.7％増）」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "id": "B002_25",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_25_host.wav",
+      "start_est": "3:03",
+      "start_sec_est": 183.8,
+      "duration_sec_est": 4.9,
+      "display_text": "液晶部門の売上高は1兆423億円。",
+      "tts_text": "液晶ぶもんのうりあげだかは、いっちょうよんひゃくにじゅうさんおくえん。",
+      "subtitles": [
+        [
+          "液晶部門の売上高は1兆423億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V038",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "液晶部門売上高「1兆423億円（前年比21.6％増）」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "id": "B002_26",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_26_host.wav",
+      "start_est": "3:08",
+      "start_sec_est": 188.7,
+      "duration_sec_est": 5.4,
+      "display_text": "液晶テレビだけで6,135億円、603万台。",
+      "tts_text": "液晶テレビだけで、ろくせんひゃくさんじゅうごおくえん、ろっぴゃくさんまんだい。",
+      "subtitles": [
+        [
+          "液晶テレビだけで6,135億円、",
+          "603万台"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V039",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "液晶テレビ「6,135億円・603万台」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "id": "B002_27",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_27_host.wav",
+      "start_est": "3:14",
+      "start_sec_est": 194.2,
+      "duration_sec_est": 8.4,
+      "display_text": "液晶への依存率は、17％から43％へ。会社の4割以上が、液晶の上に乗りました。",
+      "tts_text": "液晶へのいぞんりつは、じゅうななぱーせんとから、よんじゅうさんぱーせんとへ。会社のよんわりいじょうが、液晶の上に乗りました。",
+      "subtitles": [
+        [
+          "液晶への依存率は、17％から43％へ",
+          "会社の4割以上が、"
+        ],
+        [
+          "液晶の上に乗りました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V040",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "隅に残っていた17％の円グラフが中央に戻り、43％へ変化／会社全体の箱の4割以上が「液晶」で塗られる",
+          "timing": "cue_start",
+          "animation": [
+            "pie_chart_morph"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "id": "B002_28",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_28_host.wav",
+      "start_est": "3:22",
+      "start_sec_est": 202.5,
+      "duration_sec_est": 8.7,
+      "display_text": "2007年度の売上高は3兆4,177億円。5年連続の過去最高、ここがピークです。",
+      "tts_text": "にせんななねんどのうりあげだかは、さんちょうよんせんひゃくななじゅうななおくえん。ごねんれんぞくのかこさいこう、ここがピークです。",
+      "subtitles": [
+        [
+          "2007年度の売上高は",
+          "3兆4,177億円"
+        ],
+        [
+          "5年連続の過去最高、ここがピークです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V041",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2008年3月期 決算「連結売上高 3兆4,177億円・5年連続過去最高」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 41,
+      "id": "B002_29",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_29_host.wav",
+      "start_est": "3:31",
+      "start_sec_est": 211.3,
+      "duration_sec_est": 5.9,
+      "display_text": "社員の平均年間給与は、763万7,000円でした。",
+      "tts_text": "しゃいんのへいきんねんかんきゅうよは、ななひゃくろくじゅうさんまんななせんえんでした。",
+      "subtitles": [
+        [
+          "社員の平均年間給与は、",
+          "763万7,000円でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V042",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「単体平均年間給与 763万7,000円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "id": "B002_30",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_30_ask.wav",
+      "start_est": "3:37",
+      "start_sec_est": 217.2,
+      "duration_sec_est": 2.4,
+      "display_text": "ライバルはどうだったんですか？",
+      "tts_text": "ライバルはどうだったんですか？",
+      "subtitles": [
+        [
+          "ライバルはどうだったんですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V043",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "空の横棒グラフ「2008年7〜9月期 国内液晶テレビ出荷シェア」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 43,
+      "id": "B002_31",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_31_host.wav",
+      "start_est": "3:39",
+      "start_sec_est": 219.6,
+      "duration_sec_est": 7.3,
+      "display_text": "2008年7〜9月期の国内出荷シェア。シャープ、45％で1位。",
+      "tts_text": "にせんはちねん、しちがつからくがつきの、こくないしゅっかシェア。シャープ、よんじゅうごぱーせんとで、いちい。",
+      "subtitles": [
+        [
+          "2008年7〜9月期の国内出荷シェア",
+          "シャープ、45％で1位"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V044",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "シャープの棒が「45％・1位」まで伸びる",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 44,
+      "id": "B002_32",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_32_host.wav",
+      "start_est": "3:46",
+      "start_sec_est": 226.9,
+      "duration_sec_est": 6.5,
+      "display_text": "パナソニック15％、東芝15％、ソニー13％。",
+      "tts_text": "パナソニック、じゅうごぱーせんと、とうしば、じゅうごぱーせんと、ソニー、じゅうさんぱーせんと。",
+      "subtitles": [
+        [
+          "パナソニック15％、",
+          "東芝15％、ソニー13％"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V045",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "パナソニック15％、東芝15％、ソニー13％の棒を順に表示",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 45,
+      "id": "B002_33",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_33_ask.wav",
+      "start_est": "3:53",
+      "start_sec_est": 233.4,
+      "duration_sec_est": 3.1,
+      "display_text": "2位の3倍……。負けようがないですね。",
+      "tts_text": "にいのさんばい……。負けようがないですね。",
+      "subtitles": [
+        [
+          "2位の3倍……",
+          "負けようがないですね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V046",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "45％の棒が他社の3倍の長さで光る",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 46,
+      "id": "B002_34",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_34_host.wav",
+      "start_est": "3:56",
+      "start_sec_est": 236.5,
+      "duration_sec_est": 2.2,
+      "display_text": "国内の表だけなら、そうです。",
+      "tts_text": "国内の表だけなら、そうです。",
+      "subtitles": [
+        [
+          "国内の表だけなら、そうです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V047",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "国内シェアの表が小さくなり、画面右に「世界」と書かれた閉じたファイル",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 47,
+      "id": "B002_35",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_35_host.wav",
+      "start_est": "3:58",
+      "start_sec_est": 238.8,
+      "duration_sec_est": 5.4,
+      "display_text": "ですが同じ四半期の「世界の表」を開くと、まったく違う順位が並んでいます。",
+      "tts_text": "ですが同じしはんきの「世界の表」を開くと、まったく違うじゅんいが並んでいます。",
+      "subtitles": [
+        [
+          "ですが同じ四半期の",
+          "「世界の表」を開くと、"
+        ],
+        [
+          "まったく違う順位が並んでいます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V048",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "閉じたファイルに警告レッドの影",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 48,
+      "id": "B002_36",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B002_36_ask.wav",
+      "start_est": "4:04",
+      "start_sec_est": 244.2,
+      "duration_sec_est": 1.4,
+      "display_text": "違う順位？",
+      "tts_text": "違うじゅんい？",
+      "subtitles": [
+        [
+          "違う順位？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V049",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "ファイルが開きかけて止まる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 49,
+      "id": "B002_37",
+      "block": "B002",
+      "section": "Beat 2｜The Setup：負けるはずがなかった会社",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B002_37_host.wav",
+      "start_est": "4:05",
+      "start_sec_est": 245.6,
+      "duration_sec_est": 4.8,
+      "display_text": "その表はあとで開きます。先に、この会社が下した決断を見ましょう。",
+      "tts_text": "その表は、あとで開きます。先に、この会社がくだした決断を見ましょう。",
+      "subtitles": [
+        [
+          "その表はあとで開きます",
+          "先に、この会社が下した"
+        ],
+        [
+          "決断を見ましょう"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V050",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "ファイルを脇に置き、2007年のカレンダーへ切り替え",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 50,
+      "id": "B003_01",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_01_host.wav",
+      "start_est": "4:10",
+      "start_sec_est": 250.4,
+      "duration_sec_est": 6.8,
+      "display_text": "2007年夏。片山幹雄社長のもとで、シャープは新工場の計画を発表します。",
+      "tts_text": "にせんななねん、なつ。かたやまみきおしゃちょうのもとで、シャープはしんこうじょうの計画を発表します。",
+      "subtitles": [
+        [
+          "2007年夏",
+          "片山幹雄社長のもとで、"
+        ],
+        [
+          "シャープは新工場の計画を発表します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V051",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2007年夏 堺工場計画の発表",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 51,
+      "id": "B003_02",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_02_host.wav",
+      "start_est": "4:17",
+      "start_sec_est": 257.2,
+      "duration_sec_est": 5.9,
+      "display_text": "場所は大阪府堺市。用地は1,261千平方メートル。",
+      "tts_text": "場所は、おおさかふさかいし。ようちは、ひゃくにじゅうろくまんいっせんへいほうめーとる。",
+      "subtitles": [
+        [
+          "場所は大阪府堺市",
+          "用地は1,261千平方メートル"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V052",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "大阪府の地図から堺市堺区匠町へズーム",
+          "timing": "cue_start",
+          "animation": [
+            "zoom",
+            "map_pan_zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 52,
+      "id": "B003_03",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_03_ask.wav",
+      "start_est": "4:23",
+      "start_sec_est": 263.1,
+      "duration_sec_est": 4.8,
+      "display_text": "126万1,000平方メートル……ピンときませんね。",
+      "tts_text": "ひゃくにじゅうろくまんいっせんへいほうめーとる……ピンときませんね。",
+      "subtitles": [
+        [
+          "126万1,000平方メートル……",
+          "ピンときませんね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V053",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "用地の数字に「？」マーク",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 53,
+      "id": "B003_04",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_04_host.wav",
+      "start_est": "4:27",
+      "start_sec_est": 267.9,
+      "duration_sec_est": 8.4,
+      "display_text": "中で流すガラスで比べます。亀山第2は世界初の第8世代。堺はその先、世界初の第10世代です。",
+      "tts_text": "中で流すガラスで比べます。かめやまだいには、せかいはつのだいはちせだい。さかいはその先、せかいはつの、だいじゅっせだいです。",
+      "subtitles": [
+        [
+          "中で流すガラスで比べます",
+          "亀山第2は世界初の第8世代"
+        ],
+        [
+          "堺はその先、世界初の第10世代です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V054",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "第8世代と第10世代のガラス基板サイズ比較",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 54,
+      "id": "B003_05",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_05_host.wav",
+      "start_est": "4:36",
+      "start_sec_est": 276.3,
+      "duration_sec_est": 2.8,
+      "display_text": "ガラス1枚が、畳5枚分。",
+      "tts_text": "ガラスいちまいが、たたみごまいぶん。",
+      "subtitles": [
+        [
+          "ガラス1枚が、畳5枚分"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V055",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "第10世代ガラス1枚の上に畳5枚のシルエット",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 55,
+      "id": "B003_06",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_06_host.wav",
+      "start_est": "4:39",
+      "start_sec_est": 279.0,
+      "duration_sec_est": 3.1,
+      "display_text": "独自技術のUV2Aを導入。",
+      "tts_text": "どくじぎじゅつの、ゆーぶいつーえーを導入。",
+      "subtitles": [
+        [
+          "独自技術のUV2Aを導入"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V056",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "独自技術「UV2A」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 56,
+      "id": "B003_07",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_07_host.wav",
+      "start_est": "4:42",
+      "start_sec_est": 282.2,
+      "duration_sec_est": 7.6,
+      "display_text": "計画完了時の生産能力は、40インチ換算で年間1,500万台分です。",
+      "tts_text": "けいかくかんりょうじの、せいさんのうりょくは、よんじゅうインチかんざんで、ねんかんせんごひゃくまんだいぶんです。",
+      "subtitles": [
+        [
+          "計画完了時の生産能力は、",
+          "40インチ換算で"
+        ],
+        [
+          "年間1,500万台分です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V057",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「年間1,500万台分（40インチ換算）」をカウントアップ",
+          "timing": "cue_start",
+          "animation": [
+            "count_up"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 57,
+      "id": "B003_08",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_08_ask.wav",
+      "start_est": "4:49",
+      "start_sec_est": 289.8,
+      "duration_sec_est": 1.9,
+      "display_text": "いくらかかるんですか？",
+      "tts_text": "いくらかかるんですか？",
+      "subtitles": [
+        [
+          "いくらかかるんですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V058",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "空のテーブルを俯瞰で表示",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 58,
+      "id": "B003_09",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_09_host.wav",
+      "start_est": "4:51",
+      "start_sec_est": 291.6,
+      "duration_sec_est": 3.6,
+      "display_text": "総投資予定額、3,800億円。",
+      "tts_text": "そうとうしよていがく、さんぜんはっぴゃくおくえん。",
+      "subtitles": [
+        [
+          "総投資予定額、3,800億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V059",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "前提カード①「総投資予定額 3,800億円」がテーブルに置かれる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 59,
+      "id": "B003_10",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_10_host.wav",
+      "start_est": "4:55",
+      "start_sec_est": 295.3,
+      "duration_sec_est": 3.1,
+      "display_text": "想定為替レート、1ドル100円。",
+      "tts_text": "そうていかわせレート、いちドルひゃくえん。",
+      "subtitles": [
+        [
+          "想定為替レート、1ドル100円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V060",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "前提カード②「想定為替レート 1ドル100円」が並ぶ",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 60,
+      "id": "B003_11",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_11_host.wav",
+      "start_est": "4:58",
+      "start_sec_est": 298.4,
+      "duration_sec_est": 2.6,
+      "display_text": "資金は、主として自己資金。",
+      "tts_text": "しきんは、しゅとして、じこしきん。",
+      "subtitles": [
+        [
+          "資金は、主として自己資金"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V061",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "前提カード③「資金調達：主として自己資金」が並ぶ",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 61,
+      "id": "B003_12",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_12_ask.wav",
+      "start_est": "5:01",
+      "start_sec_est": 301.1,
+      "duration_sec_est": 2.2,
+      "display_text": "借金じゃなく、自己資金で？",
+      "tts_text": "借金じゃなく、じこしきんで？",
+      "subtitles": [
+        [
+          "借金じゃなく、自己資金で？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V062",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "③のカードをズーム",
+          "timing": "cue_start",
+          "animation": [
+            "zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 62,
+      "id": "B003_13",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_13_host.wav",
+      "start_est": "5:03",
+      "start_sec_est": 303.3,
+      "duration_sec_est": 3.5,
+      "display_text": "それだけの体力が、当時のシャープにはありました。",
+      "tts_text": "それだけの体力が、当時のシャープにはありました。",
+      "subtitles": [
+        [
+          "それだけの体力が、",
+          "当時のシャープにはありました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V063",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚のカードが揃ってゴールドに光る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 63,
+      "id": "B003_14",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_14_ask.wav",
+      "start_est": "5:06",
+      "start_sec_est": 306.8,
+      "duration_sec_est": 4.7,
+      "display_text": "でも3,800億円ですよ。誰か止めなかったんですか？",
+      "tts_text": "でも、さんぜんはっぴゃくおくえんですよ。誰か止めなかったんですか？",
+      "subtitles": [
+        [
+          "でも3,800億円ですよ",
+          "誰か止めなかったんですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V064",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3,800億円のカードだけが大きく浮く",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 64,
+      "id": "B003_15",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_15_host.wav",
+      "start_est": "5:11",
+      "start_sec_est": 311.5,
+      "duration_sec_est": 7.3,
+      "display_text": "当時の数字を見れば分かります。亀山第1は1,500億円、第2は3,500億円。",
+      "tts_text": "当時の数字を見れば分かります。かめやまだいいちは、せんごひゃくおくえん、だいには、さんぜんごひゃくおくえん。",
+      "subtitles": [
+        [
+          "当時の数字を見れば分かります",
+          "亀山第1は1,500億円、"
+        ],
+        [
+          "第2は3,500億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V065",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "投資額の階段「亀山第1 1,500億円 → 亀山第2 3,500億円 → 堺 3,800億円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 65,
+      "id": "B003_16",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_16_host.wav",
+      "start_est": "5:18",
+      "start_sec_est": 318.8,
+      "duration_sec_est": 5.8,
+      "display_text": "どちらも稼働後に業績が伸び、売上高は5年連続の過去最高。",
+      "tts_text": "どちらも、かどうごにぎょうせきが伸び、うりあげだかは、ごねんれんぞくのかこさいこう。",
+      "subtitles": [
+        [
+          "どちらも稼働後に業績が伸び、",
+          "売上高は5年連続の過去最高"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V066",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "階段の各段に、売上高の上昇グラフ「5年連続過去最高」が重なる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 66,
+      "id": "B003_17",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_17_host.wav",
+      "start_est": "5:24",
+      "start_sec_est": 324.6,
+      "duration_sec_est": 6.1,
+      "display_text": "液晶部門も2007年度に1兆2,341億円です。",
+      "tts_text": "液晶ぶもんも、にせんななねんどに、いっちょうにせんさんびゃくよんじゅういちおくえんです。",
+      "subtitles": [
+        [
+          "液晶部門も2007年度に",
+          "1兆2,341億円です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V067",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "「液晶部門 1兆2,341億円（2007年度）」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 67,
+      "id": "B003_18",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_18_ask.wav",
+      "start_est": "5:30",
+      "start_sec_est": 330.7,
+      "duration_sec_est": 3.1,
+      "display_text": "うまくいったことを、もっと大きくやるだけ。",
+      "tts_text": "うまくいったことを、もっと大きくやるだけ。",
+      "subtitles": [
+        [
+          "うまくいったことを、",
+          "もっと大きくやるだけ"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V068",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "画面が亀山第2から堺へ、1本の矢印「延長線」でつながる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 68,
+      "id": "B003_19",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_19_host.wav",
+      "start_est": "5:33",
+      "start_sec_est": 333.8,
+      "duration_sec_est": 4.4,
+      "display_text": "亀山の成功の延長線上に、堺がありました。",
+      "tts_text": "かめやまの成功の、えんちょうせんじょうに、さかいがありました。",
+      "subtitles": [
+        [
+          "亀山の成功の延長線上に、",
+          "堺がありました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V069",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "矢印の上に「延長線」の文字が光る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 69,
+      "id": "B003_20",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_20_host.wav",
+      "start_est": "5:38",
+      "start_sec_est": 338.3,
+      "duration_sec_est": 4.3,
+      "display_text": "ただ、この計画には3つの前提が埋め込まれていました。",
+      "tts_text": "ただ、この計画には、みっつのぜんていが埋め込まれていました。",
+      "subtitles": [
+        [
+          "ただ、この計画には",
+          "3つの前提が埋め込まれていました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V070",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚の前提カードを裏返す。裏には「価格」「為替」「規模」",
+          "timing": "cue_start",
+          "animation": [
+            "card_flip"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 70,
+      "id": "B003_21",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_21_host.wav",
+      "start_est": "5:42",
+      "start_sec_est": 342.5,
+      "duration_sec_est": 3.8,
+      "display_text": "1つ目、価格。液晶テレビは売れるほど儲かる。",
+      "tts_text": "ひとつめ、かかく。液晶テレビは、売れるほどもうかる。",
+      "subtitles": [
+        [
+          "1つ目、価格",
+          "液晶テレビは売れるほど儲かる"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V071",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「価格」のカードをハイライト",
+          "timing": "cue_start",
+          "animation": [
+            "highlight"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 71,
+      "id": "B003_22",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_22_host.wav",
+      "start_est": "5:46",
+      "start_sec_est": 346.3,
+      "duration_sec_est": 2.9,
+      "display_text": "2つ目、為替。1ドル100円。",
+      "tts_text": "ふたつめ、かわせ。いちドルひゃくえん。",
+      "subtitles": [
+        [
+          "2つ目、為替",
+          "1ドル100円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V072",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「為替」のカードをハイライト",
+          "timing": "cue_start",
+          "animation": [
+            "highlight"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 72,
+      "id": "B003_23",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_23_host.wav",
+      "start_est": "5:49",
+      "start_sec_est": 349.2,
+      "duration_sec_est": 3.9,
+      "display_text": "3つ目、規模。世界初で最大の工場を持てば勝てる。",
+      "tts_text": "みっつめ、きぼ。せかいはつで最大の工場を持てば勝てる。",
+      "subtitles": [
+        [
+          "3つ目、規模",
+          "世界初で最大の工場を持てば勝てる"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V073",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「規模」のカードをハイライト",
+          "timing": "cue_start",
+          "animation": [
+            "highlight"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 73,
+      "id": "B003_24",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_24_ask.wav",
+      "start_est": "5:53",
+      "start_sec_est": 353.1,
+      "duration_sec_est": 4.0,
+      "display_text": "どれも2007年時点では、当たり前に見えますね。",
+      "tts_text": "どれも、にせんななねんじてんでは、当たり前に見えますね。",
+      "subtitles": [
+        [
+          "どれも2007年時点では、",
+          "当たり前に見えますね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V074",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚のカードを並べて引きの画面",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 74,
+      "id": "B003_25",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_25_host.wav",
+      "start_est": "5:57",
+      "start_sec_est": 357.1,
+      "duration_sec_est": 4.5,
+      "display_text": "工場とは、その当たり前を建てた日の形のまま固めたものです。",
+      "tts_text": "工場とは、その当たり前を、建てた日の形のまま、かためたものです。",
+      "subtitles": [
+        [
+          "工場とは、その当たり前を",
+          "建てた日の形のまま固めたものです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V075",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚のカードがコンクリートの工場シルエットに吸い込まれる",
+          "timing": "cue_start",
+          "animation": [
+            "absorb_into"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 75,
+      "id": "B003_26",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_26_ask.wav",
+      "start_est": "6:01",
+      "start_sec_est": 361.7,
+      "duration_sec_est": 2.2,
+      "display_text": "前提のほうが変わったら？",
+      "tts_text": "ぜんていのほうが変わったら？",
+      "subtitles": [
+        [
+          "前提のほうが変わったら？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V076",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "工場シルエットにカレンダー「2007」が刻まれる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 76,
+      "id": "B003_27",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_27_host.wav",
+      "start_est": "6:03",
+      "start_sec_est": 363.9,
+      "duration_sec_est": 2.1,
+      "display_text": "……工場は、変わりません。",
+      "tts_text": "……工場は、変わりません。",
+      "subtitles": [
+        [
+          "……工場は、変わりません"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V077",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "工場シルエットだけが残り、周囲の背景が暗くなる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 77,
+      "id": "B003_28",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_28_host.wav",
+      "start_est": "6:06",
+      "start_sec_est": 366.0,
+      "duration_sec_est": 11.0,
+      "display_text": "重さはすでに数字に出ていました。2007年度の減価償却費は2,765億円。前年比27.0％増です。",
+      "tts_text": "重さは、すでに数字に出ていました。にせんななねんどのげんかしょうきゃくひは、にせんななひゃくろくじゅうごおくえん。ぜんねんひ、にじゅうななてんぜろぱーせんとぞうです。",
+      "subtitles": [
+        [
+          "重さはすでに",
+          "数字に出ていました"
+        ],
+        [
+          "2007年度の減価償却費は",
+          "2,765億円"
+        ],
+        [
+          "前年比27.0％増です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V078",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "減価償却費の棒グラフ「2007年度 2,765億円（前年比27.0％増）」を赤でハイライト",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow",
+            "highlight"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          },
+          "annotation": {
+            "text": "IR値",
+            "position": "bottom_right_small",
+            "color": "#CBD5E1",
+            "read_aloud": false
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 78,
+      "id": "B003_29",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B003_29_ask.wav",
+      "start_est": "6:17",
+      "start_sec_est": 377.1,
+      "duration_sec_est": 3.6,
+      "display_text": "設備のお金を、毎年の費用にしていくものですよね。",
+      "tts_text": "設備のお金を、毎年のひようにしていくものですよね。",
+      "subtitles": [
+        [
+          "設備のお金を、",
+          "毎年の費用にしていくものですよね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V079",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "「設備 → 毎年の費用」の矢印図",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 79,
+      "id": "B003_30",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_30_host.wav",
+      "start_est": "6:20",
+      "start_sec_est": 380.7,
+      "duration_sec_est": 7.6,
+      "display_text": "工場を増やすほど、毎年の費用も積み上がる。そこに3,800億円の堺が加わろうとしていました。",
+      "tts_text": "工場を増やすほど、毎年のひようも積み上がる。そこに、さんぜんはっぴゃくおくえんのさかいが加わろうとしていました。",
+      "subtitles": [
+        [
+          "工場を増やすほど、",
+          "毎年の費用も積み上がる"
+        ],
+        [
+          "そこに3,800億円の",
+          "堺が加わろうとしていました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V080",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "工場のアイコンが増えるたびに、毎年の費用の棒が積み上がる",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 80,
+      "id": "B003_31",
+      "block": "B003",
+      "section": "Beat 3｜The Decision：2007年夏、前提を工場に固定する",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B003_31_host.wav",
+      "start_est": "6:28",
+      "start_sec_est": 388.3,
+      "duration_sec_est": 6.5,
+      "display_text": "3枚の前提カード。最初に崩れたのは――会社がいちばん自信を持っていた1枚でした。",
+      "tts_text": "さんまいのぜんていカード。最初に崩れたのは――会社がいちばん自信を持っていた、いちまいでした。",
+      "subtitles": [
+        [
+          "3枚の前提カード",
+          "最初に崩れたのは――"
+        ],
+        [
+          "会社がいちばん自信を持っていた",
+          "1枚でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V081",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚の前提カードが再び並び、1枚目の「価格」に赤いひびが入る",
+          "timing": "cue_start",
+          "animation": [
+            "crack"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 81,
+      "id": "B004_01",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_01_host.wav",
+      "start_est": "6:34",
+      "start_sec_est": 394.8,
+      "duration_sec_est": 3.6,
+      "display_text": "2008年9月、リーマンショックが起きます。",
+      "tts_text": "にせんはちねんくがつ、リーマンショックが起きます。",
+      "subtitles": [
+        [
+          "2008年9月、",
+          "リーマンショックが起きます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V082",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2008年9月 リーマンショックを伝える報道カード",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 82,
+      "id": "B004_02",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B004_02_ask.wav",
+      "start_est": "6:38",
+      "start_sec_est": 398.4,
+      "duration_sec_est": 2.8,
+      "display_text": "景気が悪くなって、売れなくなった？",
+      "tts_text": "けいきが悪くなって、売れなくなった？",
+      "subtitles": [
+        [
+          "景気が悪くなって、売れなくなった？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V083",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「価格」の前提カードのひびが広がる",
+          "timing": "cue_start",
+          "animation": [
+            "crack"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 83,
+      "id": "B004_03",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_03_host.wav",
+      "start_est": "6:41",
+      "start_sec_est": 401.2,
+      "duration_sec_est": 11.4,
+      "display_text": "売れなくなったより、値段が崩れました。液晶パネル価格は年率30％下落。32型パネルも1年間で29％下がります。",
+      "tts_text": "売れなくなったより、ねだんが崩れました。液晶パネルかかくは、ねんりつさんじゅっぱーせんと下落。さんじゅうにがたパネルも、いちねんかんで、にじゅうきゅうぱーせんと下がります。",
+      "subtitles": [
+        [
+          "売れなくなったより、値段が崩れました",
+          "液晶パネル価格は年率30％下落"
+        ],
+        [
+          "32型パネルも1年間で",
+          "29％下がります"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V084",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "液晶パネル価格の下落矢印「年率30％下落」／32型パネル「1年間で29％下落」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 84,
+      "id": "B004_04",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_04_host.wav",
+      "start_est": "6:52",
+      "start_sec_est": 412.6,
+      "duration_sec_est": 8.5,
+      "display_text": "32型液晶テレビの世界平均価格。2004年1〜3月期は4,265ドル。",
+      "tts_text": "さんじゅうにがた液晶テレビの、せかいへいきんかかく。にせんよねん、いちがつからさんがつきは、よんせんにひゃくろくじゅうごどる。",
+      "subtitles": [
+        [
+          "32型液晶テレビの世界平均価格",
+          "2004年1〜3月期は4,265ドル"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V085",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "折れ線グラフ「32型液晶テレビ 世界平均販売価格」起点「2004年1〜3月期 4,265ドル」",
+          "timing": "cue_start",
+          "animation": [
+            "line_chart_draw"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          },
+          "annotation": {
+            "text": "30〜34型",
+            "position": "bottom_right_small",
+            "color": "#CBD5E1",
+            "read_aloud": false
+          }
+        }
+      ]
+    },
+    {
+      "order": 85,
+      "id": "B004_05",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_05_host.wav",
+      "start_est": "7:01",
+      "start_sec_est": 421.1,
+      "duration_sec_est": 11.0,
+      "display_text": "2006年1〜3月期は1,439.4ドル。2008年7〜9月期には――623.0ドル。",
+      "tts_text": "にせんろくねん、いちがつからさんがつきは、せんよんひゃくさんじゅうきゅうてんよんどる。にせんはちねん、しちがつからくがつきには――ろっぴゃくにじゅうさんてんぜろどる。",
+      "subtitles": [
+        [
+          "2006年1〜3月期は",
+          "1,439.4ドル"
+        ],
+        [
+          "2008年7〜9月期には――",
+          "623.0ドル"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V086",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "線が「2006年1〜3月期 1,439.4ドル」→「2008年7〜9月期 623.0ドル」へ急落。警告レッド",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 86,
+      "id": "B004_06",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B004_06_ask.wav",
+      "start_est": "7:12",
+      "start_sec_est": 432.1,
+      "duration_sec_est": 4.4,
+      "display_text": "4年半でここまで……。でも台数は売れたんですよね？",
+      "tts_text": "よねんはんで、ここまで……。でも、だいすうは売れたんですよね？",
+      "subtitles": [
+        [
+          "4年半でここまで……",
+          "でも台数は売れたんですよね？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V087",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "4,265ドルと623.0ドルの2点を結んだ下向きの線を強調",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 87,
+      "id": "B004_07",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_07_host.wav",
+      "start_est": "7:16",
+      "start_sec_est": 436.5,
+      "duration_sec_est": 6.3,
+      "display_text": "売れました。市場は数量で3.6倍。でも金額は2.4倍止まり。",
+      "tts_text": "売れました。市場は、すうりょうで、さんてんろくばい。でも、きんがくは、にてんよんばいどまり。",
+      "subtitles": [
+        [
+          "売れました",
+          "市場は数量で3.6倍"
+        ],
+        [
+          "でも金額は2.4倍止まり"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V088",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "2本の棒「数量 3.6倍」「金額 2.4倍」（2006年1〜3月期→2008年7〜9月期）",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 88,
+      "id": "B004_08",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_08_host.wav",
+      "start_est": "7:22",
+      "start_sec_est": 442.9,
+      "duration_sec_est": 5.2,
+      "display_text": "台数が増えるほど単価が落ちる。「売れるほど儲かる」が崩れました。",
+      "tts_text": "だいすうが増えるほど、たんかが落ちる。「売れるほどもうかる」が崩れました。",
+      "subtitles": [
+        [
+          "台数が増えるほど単価が落ちる",
+          "「売れるほど儲かる」が崩れました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V089",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「価格」の前提カード「売れるほど儲かる」に赤い×印",
+          "timing": "cue_start",
+          "animation": [
+            "cross_mark"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 89,
+      "id": "B004_09",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_09_host.wav",
+      "start_est": "7:28",
+      "start_sec_est": 448.0,
+      "duration_sec_est": 7.0,
+      "display_text": "2008年12月、アメリカのビジオは32型を約530ドルで販売。",
+      "tts_text": "にせんはちねんじゅうにがつ、アメリカのびじおは、さんじゅうにがたを、やくごひゃくさんじゅうどるで販売。",
+      "subtitles": [
+        [
+          "2008年12月、",
+          "アメリカのビジオは32型を"
+        ],
+        [
+          "約530ドルで販売"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V090",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2008年12月 米ビジオ 32型 約530ドル（ファブレス型）",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 90,
+      "id": "B004_10",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_10_host.wav",
+      "start_est": "7:35",
+      "start_sec_est": 455.0,
+      "duration_sec_est": 4.9,
+      "display_text": "自社工場を持たないファブレス型が、最安値をつけたんです。",
+      "tts_text": "じしゃこうじょうを持たないファブレスがたが、さいやすねをつけたんです。",
+      "subtitles": [
+        [
+          "自社工場を持たないファブレス型が、",
+          "最安値をつけたんです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V091",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "工場ありのシャープと、工場なしのビジオ（ファブレス型）を左右に並べる",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 91,
+      "id": "B004_11",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_11_host.wav",
+      "start_est": "7:39",
+      "start_sec_est": 459.9,
+      "duration_sec_est": 3.8,
+      "display_text": "世界2位のソニーでさえ、テレビ事業は赤字でした。",
+      "tts_text": "せかいにいのソニーでさえ、テレビ事業はあかじでした。",
+      "subtitles": [
+        [
+          "世界2位のソニーでさえ、",
+          "テレビ事業は赤字でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V092",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "世界2位のソニー「テレビ事業は赤字」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 92,
+      "id": "B004_12",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B004_12_ask.wav",
+      "start_est": "7:43",
+      "start_sec_est": 463.7,
+      "duration_sec_est": 2.9,
+      "display_text": "価格だけなら、まだ耐えられたのでは？",
+      "tts_text": "かかくだけなら、まだ耐えられたのでは？",
+      "subtitles": [
+        [
+          "価格だけなら、まだ耐えられたのでは？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V093",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「価格」が赤く裏返り、「為替」のカードに影が差す",
+          "timing": "cue_start",
+          "animation": [
+            "card_flip"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 93,
+      "id": "B004_13",
+      "block": "B004",
+      "section": "Beat 4｜The Unravel-① 価格の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B004_13_host.wav",
+      "start_est": "7:46",
+      "start_sec_est": 466.6,
+      "duration_sec_est": 3.6,
+      "display_text": "同じ時期、もう1枚のカードも裏返っていました。",
+      "tts_text": "同じ時期、もういちまいのカードも裏返っていました。",
+      "subtitles": [
+        [
+          "同じ時期、",
+          "もう1枚のカードも裏返っていました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V094",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「為替」のカードが揺れる",
+          "timing": "cue_start",
+          "animation": [
+            "shake"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 94,
+      "id": "B005_01",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_01_host.wav",
+      "start_est": "7:50",
+      "start_sec_est": 470.2,
+      "duration_sec_est": 7.3,
+      "display_text": "2枚目は為替。円とウォンの為替ギャップは最大▲39％まで開きました。",
+      "tts_text": "にまいめは、かわせ。えんとウォンのかわせギャップは、最大、まいなすさんじゅうきゅうぱーせんとまで開きました。",
+      "subtitles": [
+        [
+          "2枚目は為替",
+          "円とウォンの為替ギャップは"
+        ],
+        [
+          "最大▲39％まで開きました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V095",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "円とウォンの為替を並べた天秤／「▲39％」を警告レッドでズーム",
+          "timing": "cue_start",
+          "animation": [
+            "zoom",
+            "side_by_side"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 95,
+      "id": "B005_02",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_02_host.wav",
+      "start_est": "7:57",
+      "start_sec_est": 477.6,
+      "duration_sec_est": 6.3,
+      "display_text": "日系メーカーには、採算上36％の売価ダウンに相当します。",
+      "tts_text": "にっけいメーカーには、さいさんじょう、さんじゅうろくぱーせんとの、ばいかダウンに相当します。",
+      "subtitles": [
+        [
+          "日系メーカーには、",
+          "採算上36％の売価ダウンに相当します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V096",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "日系メーカーの値札が「36％の売価ダウン相当」へ書き換わる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 96,
+      "id": "B005_03",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B005_03_ask.wav",
+      "start_est": "8:03",
+      "start_sec_est": 483.9,
+      "duration_sec_est": 3.1,
+      "display_text": "想定は1ドル100円だったのに。",
+      "tts_text": "そうていは、いちドルひゃくえんだったのに。",
+      "subtitles": [
+        [
+          "想定は1ドル100円だったのに"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V097",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「為替」の前提カード「1ドル100円」に赤い×印",
+          "timing": "cue_start",
+          "animation": [
+            "cross_mark"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 97,
+      "id": "B005_04",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_04_host.wav",
+      "start_est": "8:07",
+      "start_sec_est": 487.0,
+      "duration_sec_est": 6.5,
+      "display_text": "海外勢の投資も止まりません。2000年代、パネル投資は年2,000億円超。",
+      "tts_text": "かいがいぜいのとうしも止まりません。にせんねんだい、パネルとうしは、ねんにせんおくえんちょう。",
+      "subtitles": [
+        [
+          "海外勢の投資も止まりません",
+          "2000年代、"
+        ],
+        [
+          "パネル投資は年2,000億円超"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V098",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "海外勢のパネル投資「年2,000億円超」の棒が毎年並ぶ",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 98,
+      "id": "B005_05",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_05_host.wav",
+      "start_est": "8:13",
+      "start_sec_est": 493.5,
+      "duration_sec_est": 5.7,
+      "display_text": "LGDは2005年だけで、単体4,000億円以上です。",
+      "tts_text": "えるじーでぃすぷれいは、にせんごねんだけで、たんたいよんせんおくえんいじょうです。",
+      "subtitles": [
+        [
+          "LGDは2005年だけで、",
+          "単体4,000億円以上です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V099",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "LGD 2005年 単体で4,000億円以上の投資",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 99,
+      "id": "B005_06",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B005_06_ask.wav",
+      "start_est": "8:19",
+      "start_sec_est": 499.2,
+      "duration_sec_est": 1.4,
+      "display_text": "毎年、ですか。",
+      "tts_text": "毎年、ですか。",
+      "subtitles": [
+        [
+          "毎年、ですか"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V100",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "毎年の投資の棒が積み重なっていく",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 100,
+      "id": "B005_07",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_07_host.wav",
+      "start_est": "8:20",
+      "start_sec_est": 500.5,
+      "duration_sec_est": 2.4,
+      "display_text": "ここで「世界の表」を開きます。",
+      "tts_text": "ここで「世界の表」を開きます。",
+      "subtitles": [
+        [
+          "ここで「世界の表」を開きます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V101",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "Beat 2で脇に置いた「世界」のファイルが画面中央に戻る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 101,
+      "id": "B005_08",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_08_host.wav",
+      "start_est": "8:22",
+      "start_sec_est": 502.9,
+      "duration_sec_est": 9.6,
+      "display_text": "2008年7〜9月期の世界出荷シェア。1位はサムスン電子20％、2位はソニー14％。",
+      "tts_text": "にせんはちねん、しちがつからくがつきの、せかいしゅっかシェア。いちいは、サムスン電子、にじゅっぱーせんと。にいは、ソニー、じゅうよんぱーせんと。",
+      "subtitles": [
+        [
+          "2008年7〜9月期の世界出荷シェア",
+          "1位はサムスン電子20％、"
+        ],
+        [
+          "2位はソニー14％"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V102",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "2008年7〜9月期 世界の液晶テレビ出荷シェア「サムスン電子 20％・1位」「ソニー 14％・2位」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 102,
+      "id": "B005_09",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_09_host.wav",
+      "start_est": "8:32",
+      "start_sec_est": 512.5,
+      "duration_sec_est": 3.4,
+      "display_text": "シャープは――10％で3位です。",
+      "tts_text": "シャープは――じゅっぱーせんとで、さんいです。",
+      "subtitles": [
+        [
+          "シャープは――10％で3位です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V103",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「シャープ 10％・3位」をゴールドで縁取り（下にLG 9％、フィリップス7％、東芝7％を表示）",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 103,
+      "id": "B005_10",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B005_10_ask.wav",
+      "start_est": "8:35",
+      "start_sec_est": 515.9,
+      "duration_sec_est": 5.4,
+      "display_text": "国内45％の1位が、世界では10％の3位……。",
+      "tts_text": "国内よんじゅうごぱーせんとのいちいが、世界では、じゅっぱーせんとのさんい……。",
+      "subtitles": [
+        [
+          "国内45％の1位が、",
+          "世界では10％の3位……"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V104",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "左に国内表「45％・1位」、右に世界表「10％・3位」を並べる",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 104,
+      "id": "B005_11",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_11_host.wav",
+      "start_est": "8:41",
+      "start_sec_est": 521.4,
+      "duration_sec_est": 9.4,
+      "display_text": "テレビ向け大型TFT液晶パネルの世界シェアも、韓国・台湾勢が約8割。シャープは15％でした。",
+      "tts_text": "テレビ向け、おおがたティーエフティー液晶パネルの世界シェアも、かんこく・たいわんぜいが、やくはちわり。シャープは、じゅうごぱーせんとでした。",
+      "subtitles": [
+        [
+          "テレビ向け大型TFT液晶パネルの",
+          "世界シェアも、韓国・台湾勢が約8割"
+        ],
+        [
+          "シャープは15％でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V105",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "テレビ向け大型TFT液晶パネル 世界シェア「韓国・台湾勢 約8割／シャープ 15％」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 105,
+      "id": "B005_12",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_12_host.wav",
+      "start_est": "8:50",
+      "start_sec_est": 530.7,
+      "duration_sec_est": 12.6,
+      "display_text": "世界の薄型テレビ市場に占める日本の比率も、2004年1〜3月期の25％から、2008年7〜9月期には約8％へ縮んでいます。",
+      "tts_text": "世界のうすがたテレビ市場に占める日本のひりつも、にせんよねん、いちがつからさんがつきの、にじゅうごぱーせんとから、にせんはちねん、しちがつからくがつきには、やくはちぱーせんとへ縮んでいます。",
+      "subtitles": [
+        [
+          "世界の薄型テレビ市場に",
+          "占める日本の比率も、"
+        ],
+        [
+          "2004年1〜3月期の25％から、",
+          "2008年7〜9月期には"
+        ],
+        [
+          "約8％へ縮んでいます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V106",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "世界の薄型テレビ市場に占める日本の比率「2004年1〜3月期 25％ → 2008年7〜9月期 約8％」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 106,
+      "id": "B005_13",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_13_host.wav",
+      "start_est": "9:03",
+      "start_sec_est": 543.3,
+      "duration_sec_est": 3.5,
+      "display_text": "これで、3枚の前提がすべて崩れました。",
+      "tts_text": "これで、さんまいのぜんていが、すべて崩れました。",
+      "subtitles": [
+        [
+          "これで、3枚の前提がすべて崩れました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V107",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「規模」のカードに赤い×印。3枚すべてが赤く裏返る",
+          "timing": "cue_start",
+          "animation": [
+            "card_flip",
+            "cross_mark"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 107,
+      "id": "B005_14",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B005_14_ask.wav",
+      "start_est": "9:06",
+      "start_sec_est": 546.8,
+      "duration_sec_est": 2.4,
+      "display_text": "なら、計画を止めればよかった。",
+      "tts_text": "なら、計画を止めればよかった。",
+      "subtitles": [
+        [
+          "なら、計画を止めればよかった"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V108",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚のカードの奥に、建設中の堺工場のシルエット",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 108,
+      "id": "B005_15",
+      "block": "B005",
+      "section": "Beat 4｜The Unravel-② 為替と規模の前提が崩れる",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B005_15_host.wav",
+      "start_est": "9:09",
+      "start_sec_est": 549.2,
+      "duration_sec_est": 6.8,
+      "display_text": "ところが2009年、会社は逆の選択をします。工場を止めながら、新工場を早めたんです。",
+      "tts_text": "ところが、にせんきゅうねん、会社は逆の選択をします。工場を止めながら、しんこうじょうを早めたんです。",
+      "subtitles": [
+        [
+          "ところが2009年、",
+          "会社は逆の選択をします"
+        ],
+        [
+          "工場を止めながら、",
+          "新工場を早めたんです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V109",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "シルエットに「2009」のカレンダーが重なる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 109,
+      "id": "B006_01",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_01_host.wav",
+      "start_est": "9:16",
+      "start_sec_est": 556.0,
+      "duration_sec_est": 8.5,
+      "display_text": "2009年1月、亀山第1工場が操業停止。亀山第2も操業度5割に減産します。",
+      "tts_text": "にせんきゅうねんいちがつ、かめやまだいいちこうじょうが、そうぎょうていし。かめやまだいにも、そうぎょうど、ごわりに減産します。",
+      "subtitles": [
+        [
+          "2009年1月、",
+          "亀山第1工場が操業停止"
+        ],
+        [
+          "亀山第2も操業度5割に減産します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V110",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2009年1月 亀山第1工場 操業停止／亀山第2 操業度5割に減産",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 110,
+      "id": "B006_02",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_02_host.wav",
+      "start_est": "9:24",
+      "start_sec_est": 564.5,
+      "duration_sec_est": 6.5,
+      "display_text": "一方、2009年3月期の減価償却費は3,051億円。",
+      "tts_text": "いっぽう、にせんきゅうねんさんがつきの、げんかしょうきゃくひは、さんぜんごじゅういちおくえん。",
+      "subtitles": [
+        [
+          "一方、2009年3月期の",
+          "減価償却費は3,051億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V111",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "2009年3月期「減価償却費 3,051億円」の棒",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          },
+          "annotation": {
+            "text": "有報値",
+            "position": "bottom_right_small",
+            "color": "#CBD5E1",
+            "read_aloud": false
+          }
+        }
+      ]
+    },
+    {
+      "order": 111,
+      "id": "B006_03",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B006_03_ask.wav",
+      "start_est": "9:30",
+      "start_sec_est": 571.0,
+      "duration_sec_est": 2.4,
+      "display_text": "工場を止めても、費用は……。",
+      "tts_text": "工場を止めても、ひようは……。",
+      "subtitles": [
+        [
+          "工場を止めても、費用は……"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V112",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「設備→毎年の費用」の矢印図が再登場",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 112,
+      "id": "B006_04",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_04_host.wav",
+      "start_est": "9:33",
+      "start_sec_est": 573.4,
+      "duration_sec_est": 7.6,
+      "display_text": "消えません。建てた時点で毎年の費用は決まっています。この期、シャープは当期純損失に転落しました。",
+      "tts_text": "消えません。建てた時点で、毎年のひようは決まっています。この期、シャープは、とうきじゅんそんしつに転落しました。",
+      "subtitles": [
+        [
+          "消えません",
+          "建てた時点で"
+        ],
+        [
+          "毎年の費用は決まっています",
+          "この期、シャープは"
+        ],
+        [
+          "当期純損失に転落しました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V113",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "止まった工場アイコンから費用の棒が積み上がる／資料：2009年3月期「当期純損失」へ転落",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 113,
+      "id": "B006_05",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B006_05_ask.wav",
+      "start_est": "9:40",
+      "start_sec_est": 581.0,
+      "duration_sec_est": 1.9,
+      "display_text": "その状況で、堺は？",
+      "tts_text": "その状況で、さかいは？",
+      "subtitles": [
+        [
+          "その状況で、堺は？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V114",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2009年10月 堺工場 稼働開始",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 114,
+      "id": "B006_06",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_06_host.wav",
+      "start_est": "9:42",
+      "start_sec_est": 582.8,
+      "duration_sec_est": 7.2,
+      "display_text": "2009年10月に稼働。当初予定の2010年春から、半年も前倒しです。",
+      "tts_text": "にせんきゅうねんじゅうがつに、かどう。当初予定の、にせんじゅうねんのはるから、はんとしも、まえだおしです。",
+      "subtitles": [
+        [
+          "2009年10月に稼働",
+          "当初予定の2010年春から、"
+        ],
+        [
+          "半年も前倒しです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V115",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "カレンダー「当初予定 2010年春」から「2009年10月」へ矢印が戻る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 115,
+      "id": "B006_07",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B006_07_ask.wav",
+      "start_est": "9:50",
+      "start_sec_est": 590.0,
+      "duration_sec_est": 2.2,
+      "display_text": "赤字の直後に、前倒し？",
+      "tts_text": "あかじの直後に、まえだおし？",
+      "subtitles": [
+        [
+          "赤字の直後に、前倒し？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V116",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「前倒し」の文字にゴールドの？マーク",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 116,
+      "id": "B006_08",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_08_host.wav",
+      "start_est": "9:52",
+      "start_sec_est": 592.3,
+      "duration_sec_est": 8.7,
+      "display_text": "中国需要の回復などが背景でした。前提が戻ったように見えた。しかも工場は、一度動かせば動かすほうが合理的になる。",
+      "tts_text": "ちゅうごくじゅようの回復などが、背景でした。ぜんていが戻ったように見えた。しかも工場は、いちど動かせば、動かすほうが合理的になる。",
+      "subtitles": [
+        [
+          "中国需要の回復などが背景でした",
+          "前提が戻ったように見えた"
+        ],
+        [
+          "しかも工場は、",
+          "一度動かせば動かすほうが合理的になる"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V117",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "「中国需要の回復などを背景に」／演出：「規模」のカードがいったん表に戻りかける",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 117,
+      "id": "B006_09",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_09_host.wav",
+      "start_est": "10:01",
+      "start_sec_est": 601.0,
+      "duration_sec_est": 9.3,
+      "display_text": "結果です。2011年度の液晶パネル売上高は、見通し9,000億円に対し、実績7,209億円。",
+      "tts_text": "結果です。にせんじゅういちねんどの液晶パネルうりあげだかは、みとおし、きゅうせんおくえんに対し、じっせき、ななせんにひゃくきゅうおくえん。",
+      "subtitles": [
+        [
+          "結果です",
+          "2011年度の液晶パネル売上高は、"
+        ],
+        [
+          "見通し9,000億円に対し、",
+          "実績7,209億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V118",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "2011年度 液晶パネル売上高「見通し 9,000億円 → 実績 7,209億円」差分が赤く残る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 118,
+      "id": "B006_10",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_10_host.wav",
+      "start_est": "10:10",
+      "start_sec_est": 610.3,
+      "duration_sec_est": 6.1,
+      "display_text": "2012年度第1四半期、堺の稼働率は約30％。",
+      "tts_text": "にせんじゅうにねんど、だいいちしはんき、さかいのかどうりつは、やくさんじゅっぱーせんと。",
+      "subtitles": [
+        [
+          "2012年度第1四半期、",
+          "堺の稼働率は約30％"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V119",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "堺の稼働率メーター「2012年度第1四半期 約30％」",
+          "timing": "cue_start",
+          "animation": [
+            "gauge_needle"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 119,
+      "id": "B006_11",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_11_host.wav",
+      "start_est": "10:16",
+      "start_sec_est": 616.4,
+      "duration_sec_est": 6.5,
+      "display_text": "会社自身の説明では、稼働率が10％落ちるごとに100億円の影響が出ます。",
+      "tts_text": "会社自身の説明では、かどうりつが、じゅっぱーせんと落ちるごとに、ひゃくおくえんの影響が出ます。",
+      "subtitles": [
+        [
+          "会社自身の説明では、",
+          "稼働率が10％落ちるごとに"
+        ],
+        [
+          "100億円の影響が出ます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V120",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "会社説明「稼働率が10％落ちると100億円の影響」／演出：針が10％下がるごとに100億円のコインが落ちる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 120,
+      "id": "B006_12",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_12_host.wav",
+      "start_est": "10:22",
+      "start_sec_est": 622.8,
+      "duration_sec_est": 10.7,
+      "display_text": "2012年3月期の純損失は3,760億円。2013年3月期は5,453億円。",
+      "tts_text": "にせんじゅうにねんさんがつきの、じゅんそんしつは、さんぜんななひゃくろくじゅうおくえん。にせんじゅうさんねんさんがつきは、ごせんよんひゃくごじゅうさんおくえん。",
+      "subtitles": [
+        [
+          "2012年3月期の",
+          "純損失は3,760億円"
+        ],
+        [
+          "2013年3月期は5,453億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V121",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "純損益の棒グラフ「2012年3月期 ▲3,760億円」→「2013年3月期 ▲5,453億円」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 121,
+      "id": "B006_13",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_13_host.wav",
+      "start_est": "10:33",
+      "start_sec_est": 633.5,
+      "duration_sec_est": 3.8,
+      "display_text": "2期合計、9,214億円。",
+      "tts_text": "にきごうけい、きゅうせんにひゃくじゅうよんおくえん。",
+      "subtitles": [
+        [
+          "2期合計、9,214億円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V122",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "2本の棒が合体して「2期合計 9,214億円」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 122,
+      "id": "B006_14",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B006_14_ask.wav",
+      "start_est": "10:37",
+      "start_sec_est": 637.2,
+      "duration_sec_est": 1.4,
+      "display_text": "会社の体力は？",
+      "tts_text": "会社の体力は？",
+      "subtitles": [
+        [
+          "会社の体力は？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V123",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "純資産の推移「2011年3月期 1兆486億円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 123,
+      "id": "B006_15",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_15_host.wav",
+      "start_est": "10:38",
+      "start_sec_est": 638.6,
+      "duration_sec_est": 11.8,
+      "display_text": "純資産は2011年3月期の1兆486億円から、6,451億円、1,348億円へ。",
+      "tts_text": "じゅんしさんは、にせんじゅういちねんさんがつきの、いっちょうよんひゃくはちじゅうろくおくえんから、ろくせんよんひゃくごじゅういちおくえん、せんさんびゃくよんじゅうはちおくえんへ。",
+      "subtitles": [
+        [
+          "純資産は2011年3月期の",
+          "1兆486億円から、"
+        ],
+        [
+          "6,451億円、1,348億円へ"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V124",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "純資産の棒が「6,451億円」「1,348億円」と2段階で縮む",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 124,
+      "id": "B006_16",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_16_host.wav",
+      "start_est": "10:50",
+      "start_sec_est": 650.4,
+      "duration_sec_est": 5.3,
+      "display_text": "堺を自己資金で建てた体力は、2年で8割以上が消えました。",
+      "tts_text": "さかいを、じこしきんで建てた体力は、にねんで、はちわりいじょうが消えました。",
+      "subtitles": [
+        [
+          "堺を自己資金で建てた体力は、",
+          "2年で8割以上が消えました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V125",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「自己資金」の前提カードが、縮んだ純資産の横に並ぶ",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 125,
+      "id": "B006_17",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B006_17_ask.wav",
+      "start_est": "10:55",
+      "start_sec_est": 655.7,
+      "duration_sec_est": 2.6,
+      "display_text": "もう、誰かに助けてもらうしかない。",
+      "tts_text": "もう、誰かに助けてもらうしかない。",
+      "subtitles": [
+        [
+          "もう、誰かに助けてもらうしかない"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V126",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "画面が暗くなり、遠くから契約書カード「1株550円」が近づく",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 126,
+      "id": "B006_18",
+      "block": "B006",
+      "section": "Beat 4｜The Unravel-③ 工場は止められない",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B006_18_host.wav",
+      "start_est": "10:58",
+      "start_sec_est": 658.3,
+      "duration_sec_est": 6.3,
+      "display_text": "すでに1社だけ、外から手を差し伸べていました。条件は、1株550円。",
+      "tts_text": "すでに、いっしゃだけ、外から手を差し伸べていました。条件は、ひとかぶ、ごひゃくごじゅうえん。",
+      "subtitles": [
+        [
+          "すでに1社だけ、",
+          "外から手を差し伸べていました"
+        ],
+        [
+          "条件は、1株550円"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V127",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "契約書カード「1株550円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 127,
+      "id": "B007_01",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_01_host.wav",
+      "start_est": "11:04",
+      "start_sec_est": 664.7,
+      "duration_sec_est": 6.6,
+      "display_text": "2012年3月27日、シャープは台湾の鴻海との提携を発表します。",
+      "tts_text": "にせんじゅうにねんさんがつにじゅうしちにち、シャープは、たいわんのほんはいとの提携を発表します。",
+      "subtitles": [
+        [
+          "2012年3月27日、シャープは",
+          "台湾の鴻海との提携を発表します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V128",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2012年3月27日 鴻海との資本提携発表",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 128,
+      "id": "B007_02",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_02_host.wav",
+      "start_est": "11:11",
+      "start_sec_est": 671.2,
+      "duration_sec_est": 15.8,
+      "display_text": "1株550円で1億2,164万9,000株。出資比率9.9％、総額約669億円。2013年3月までに出資する予定でした。",
+      "tts_text": "ひとかぶごひゃくごじゅうえんで、いちおくにせんひゃくろくじゅうよんまんきゅうせんかぶ。しゅっしひりつ、きゅうてんきゅうぱーせんと、そうがく、やくろっぴゃくろくじゅうきゅうおくえん。にせんじゅうさんねんさんがつまでに、しゅっしする予定でした。",
+      "subtitles": [
+        [
+          "1株550円で",
+          "1億2,164万9,000株"
+        ],
+        [
+          "出資比率9.9％、総額約669億円",
+          "2013年3月までに"
+        ],
+        [
+          "出資する予定でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V129",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "提携条件パネル「1株550円 × 1億2,164万9,000株／出資比率 9.9％／総額 約669億円／2013年3月までに出資予定」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 129,
+      "id": "B007_03",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_03_ask.wav",
+      "start_est": "11:26",
+      "start_sec_est": 687.0,
+      "duration_sec_est": 3.5,
+      "display_text": "550円は、そのときの株価ですか？",
+      "tts_text": "ごひゃくごじゅうえんは、そのときのかぶかですか？",
+      "subtitles": [
+        [
+          "550円は、そのときの株価ですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V130",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「550円」のカードにゴールドの「出資価格」ラベル",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 130,
+      "id": "B007_04",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_04_host.wav",
+      "start_est": "11:30",
+      "start_sec_est": 690.5,
+      "duration_sec_est": 6.6,
+      "display_text": "いいえ、鴻海が引き受ける「出資価格」です。2社の合意額で、市場の株価ではない。",
+      "tts_text": "いいえ、ほんはいが引き受ける「しゅっしかかく」です。にしゃのごういがくで、市場のかぶかではない。",
+      "subtitles": [
+        [
+          "いいえ、",
+          "鴻海が引き受ける「出資価格」です"
+        ],
+        [
+          "2社の合意額で、市場の株価ではない"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V131",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「出資価格」のラベルを拡大",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 131,
+      "id": "B007_05",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_05_host.wav",
+      "start_est": "11:37",
+      "start_sec_est": 697.1,
+      "duration_sec_est": 9.8,
+      "display_text": "ところが業績の下方修正で、市場の株価は2012年8月6日の終値で181円まで急落します。",
+      "tts_text": "ところが、ぎょうせきのかほうしゅうせいで、市場のかぶかは、にせんじゅうにねんはちがつむいかの、おわりねで、ひゃくはちじゅういちえんまで急落します。",
+      "subtitles": [
+        [
+          "ところが業績の下方修正で、",
+          "市場の株価は2012年8月6日の"
+        ],
+        [
+          "終値で181円まで急落します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V132",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2012年8月 業績の下方修正／図解：株価チャート風カード「2012年8月6日 終値 181円」（白）",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 132,
+      "id": "B007_06",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_06_ask.wav",
+      "start_est": "11:46",
+      "start_sec_est": 706.9,
+      "duration_sec_est": 5.2,
+      "display_text": "市場で181円の株を、550円では買えない。",
+      "tts_text": "市場で、ひゃくはちじゅういちえんの株を、ごひゃくごじゅうえんでは買えない。",
+      "subtitles": [
+        [
+          "市場で181円の株を、",
+          "550円では買えない"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V133",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「550円（出資価格）」と「181円（終値）」を色分けして並べる",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 133,
+      "id": "B007_07",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_07_host.wav",
+      "start_est": "11:52",
+      "start_sec_est": 712.0,
+      "duration_sec_est": 2.2,
+      "display_text": "交渉はこう着しました。",
+      "tts_text": "交渉は、こうちゃくしました。",
+      "subtitles": [
+        [
+          "交渉はこう着しました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V134",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "2枚のカードの間に「こう着」のスタンプ",
+          "timing": "cue_start",
+          "animation": [
+            "stamp_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 134,
+      "id": "B007_08",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_08_host.wav",
+      "start_est": "11:54",
+      "start_sec_est": 714.3,
+      "duration_sec_est": 15.0,
+      "display_text": "一方、堺の運営会社には2012年7月までに一部170億円の出資が完了。2012年から2016年にかけ、堺の経営権は郭台銘氏の投資会社へ移ります。",
+      "tts_text": "いっぽう、さかいの運営会社には、にせんじゅうにねんしちがつまでに、いちぶ、ひゃくななじゅうおくえんのしゅっしが完了。にせんじゅうにねんから、にせんじゅうろくねんにかけ、さかいのけいえいけんは、かくだいめいしの投資会社へ移ります。",
+      "subtitles": [
+        [
+          "一方、堺の運営会社には",
+          "2012年7月までに一部"
+        ],
+        [
+          "170億円の出資が完了"
+        ],
+        [
+          "2012年から2016年にかけ、",
+          "堺の経営権は郭台銘氏の"
+        ],
+        [
+          "投資会社へ移ります"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V135",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "堺の運営会社「シャープディスプレイプロダクト」／工場アイコンが本社から離れる矢印",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_4",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 135,
+      "id": "B007_09",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_09_host.wav",
+      "start_est": "12:09",
+      "start_sec_est": 729.3,
+      "duration_sec_est": 11.2,
+      "display_text": "同じ2012年8月2日、約5,000人の削減計画を発表。1950年以来、62年ぶりの希望退職を含みます。",
+      "tts_text": "同じ、にせんじゅうにねんはちがつふつか、やくごせんにんのさくげんけいかくを発表。せんきゅうひゃくごじゅうねんいらい、ろくじゅうにねんぶりの、きぼうたいしょくを含みます。",
+      "subtitles": [
+        [
+          "同じ2012年8月2日、",
+          "約5,000人の削減計画を発表"
+        ],
+        [
+          "1950年以来、",
+          "62年ぶりの希望退職を含みます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V136",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2012年8月2日 約5,000人の削減計画発表／演出：「1950年以来 62年ぶりの希望退職」を警告レッドで表示",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 136,
+      "id": "B007_10",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_10_host.wav",
+      "start_est": "12:20",
+      "start_sec_est": 740.5,
+      "duration_sec_est": 8.7,
+      "display_text": "内訳は希望退職が約3,600人、オフバランス化1,300人、自然退職約100人。",
+      "tts_text": "うちわけは、きぼうたいしょくが、やくさんぜんろっぴゃくにん、オフバランスか、せんさんびゃくにん、しぜんたいしょく、やくひゃくにん。",
+      "subtitles": [
+        [
+          "内訳は希望退職が約3,600人、",
+          "オフバランス化1,300人、"
+        ],
+        [
+          "自然退職約100人"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V137",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "内訳パネル「希望退職 約3,600人／オフバランス化 1,300人／自然退職 約100人」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 137,
+      "id": "B007_11",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_11_host.wav",
+      "start_est": "12:29",
+      "start_sec_est": 749.2,
+      "duration_sec_est": 17.8,
+      "display_text": "連結従業員数は56,756人から50,647人、2016年3月期には43,511人へ。2015年度までに2度の希望退職で3,000人が去りました。",
+      "tts_text": "れんけつじゅうぎょういんすうは、ごまんろくせんななひゃくごじゅうろくにんから、ごまんろっぴゃくよんじゅうななにん、にせんじゅうろくねんさんがつきには、よんまんさんぜんごひゃくじゅういちにんへ。にせんじゅうごねんどまでに、にどのきぼうたいしょくで、さんぜんにんが去りました。",
+      "subtitles": [
+        [
+          "連結従業員数は",
+          "56,756人から50,647人、"
+        ],
+        [
+          "2016年3月期には43,511人へ",
+          "2015年度までに2度の"
+        ],
+        [
+          "希望退職で3,000人が去りました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V138",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "連結従業員数の棒「56,756人 → 50,647人 → 43,511人」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          },
+          "annotation": {
+            "text": "2015年度までに2度の希望退職で3,000人退職",
+            "position": "bottom_right_small",
+            "color": "#CBD5E1",
+            "read_aloud": false
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 138,
+      "id": "B007_12",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_12_ask.wav",
+      "start_est": "12:46",
+      "start_sec_est": 767.0,
+      "duration_sec_est": 2.1,
+      "display_text": "残った人の給料は？",
+      "tts_text": "残った人のきゅうりょうは？",
+      "subtitles": [
+        [
+          "残った人の給料は？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V139",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "給与グラフへ切り替え",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 139,
+      "id": "B007_13",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_13_host.wav",
+      "start_est": "12:49",
+      "start_sec_est": 769.1,
+      "duration_sec_est": 15.5,
+      "display_text": "絶頂期の2008年3月期に763.7万円。そこから706.5万円、627.5万円と下がり、2014年3月期は600.7万円です。",
+      "tts_text": "ぜっちょうきの、にせんはちねんさんがつきに、ななひゃくろくじゅうさんまんななせんえん。そこから、ななひゃくろくまんごせんえん、ろっぴゃくにじゅうななまんごせんえんと下がり、にせんじゅうよねんさんがつきは、ろっぴゃくまんななせんえんです。",
+      "subtitles": [
+        [
+          "絶頂期の2008年3月期に",
+          "763.7万円"
+        ],
+        [
+          "そこから706.5万円、",
+          "627.5万円と下がり、"
+        ],
+        [
+          "2014年3月期は600.7万円です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V140",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "単体平均年間給与の階段グラフ「763.7万円 → 706.5万円 → 627.5万円 → 600.7万円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 140,
+      "id": "B007_14",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_14_host.wav",
+      "start_est": "13:04",
+      "start_sec_est": 784.6,
+      "duration_sec_est": 11.9,
+      "display_text": "2014年3月期は115億円の黒字に戻ります。……1年だけでした。翌2015年3月期は、2,223億円の赤字。",
+      "tts_text": "にせんじゅうよねんさんがつきは、ひゃくじゅうごおくえんのくろじに戻ります。……いちねんだけでした。よく、にせんじゅうごねんさんがつきは、にせんにひゃくにじゅうさんおくえんのあかじ。",
+      "subtitles": [
+        [
+          "2014年3月期は",
+          "115億円の黒字に戻ります"
+        ],
+        [
+          "……1年だけでした",
+          "翌2015年3月期は、"
+        ],
+        [
+          "2,223億円の赤字"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V141",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "純損益の棒「2014年3月期 ＋115億円」が黒字点灯 → 次の棒が「2015年3月期 ▲2,223億円」へ急降下（警告レッド）",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow",
+            "light_up"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 141,
+      "id": "B007_15",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_15_host.wav",
+      "start_est": "13:16",
+      "start_sec_est": 796.6,
+      "duration_sec_est": 15.0,
+      "display_text": "2015年6月、みずほと三菱東京UFJがA種種類株式で2,000億円、JISがB種で250億円。計2,250億円の支援が入ります。",
+      "tts_text": "にせんじゅうごねんろくがつ、みずほと、みつびしとうきょうゆーえふじぇいが、えーしゅしゅるいかぶしきで、にせんおくえん、じぇいあいえすが、びーしゅで、にひゃくごじゅうおくえん。けい、にせんにひゃくごじゅうおくえんの支援が入ります。",
+      "subtitles": [
+        [
+          "2015年6月、みずほと",
+          "三菱東京UFJが"
+        ],
+        [
+          "A種種類株式で2,000億円、",
+          "JISがB種で250億円"
+        ],
+        [
+          "計2,250億円の支援が入ります"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V142",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2015年6月 金融支援「みずほ・三菱東京UFJ A種種類株式 2,000億円／JIS B種 250億円」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 142,
+      "id": "B007_16",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_16_host.wav",
+      "start_est": "13:31",
+      "start_sec_est": 811.6,
+      "duration_sec_est": 7.9,
+      "display_text": "欧米の液晶テレビから撤退、栃木と奈良葛城を縮小。本社機能は堺へ移されました。",
+      "tts_text": "おうべいの液晶テレビから、てったい、とちぎと、ならかつらぎを、しゅくしょう。ほんしゃきのうは、さかいへ移されました。",
+      "subtitles": [
+        [
+          "欧米の液晶テレビから撤退、",
+          "栃木と奈良葛城を縮小"
+        ],
+        [
+          "本社機能は堺へ移されました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V143",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "地図「欧米の液晶テレビ撤退／栃木・奈良葛城の縮小／本社機能を堺へ」",
+          "timing": "cue_start",
+          "animation": [
+            "map_pan_zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 143,
+      "id": "B007_17",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_17_host.wav",
+      "start_est": "13:39",
+      "start_sec_est": 819.4,
+      "duration_sec_est": 10.1,
+      "display_text": "2016年3月期、純資産は▲312億円、自己資本比率▲2.7％。債務超過です。",
+      "tts_text": "にせんじゅうろくねんさんがつき、じゅんしさんは、まいなすさんびゃくじゅうにおくえん、じこしほんひりつ、まいなすにてんななぱーせんと。さいむちょうかです。",
+      "subtitles": [
+        [
+          "2016年3月期、純資産は",
+          "▲312億円、自己資本比率▲2.7％"
+        ],
+        [
+          "債務超過です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V144",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "2016年3月期 純資産「▲312億円」／自己資本比率「▲2.7％」／赤い「債務超過」スタンプ",
+          "timing": "cue_start",
+          "animation": [
+            "stamp_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 144,
+      "id": "B007_18",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_18_host.wav",
+      "start_est": "13:49",
+      "start_sec_est": 829.6,
+      "duration_sec_est": 12.6,
+      "display_text": "2016年4月2日に契約、6月23日に株主総会承認、8月12日に鴻海グループへの第三者割当増資の払い込みが完了します。",
+      "tts_text": "にせんじゅうろくねんしがつふつかに契約、ろくがつにじゅうさんにちに、かぶぬしそうかい承認、はちがつじゅうににちに、ほんはいグループへの、だいさんしゃわりあてぞうしの、はらいこみが完了します。",
+      "subtitles": [
+        [
+          "2016年4月2日に契約、",
+          "6月23日に株主総会承認、"
+        ],
+        [
+          "8月12日に鴻海グループへの",
+          "第三者割当増資の払い込みが完了します"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V145",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2016年4月2日 契約／6月23日 株主総会承認／8月12日 払込完了 の年表",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 145,
+      "id": "B007_19",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_19_host.wav",
+      "start_est": "14:02",
+      "start_sec_est": 842.1,
+      "duration_sec_est": 15.8,
+      "display_text": "総額は約3,888億円。普通株が1株88円で約2,888億円。議決権のないC種株式が1株8,800円で約1,000億円です。",
+      "tts_text": "そうがくは、やくさんぜんはっぴゃくはちじゅうはちおくえん。ふつうかぶが、ひとかぶはちじゅうはちえんで、やくにせんはっぴゃくはちじゅうはちおくえん。ぎけつけんのない、しーしゅかぶしきが、ひとかぶはっせんはっぴゃくえんで、やくせんおくえんです。",
+      "subtitles": [
+        [
+          "総額は約3,888億円"
+        ],
+        [
+          "普通株が1株88円で",
+          "約2,888億円"
+        ],
+        [
+          "議決権のないC種株式が",
+          "1株8,800円で"
+        ],
+        [
+          "約1,000億円です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V146",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "払込総額「約3,888億円」／内訳「普通株 1株88円・約2,888億円」「C種株式 1株8,800円・約1,000億円（議決権なし）」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_4",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 146,
+      "id": "B007_20",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_20_ask.wav",
+      "start_est": "14:17",
+      "start_sec_est": 857.9,
+      "duration_sec_est": 5.7,
+      "display_text": "550円から88円。株価がそこまで下がったんですか？",
+      "tts_text": "ごひゃくごじゅうえんから、はちじゅうはちえん。かぶかが、そこまで下がったんですか？",
+      "subtitles": [
+        [
+          "550円から88円",
+          "株価がそこまで下がったんですか？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V147",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「550円」「181円」「88円」の3枚を、色の違うラベル付きで横一列に並べる",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 147,
+      "id": "B007_21",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_21_host.wav",
+      "start_est": "14:23",
+      "start_sec_est": 863.6,
+      "duration_sec_est": 13.6,
+      "display_text": "分けて見る必要があります。550円は2012年合意の出資価格。181円は市場の終値。88円は2016年の引受価格です。",
+      "tts_text": "分けて見る必要があります。ごひゃくごじゅうえんは、にせんじゅうにねんごういの、しゅっしかかく。ひゃくはちじゅういちえんは、市場の、おわりね。はちじゅうはちえんは、にせんじゅうろくねんの、ひきうけかかくです。",
+      "subtitles": [
+        [
+          "分けて見る必要があります",
+          "550円は2012年合意の出資価格"
+        ],
+        [
+          "181円は市場の終値",
+          "88円は2016年の引受価格です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V148",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "550円に「出資価格（2012年の合意）」、181円に「終値（市場の株価）」、88円に「引受価格（2016年の新株）」のラベル",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 148,
+      "id": "B007_22",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_22_host.wav",
+      "start_est": "14:37",
+      "start_sec_est": 877.2,
+      "duration_sec_est": 8.7,
+      "display_text": "市場の株価は181円だけ。550円と88円は、どちらも交渉の席で決まった値段です。",
+      "tts_text": "市場のかぶかは、ひゃくはちじゅういちえんだけ。ごひゃくごじゅうえんと、はちじゅうはちえんは、どちらも交渉の席で決まったねだんです。",
+      "subtitles": [
+        [
+          "市場の株価は181円だけ",
+          "550円と88円は、"
+        ],
+        [
+          "どちらも交渉の席で決まった値段です"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V149",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "181円だけが「株価」の枠に入り、550円と88円は「交渉で決まった値段」の枠に入る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 149,
+      "id": "B007_23",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_23_ask.wav",
+      "start_est": "14:45",
+      "start_sec_est": 885.9,
+      "duration_sec_est": 5.7,
+      "display_text": "同じ「交渉の値段」が、4年で550円から88円に。",
+      "tts_text": "同じ「交渉のねだん」が、よねんで、ごひゃくごじゅうえんから、はちじゅうはちえんに。",
+      "subtitles": [
+        [
+          "同じ「交渉の値段」が、",
+          "4年で550円から88円に"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V150",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "550円と88円を結ぶ矢印に「4年」の文字",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 150,
+      "id": "B007_24",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_24_host.wav",
+      "start_est": "14:51",
+      "start_sec_est": 891.6,
+      "duration_sec_est": 10.9,
+      "display_text": "鴻海グループの議決権比率は66.1％。資本金は1,944億円から50億円へ減らされました。",
+      "tts_text": "ほんはいグループのぎけつけんひりつは、ろくじゅうろくてんいちぱーせんと。しほんきんは、せんきゅうひゃくよんじゅうよんおくえんから、ごじゅうおくえんへ減らされました。",
+      "subtitles": [
+        [
+          "鴻海グループの議決権比率は66.1％",
+          "資本金は1,944億円から50億円へ"
+        ],
+        [
+          "減らされました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V151",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "議決権比率の円グラフ「66.1％」／演出：「資本金 1,944億円 → 50億円（減資）」",
+          "timing": "cue_start",
+          "animation": [
+            "pie_chart_morph"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 151,
+      "id": "B007_25",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_25_host.wav",
+      "start_est": "15:02",
+      "start_sec_est": 902.5,
+      "duration_sec_est": 8.4,
+      "display_text": "高橋興三社長は退任し、戴正呉氏が就任。翌8月13日、買収防衛策も廃止されます。",
+      "tts_text": "たかはしこうぞうしゃちょうは退任し、たいせいごしが就任。よく、はちがつじゅうさんにち、ばいしゅうぼうえいさくも廃止されます。",
+      "subtitles": [
+        [
+          "高橋興三社長は退任し、戴正呉氏が就任",
+          "翌8月13日、"
+        ],
+        [
+          "買収防衛策も廃止されます"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V152",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "社長交代「高橋興三氏 退任 → 戴正呉氏 就任」／2016年8月13日 買収防衛策を廃止",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 152,
+      "id": "B007_26",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_26_ask.wav",
+      "start_est": "15:10",
+      "start_sec_est": 910.9,
+      "duration_sec_est": 1.5,
+      "display_text": "その後、会社は？",
+      "tts_text": "その後、会社は？",
+      "subtitles": [
+        [
+          "その後、会社は？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V153",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "回復の棒「2017年3月期 営業利益 624億円」→「2018年3月期 当期純利益 702億円／純資産 4,017億円」",
+          "timing": "cue_start",
+          "animation": [
+            "bar_chart_grow"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 153,
+      "id": "B007_27",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_27_host.wav",
+      "start_est": "15:12",
+      "start_sec_est": 912.4,
+      "duration_sec_est": 14.7,
+      "display_text": "2017年3月期に営業利益624億円の黒字。2018年3月期は当期純利益702億円、純資産も4,017億円まで戻ります。",
+      "tts_text": "にせんじゅうななねんさんがつきに、えいぎょうりえき、ろっぴゃくにじゅうよんおくえんのくろじ。にせんじゅうはちねんさんがつきは、とうきじゅんりえき、ななひゃくにおくえん、じゅんしさんも、よんせんじゅうななおくえんまで戻ります。",
+      "subtitles": [
+        [
+          "2017年3月期に",
+          "営業利益624億円の黒字"
+        ],
+        [
+          "2018年3月期は",
+          "当期純利益702億円、"
+        ],
+        [
+          "純資産も4,017億円まで戻ります"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V154",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "回復の矢印の横で、堺工場だけが灰色のまま残る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 154,
+      "id": "B007_28",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_28_ask.wav",
+      "start_est": "15:27",
+      "start_sec_est": 927.1,
+      "duration_sec_est": 2.0,
+      "display_text": "会社は戻った。堺は？",
+      "tts_text": "会社は戻った。さかいは？",
+      "subtitles": [
+        [
+          "会社は戻った",
+          "堺は？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V155",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "灰色の堺工場をズーム",
+          "timing": "cue_start",
+          "animation": [
+            "zoom"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 155,
+      "id": "B007_29",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_29_host.wav",
+      "start_est": "15:29",
+      "start_sec_est": 929.1,
+      "duration_sec_est": 10.5,
+      "display_text": "2024年5月に生産停止を決定、8月に停止。2025年3月、土地と建物はソフトバンクへ1,000億円で譲渡されました。",
+      "tts_text": "にせんにじゅうよねんごがつに、生産停止を決定、はちがつに停止。にせんにじゅうごねんさんがつ、土地と建物は、ソフトバンクへ、せんおくえんで、じょうとされました。",
+      "subtitles": [
+        [
+          "2024年5月に生産停止を決定、",
+          "8月に停止"
+        ],
+        [
+          "2025年3月、",
+          "土地と建物はソフトバンクへ"
+        ],
+        [
+          "1,000億円で譲渡されました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V156",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2024年5月 堺のパネル生産停止を決定／演出：「2024年8月 停止」／資料：2025年3月 土地・建物をソフトバンクへ1,000億円で譲渡",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 156,
+      "id": "B007_30",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B007_30_ask.wav",
+      "start_est": "15:39",
+      "start_sec_est": 939.6,
+      "duration_sec_est": 3.4,
+      "display_text": "冒頭の、引き算できない2つの数字ですね。",
+      "tts_text": "冒頭の、ひきざんできない、ふたつの数字ですね。",
+      "subtitles": [
+        [
+          "冒頭の、",
+          "引き算できない2つの数字ですね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V157",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "Cold Openと同じ2枚のカード「3,800億円（総投資予定額）」「1,000億円（土地・建物の譲渡額）」と赤い「≠」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 157,
+      "id": "B007_31",
+      "block": "B007",
+      "section": "Beat 5｜The Aftermath：主導権の値段",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B007_31_host.wav",
+      "start_est": "15:43",
+      "start_sec_est": 943.0,
+      "duration_sec_est": 5.3,
+      "display_text": "比べるべきは金額じゃない。2つの数字のあいだに、何が変わったかです。",
+      "tts_text": "比べるべきは、きんがくじゃない。ふたつの数字のあいだに、何が変わったかです。",
+      "subtitles": [
+        [
+          "比べるべきは金額じゃない",
+          "2つの数字のあいだに、"
+        ],
+        [
+          "何が変わったかです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V158",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "2枚のカードの上に「価格」「為替」「規模」の3本の鍵が浮かぶ",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 158,
+      "id": "B008_01",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_01_host.wav",
+      "start_est": "15:48",
+      "start_sec_est": 948.3,
+      "duration_sec_est": 5.3,
+      "display_text": "2007年夏、シャープが堺に固めたのは3枚のカードでした。",
+      "tts_text": "にせんななねんなつ、シャープがさかいにかためたのは、さんまいのカードでした。",
+      "subtitles": [
+        [
+          "2007年夏、",
+          "シャープが堺に固めたのは"
+        ],
+        [
+          "3枚のカードでした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V159",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚の前提カードを、もう一度表向きでテーブルに並べる",
+          "timing": "cue_start",
+          "animation": [
+            "side_by_side"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 159,
+      "id": "B008_02",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_02_host.wav",
+      "start_est": "15:53",
+      "start_sec_est": 953.6,
+      "duration_sec_est": 3.4,
+      "display_text": "売れるほど儲かる、という価格の前提。",
+      "tts_text": "売れるほどもうかる、という、かかくのぜんてい。",
+      "subtitles": [
+        [
+          "売れるほど儲かる、という価格の前提"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V160",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「価格」のカードに「売れるほど儲かる → 数量3.6倍・金額2.4倍」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 160,
+      "id": "B008_03",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_03_host.wav",
+      "start_est": "15:57",
+      "start_sec_est": 957.0,
+      "duration_sec_est": 3.4,
+      "display_text": "1ドル100円、という為替の前提。",
+      "tts_text": "いちドルひゃくえん、という、かわせのぜんてい。",
+      "subtitles": [
+        [
+          "1ドル100円、という為替の前提"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V161",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「為替」のカードに「1ドル100円 → 為替ギャップ最大▲39％」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 161,
+      "id": "B008_04",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_04_host.wav",
+      "start_est": "16:00",
+      "start_sec_est": 960.4,
+      "duration_sec_est": 3.8,
+      "display_text": "世界初で最大なら勝てる、という規模の前提。",
+      "tts_text": "せかいはつで最大なら勝てる、という、きぼのぜんてい。",
+      "subtitles": [
+        [
+          "世界初で最大なら勝てる、",
+          "という規模の前提"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V162",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "「規模」のカードに「国内45％ → 世界10％」",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 162,
+      "id": "B008_05",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B008_05_ask.wav",
+      "start_est": "16:04",
+      "start_sec_est": 964.2,
+      "duration_sec_est": 2.5,
+      "display_text": "どれも、建てた日には正しかった。",
+      "tts_text": "どれも、建てた日には正しかった。",
+      "subtitles": [
+        [
+          "どれも、建てた日には正しかった"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V163",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3枚のカードがコンクリートの工場シルエットに埋まる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 163,
+      "id": "B008_06",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_06_host.wav",
+      "start_est": "16:06",
+      "start_sec_est": 966.7,
+      "duration_sec_est": 6.6,
+      "display_text": "工場は、建てた日の予測を固めたものです。予測が外れても工場は残り、毎年の費用を生み続ける。",
+      "tts_text": "工場は、建てた日の予測を、かためたものです。予測が外れても工場は残り、毎年のひようを生み続ける。",
+      "subtitles": [
+        [
+          "工場は、",
+          "建てた日の予測を固めたものです"
+        ],
+        [
+          "予測が外れても工場は残り、",
+          "毎年の費用を生み続ける"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V164",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "工場シルエットに「2007」の刻印",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 164,
+      "id": "B008_07",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B008_07_ask.wav",
+      "start_est": "16:13",
+      "start_sec_est": 973.3,
+      "duration_sec_est": 3.0,
+      "display_text": "なら、大きな投資はするべきじゃない？",
+      "tts_text": "なら、大きなとうしは、するべきじゃない？",
+      "subtitles": [
+        [
+          "なら、大きな投資はするべきじゃない？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V165",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "教訓①「設備投資＝予測を固める」のパネル",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 165,
+      "id": "B008_08",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_08_host.wav",
+      "start_est": "16:16",
+      "start_sec_est": 976.3,
+      "duration_sec_est": 5.0,
+      "display_text": "いいえ。問うべきは、前提が崩れたときに止められる設計かどうかです。",
+      "tts_text": "いいえ。問うべきは、ぜんていが崩れたときに、止められる設計かどうかです。",
+      "subtitles": [
+        [
+          "いいえ",
+          "問うべきは、前提が崩れたときに"
+        ],
+        [
+          "止められる設計かどうかです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V166",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "パネルに「止められる設計か？」の問いが加わる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 166,
+      "id": "B008_09",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_09_host.wav",
+      "start_est": "16:21",
+      "start_sec_est": 981.3,
+      "duration_sec_est": 9.1,
+      "display_text": "2つ目。勝っている市場の大きさを確かめること。国内45％と世界10％は、同じ時期の同じ会社の数字でした。",
+      "tts_text": "ふたつめ。勝っている市場の大きさを確かめること。国内よんじゅうごぱーせんとと、世界じゅっぱーせんとは、同じ時期の、同じ会社の数字でした。",
+      "subtitles": [
+        [
+          "2つ目",
+          "勝っている市場の大きさを確かめること"
+        ],
+        [
+          "国内45％と世界10％は、",
+          "同じ時期の同じ会社の数字でした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V167",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "教訓②「国内45％／世界10％」の左右比較パネル",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 167,
+      "id": "B008_10",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B008_10_ask.wav",
+      "start_est": "16:30",
+      "start_sec_est": 990.4,
+      "duration_sec_est": 2.9,
+      "display_text": "自分がどの表で1位なのか、ですね。",
+      "tts_text": "自分がどの表で、いちいなのか、ですね。",
+      "subtitles": [
+        [
+          "自分がどの表で1位なのか、ですね"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V168",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "国内の表が小さく縮み、世界の表が画面いっぱいに広がる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 168,
+      "id": "B008_11",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_11_host.wav",
+      "start_est": "16:33",
+      "start_sec_est": 993.3,
+      "duration_sec_est": 11.9,
+      "display_text": "3つ目。交渉力は、その時点の財務の強さで決まること。純資産がゼロを割る前とあとで、交渉の値段は550円から88円へ変わりました。",
+      "tts_text": "みっつめ。こうしょうりょくは、その時点の、ざいむの強さで決まること。じゅんしさんがゼロを割る前とあとで、交渉のねだんは、ごひゃくごじゅうえんから、はちじゅうはちえんへ変わりました。",
+      "subtitles": [
+        [
+          "3つ目",
+          "交渉力は、その時点の"
+        ],
+        [
+          "財務の強さで決まること"
+        ],
+        [
+          "純資産がゼロを割る前とあとで、",
+          "交渉の値段は"
+        ],
+        [
+          "550円から88円へ変わりました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V169",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "教訓③「550円 → 88円」と純資産グラフを重ねたパネル／ゼロ割れで550円が88円に置き換わる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_3",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        },
+        {
+          "sync": "subtitle_card_4",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 169,
+      "id": "B008_12",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B008_12_ask.wav",
+      "start_est": "16:45",
+      "start_sec_est": 1005.3,
+      "duration_sec_est": 2.4,
+      "display_text": "今のニュースに当てはめると？",
+      "tts_text": "いまのニュースに当てはめると？",
+      "subtitles": [
+        [
+          "今のニュースに当てはめると？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V170",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "画面が現代の抽象的な「巨額設備投資」ニュースカード（固有名詞なし）に切り替わる",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 170,
+      "id": "B008_13",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_13_host.wav",
+      "start_est": "16:47",
+      "start_sec_est": 1007.6,
+      "duration_sec_est": 8.7,
+      "display_text": "巨額投資のニュースを見たら、投資額より先に前提を探してください。想定価格、想定為替、想定需要。",
+      "tts_text": "きょがくとうしのニュースを見たら、とうしがくより先に、ぜんていを探してください。そうていかかく、そうていかわせ、そうていじゅよう。",
+      "subtitles": [
+        [
+          "巨額投資のニュースを見たら、",
+          "投資額より先に前提を探してください"
+        ],
+        [
+          "想定価格、想定為替、想定需要"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V171",
+          "tag": "図解",
+          "layer": "diagram_panel",
+          "description": "ニュースカードの上に「想定価格」「想定為替」「想定需要」の3つの空欄",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ],
+      "visual_steps": [
+        {
+          "sync": "subtitle_card_2",
+          "action": "表示中のパネルで、この字幕カードが読む数値・語句を順に強調（数値はカウントアップ、下落・赤字は警告レッド、それ以外はゴールド）"
+        }
+      ]
+    },
+    {
+      "order": 171,
+      "id": "B008_14",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_14_host.wav",
+      "start_est": "16:56",
+      "start_sec_est": 1016.4,
+      "duration_sec_est": 4.2,
+      "display_text": "その1つが崩れたとき、工場を止められるのかを見るんです。",
+      "tts_text": "そのひとつが崩れたとき、工場を止められるのかを見るんです。",
+      "subtitles": [
+        [
+          "その1つが崩れたとき、",
+          "工場を止められるのかを見るんです"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V172",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "3つの空欄のうち1つが赤く点滅",
+          "timing": "cue_start",
+          "animation": [
+            "blink"
+          ],
+          "accent_color": "#d9603b",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#d9603b"
+          }
+        }
+      ]
+    },
+    {
+      "order": 172,
+      "id": "B008_15",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "聞き手",
+      "speaker_id": "ask",
+      "audio_file": "audio/sharp_v2_B008_15_ask.wav",
+      "start_est": "17:00",
+      "start_sec_est": 1020.5,
+      "duration_sec_est": 2.9,
+      "display_text": "……堺の工場は、止められなかった。",
+      "tts_text": "……さかいの工場は、止められなかった。",
+      "subtitles": [
+        [
+          "……堺の工場は、止められなかった"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V173",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "ニュースカードがフェードアウトし、堺の航空図に戻る",
+          "timing": "cue_start",
+          "animation": [
+            "fade_out"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 173,
+      "id": "B008_16",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_16_host.wav",
+      "start_est": "17:03",
+      "start_sec_est": 1023.4,
+      "duration_sec_est": 5.6,
+      "display_text": "2025年3月、堺の土地と建物は1,000億円で売られました。",
+      "tts_text": "にせんにじゅうごねんさんがつ、さかいの土地と建物は、せんおくえんで売られました。",
+      "subtitles": [
+        [
+          "2025年3月、堺の土地と建物は",
+          "1,000億円で売られました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V174",
+          "tag": "資料",
+          "layer": "document_card",
+          "description": "2025年3月 土地・建物の譲渡（Cold Openと同じカード）",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 174,
+      "id": "B008_17",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_17_host.wav",
+      "start_est": "17:08",
+      "start_sec_est": 1029.0,
+      "duration_sec_est": 1.7,
+      "display_text": "工場は、残りました。",
+      "tts_text": "工場は、残りました。",
+      "subtitles": [
+        [
+          "工場は、残りました"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V175",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "工場のシルエットだけが残り、3枚の前提カードが風に散る",
+          "timing": "cue_start",
+          "animation": [
+            "cut_in"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    },
+    {
+      "order": 175,
+      "id": "B008_18",
+      "block": "B008",
+      "section": "Beat 6｜The Lesson：工場は予測を固めたもの",
+      "speaker": "解説",
+      "speaker_id": "host",
+      "audio_file": "audio/sharp_v2_B008_18_host.wav",
+      "start_est": "17:10",
+      "start_sec_est": 1030.7,
+      "duration_sec_est": 4.3,
+      "display_text": "残らなかったのは――2007年の前提のほうでした。",
+      "tts_text": "残らなかったのは――にせんななねんの、ぜんていのほうでした。",
+      "subtitles": [
+        [
+          "残らなかったのは――",
+          "2007年の前提のほうでした"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "V176",
+          "tag": "演出",
+          "layer": "motion_graphics",
+          "description": "画面がゆっくり暗転。「2007」の刻印だけが最後に消える",
+          "timing": "cue_start",
+          "animation": [
+            "fade_to_black"
+          ],
+          "accent_color": "#e0b13e",
+          "panel": {
+            "background": "#2c3d5a",
+            "text": "#F8FAFC",
+            "border": "#e0b13e"
+          }
+        }
+      ]
+    }
+  ]
+}
