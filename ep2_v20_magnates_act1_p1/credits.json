@@ -135,42 +135,6 @@
   "modified": "トリミング・色調補正・ズーム/視差処理"
  },
  {
-  "id": "daigoku",
-  "title": "Daigokumon under restoration, Heijō Palace, Nara 20210626160710 (51342485672).jpg",
-  "author": "inunami",
-  "source": "https://commons.wikimedia.org/wiki/File:Daigokumon_under_restoration%2C_Heij%C5%8D_Palace%2C_Nara_20210626160710_%2851342485672%29.jpg",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "modified": "トリミング・色調補正・ズーム/視差処理"
- },
- {
-  "id": "matsuyama",
-  "title": "Matsuyama City Station 20241013 (1).jpg",
-  "author": "CT-May",
-  "source": "https://commons.wikimedia.org/wiki/File:Matsuyama_City_Station_20241013_%281%29.jpg",
-  "license": "CC0 1.0",
-  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "modified": "トリミング・色調補正・ズーム/視差処理・一部ぼかし"
- },
- {
-  "id": "kobun",
-  "title": "Kobunsyokan.jpg",
-  "author": "Jmho",
-  "source": "https://commons.wikimedia.org/wiki/File:Kobunsyokan.jpg",
-  "license": "Public Domain",
-  "license_url": null,
-  "modified": "トリミング・色調補正・ズーム/視差処理"
- },
- {
-  "id": "archives",
-  "title": "National Archives of Japan - Tokyo, Japan - DSC06527.JPG",
-  "author": "Daderot",
-  "source": "https://commons.wikimedia.org/wiki/File:National_Archives_of_Japan_-_Tokyo%2C_Japan_-_DSC06527.JPG",
-  "license": "CC0 1.0",
-  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "modified": "トリミング・色調補正・ズーム/視差処理"
- },
- {
   "id": "jrtenri",
   "title": "JR Tenri Station A.jpg",
   "author": "Douglas P. Perkins",
@@ -196,24 +160,6 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "modified": "トリミング・色調補正・ズーム/視差処理"
- },
- {
-  "id": "px_7033786",
-  "title": "A ticking clock",
-  "author": "Pexels",
-  "source": "https://www.pexels.com/video/7033786/",
-  "license": "Pexels License",
-  "license_url": "https://www.pexels.com/license/",
-  "modified": "トリミング・色調補正（画面に「イメージ」表記）"
- },
- {
-  "id": "px_10793661",
-  "title": "Slow motion of people on street in city",
-  "author": "Pexels",
-  "source": "https://www.pexels.com/video/10793661/",
-  "license": "Pexels License",
-  "license_url": "https://www.pexels.com/license/",
-  "modified": "トリミング・色調補正（画面に「イメージ」表記）"
  },
  {
   "id": "masterplan",

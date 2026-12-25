@@ -14,7 +14,7 @@ export async function img(url, keep = true) {
   const im = new Image(); im.src = url; await im.decode(); if (keep) cache.set(url, im); return im;
 }
 // ---- 2.5D視差 ----
-const R = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); R.setSize(W, H, false); R.outputColorSpace = THREE.LinearSRGBColorSpace;
+const R = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); R.setClearColor(0, 0); R.setSize(W, H, false); R.outputColorSpace = THREE.LinearSRGBColorSpace;
 const U = { tex: { value: null }, dep: { value: null }, cen: { value: new THREE.Vector2() }, span: { value: new THREE.Vector2() }, pan: { value: new THREE.Vector2() }, dolly: { value: 0 }, blr: { value: null }, focus: { value: 0 }, dof: { value: 0 } };
 const scene = new THREE.Scene(), cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: U, depthTest: false,
@@ -41,6 +41,13 @@ export function flat(im, k, a, b, x = 0, y = 0, w = W, h = H, ctx = g) {
   const sx = clamp(lerp(a[0], b[0], k) * iw - sw / 2, 0, iw - sw), sy = clamp(lerp(a[1], b[1], k) * ih - sh / 2, 0, ih - sh);
   ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, sx, sy, sw, sh, x, y, w, h);
 }
+// ---- 3D透視の板(1単位=1px, 原点=画面中央)。戻り値は透過キャンバス。元画像は一切描き換えない ----
+export const PD = 1700, P3 = new THREE.PerspectiveCamera(2 * Math.atan(H / 2 / PD) * 180 / Math.PI, W / H, 10, 9000); P3.position.z = PD;
+const S3 = new THREE.Scene(), M3 = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ transparent: true })); S3.add(M3); const PT = new Map();
+export function plane(key, src, { x = 0, y = 0, z = 0, w, h, rx = 0, ry = 0, rz = 0 }, dynamic = false) {
+  let t = PT.get(key); if (!t) { t = new THREE.Texture(src); t.colorSpace = THREE.NoColorSpace; t.anisotropy = 8; t.minFilter = THREE.LinearMipmapLinearFilter; t.needsUpdate = true; if (PT.size > 5) { const [k, o] = PT.entries().next().value; o.dispose(); PT.delete(k); } PT.set(key, t); } else if (dynamic) t.needsUpdate = true;
+  M3.material.map = t; M3.material.needsUpdate = true; M3.position.set(x, -y, z); M3.rotation.set(rx, ry, -rz); M3.scale.set(w, h, 1); R.render(S3, P3); return R.domElement; }
+export { R, THREE };
 // 色を3色に寄せる共通グレード
 export function grade(mono = false) {
   g.save(); if (mono) { g.globalCompositeOperation = 'color'; g.fillStyle = 'rgba(150,128,92,.55)'; g.fillRect(0, 0, W, H); }
@@ -66,41 +73,5 @@ export function subtitle(lines, a = 1, plate = 0.6) {
   const n = lines.length, lh = 68, y0 = 938 - (n - 1) * lh;
   lines.forEach((s, i) => { const w = g.measureText(s).width + 40, y = y0 + i * lh; g.shadowBlur = 0; g.fillStyle = `rgba(13,17,20,${plate})`; g.fillRect(W / 2 - w / 2, y - (plate > 0.8 ? 34 : 33), w, plate > 0.8 ? 68 : 66); });
   lines.forEach((s, i) => { g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 4; g.fillStyle = '#fff'; g.fillText(s, W / 2 + 1, y0 + i * lh + 1); }); g.restore();
-}
-// ---- トランジション ----
-const buf = layer(W, H, () => {}), bx = buf.getContext('2d'), buf2 = layer(W, H, () => {}), b2 = buf2.getContext('2d');
-export const TR = {
-  flash: (u, T) => { g.save(); g.globalAlpha = Math.pow(1 - u, 1.3); g.fillStyle = T.c; g.fillRect(0, 0, W, H); g.restore(); },
-  // u: -1..0 切替前, 0..1 切替後
-  zoom: (u) => { const s = Math.pow(1 - Math.abs(u), 1.5); if (s < 0.01) return; bx.globalAlpha = 1; bx.drawImage(cv, 0, 0); g.save(); const N = 16;
-    for (let i = 1; i <= N; i++) { const z = 1 + (0.95 * s * i) / N; g.globalAlpha = 1 / (i + 1); g.drawImage(buf, W / 2 - (W * z) / 2, H / 2 - (H * z) / 2, W * z, H * z); } g.restore(); },
-  glitch: (u, T, f) => { bx.drawImage(cv, 0, 0); const r = rng(f * 131 + 7), s = 1 - Math.abs(u) * 0.6; g.save();
-    b2.globalCompositeOperation = 'source-over'; b2.drawImage(buf, 0, 0); b2.globalCompositeOperation = 'multiply'; b2.fillStyle = '#ff2040'; b2.fillRect(0, 0, W, H);
-    g.globalCompositeOperation = 'screen'; g.globalAlpha = 0.55 * s; g.drawImage(buf2, 16 * s, 0); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
-    for (let i = 0; i < 9; i++) { const y = r() * H, h = 8 + r() * 80, dx = (r() - 0.5) * 220 * s; g.drawImage(buf, 0, y, W, h, dx, y, W, h); }
-    g.fillStyle = 'rgba(0,0,0,.22)'; for (let y = f % 4; y < H; y += 4) g.fillRect(0, y, W, 1.6);
-    g.fillStyle = 'rgba(255,255,255,.3)'; for (let i = 0; i < 26; i++) g.fillRect(r() * W, H * (0.72 + 0.2 * r()), 30 + r() * 200, 2); g.restore(); },
-};
-const EDGE = (() => { const r = rng(77); let x = 0; return Array.from({ length: 61 }, () => (x = clamp(x + (r() - 0.5) * 60, -110, 110))); })(), FUZZ = (() => { const r = rng(99); return Array.from({ length: 61 }, () => 14 + r() * 26); })();
-// 紙破れ: 前カット(old)を左右に裂いて下から次のカットを見せる
-export function tear(old, u) {
-  const k = u * u * (3 - 2 * u), d = 1250 * k * k + 30 * u;
-  for (const s of [-1, 1]) { g.save(); g.translate(W / 2 + s * d, H); g.rotate(s * 0.16 * k); g.translate(-W / 2, -H);
-    const path = (o) => { g.beginPath(); g.moveTo(s < 0 ? -400 : W + 400, -100); for (let i = 0; i <= 60; i++) g.lineTo(W / 2 + (i - 30) * 5 + EDGE[i] - s * o * FUZZ[i], -100 + (i * (H + 200)) / 60); g.lineTo(s < 0 ? -400 : W + 400, H + 100); g.closePath(); };
-    g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 40; path(1); g.fillStyle = '#efe9dc'; g.fill(); g.shadowBlur = 0; path(0); g.clip(); g.drawImage(old, 0, 0); g.restore(); }
-}
-// 動くスポットライト: 周囲を落とし、光の芯をわずかに足す
-export function spot(x, y, r, a = 0.6, warm = 0.16) {
-  g.save(); let G = g.createRadialGradient(x, y, r * 0.35, x, y, r * 1.5); G.addColorStop(0, 'rgba(9,12,16,0)'); G.addColorStop(1, `rgba(9,12,16,${a})`); g.fillStyle = G; g.fillRect(-W, -H, 3 * W, 3 * H);
-  G = g.createRadialGradient(x, y, 0, x, y, r); G.addColorStop(0, `rgba(255,226,165,${warm})`); G.addColorStop(1, 'rgba(255,226,165,0)'); g.globalCompositeOperation = 'screen'; g.fillStyle = G; g.fillRect(-W, -H, 3 * W, 3 * H); g.restore();
-}
-// Layer 1: ぼかした暗い実写背景 + 手前に浮く大きなボケ粒子
-const BGC = new Map(), BOKEH = (() => { const r = rng(404); return Array.from({ length: 16 }, () => [r() * W, r() * H, 10 + r() * 34, r() * 6.28, 14 + r() * 26]); })();
-const DOT = layer(64, 64, (x) => { const G = x.createRadialGradient(32, 32, 0, 32, 32, 32); G.addColorStop(0, 'rgba(255,228,175,.9)'); G.addColorStop(0.6, 'rgba(255,220,160,.5)'); G.addColorStop(1, 'rgba(255,220,160,0)'); x.fillStyle = G; x.fillRect(0, 0, 64, 64); });
-export async function blurBg(src, t, k, br = 0.5) {
-  let b = typeof src === 'string' ? BGC.get(src) : null;
-  if (!b) { const im = typeof src === 'string' ? await img(src, false) : src; b = layer(480, 270, (x) => { x.filter = `blur(9px) brightness(${br}) saturate(.75)`; flat(im, 0, [.5, .5, 1.1], [.5, .5, 1.1], -20, -20, 520, 310, x); }); if (typeof src === 'string') { BGC.set(src, b); if (BGC.size > 4) BGC.delete(BGC.keys().next().value); } }
-  const z = lerp(1.08, 1.2, k); g.imageSmoothingQuality = 'high'; g.drawImage(b, W / 2 - (W * z) / 2 - lerp(-50, 50, k), H / 2 - (H * z) / 2, W * z, H * z);
-  g.save(); g.globalCompositeOperation = 'screen'; for (const [x, y, s, p, v] of BOKEH) { g.globalAlpha = 0.10 + 0.08 * Math.sin(t * 0.9 + p); g.drawImage(DOT, (((x + t * v) % (W + 100)) + W + 100) % (W + 100) - 50 - s, (((y - t * v * 0.7) % (H + 100)) + H + 100) % (H + 100) - 50 - s, 2 * s, 2 * s); } g.restore();
 }
 export { C };

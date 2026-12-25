@@ -132,50 +132,6 @@
    "license_checked": "2026-12-25"
   },
   {
-   "id": "daigoku",
-   "file": "Daigokumon under restoration, Heijō Palace, Nara 20210626160710 (51342485672).jpg",
-   "author": "inunami",
-   "license": "CC BY 2.0",
-   "label": "イメージ：平城宮跡の復原工事 inunami（CC BY 2.0）",
-   "depth": true,
-   "license_checked": "2026-12-25"
-  },
-  {
-   "id": "matsuyama",
-   "file": "Matsuyama City Station 20241013 (1).jpg",
-   "author": "CT-May",
-   "license": "CC0 1.0",
-   "label": "イメージ：松山市の工事現場 CT-May（CC0）",
-   "depth": true,
-   "blur": [
-    [
-     0.02,
-     0.585,
-     0.055,
-     0.61
-    ]
-   ],
-   "license_checked": "2026-12-25"
-  },
-  {
-   "id": "kobun",
-   "file": "Kobunsyokan.jpg",
-   "author": "Jmho",
-   "license": "Public Domain",
-   "label": "Jmho（PD）",
-   "depth": true,
-   "license_checked": "2026-12-25"
-  },
-  {
-   "id": "archives",
-   "file": "National Archives of Japan - Tokyo, Japan - DSC06527.JPG",
-   "author": "Daderot",
-   "license": "CC0 1.0",
-   "label": "イメージ：国立公文書館 Daderot（CC0）",
-   "depth": true,
-   "license_checked": "2026-12-25"
-  },
-  {
    "id": "jrtenri",
    "file": "JR Tenri Station A.jpg",
    "author": "Douglas P. Perkins",
@@ -221,18 +177,6 @@
    "label": "天理市の食堂：Kuruman（CC BY 2.0）",
    "depth": true,
    "license_checked": "2026-12-25"
-  }
- ],
- "videos": [
-  {
-   "id": "7033786",
-   "fps": 25,
-   "title": "A ticking clock"
-  },
-  {
-   "id": "10793661",
-   "fps": 24,
-   "title": "Slow motion of people on street in city"
   }
  ],
  "pdfs": [

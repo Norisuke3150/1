@@ -1,5 +1,5 @@
 """01_prep_assets.py  素材の取得 → ライセンス照合 → 縮小 → 深度マップ → credits.json
-使い方: python 01_prep_assets.py [photos|videos|pdfs|depth|credits ...] (省略時は全部)
+使い方: python 01_prep_assets.py [photos|pdfs|depth|credits ...] (省略時は全部)
         --depth-model depth_anything_v2_vits_int8.onnx
 Wikimediaの 429 は Retry-After を守って待つ。CC BY-SA だけの写真は取得時に止める。"""
 import argparse, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
@@ -12,7 +12,7 @@ CONTACT = os.environ.get('KOZO_UA_CONTACT', '')  # 任意。利用者本人が�
 def ua(url): return UA.replace(')', f'; {CONTACT})') if CONTACT and url.startswith('https://upload.wikimedia.org/') else UA
 MAN = json.loads((D/'assets_manifest.json').read_text('utf8'))
 ap = argparse.ArgumentParser(); ap.add_argument('steps', nargs='*'); ap.add_argument('--depth-model', default='work/depth_anything_v2_vits_int8.onnx'); ap.add_argument('--max-wait', type=int, default=700); ap.add_argument('--tries', type=int, default=8)
-a = ap.parse_args(); STEPS = a.steps or ['photos', 'videos', 'pdfs', 'depth', 'credits']
+a = ap.parse_args(); STEPS = a.steps or ['photos', 'pdfs', 'depth', 'credits']
 
 def get(url):
     tries = a.tries
@@ -46,11 +46,6 @@ if 'photos' in STEPS:
             bx = [round(v*size[i%2]) for i, v in enumerate(box)]; im.paste(im.crop(bx).filter(ImageFilter.GaussianBlur(size[0]/110)), bx[:2])
         im.thumbnail((5200, 5200) if p['id'].startswith('gsi') else (3200, 3200), Image.LANCZOS); im.save(out, quality=93)
         print(p['id'], size, '->', im.size, flush=True)
-if 'videos' in STEPS:
-    (A/'video').mkdir(parents=True, exist_ok=True)
-    for v in MAN['videos']:
-        out = A/'video'/f"px_{v['id']}.mp4"
-        if not out.exists(): out.write_bytes(get(f"https://videos.pexels.com/video-files/{v['id']}/{v['id']}-hd_1920_1080_{v['fps']}fps.mp4"))
 if 'pdfs' in STEPS:
     import pymupdf
     (A/'docs').mkdir(parents=True, exist_ok=True)
@@ -87,7 +82,6 @@ if 'credits' in STEPS:
     for p in MAN['photos']:
         L = p['license']; c.append({'id': p['id'], 'title': p['file'], 'author': p['author'], 'source': 'https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(p['file'].replace(' ', '_')), 'license': L,
           'license_url': 'https://creativecommons.org/'+LIC[L]+'/' if L in LIC else None, 'modified': 'トリミング・色調補正・ズーム/視差処理' + ('・一部ぼかし' if p.get('blur') else '')})
-    for v in MAN['videos']: c.append({'id': 'px_'+v['id'], 'title': v['title'], 'author': 'Pexels', 'source': f"https://www.pexels.com/video/{v['id']}/", 'license': 'Pexels License', 'license_url': 'https://www.pexels.com/license/', 'modified': 'トリミング・色調補正（画面に「イメージ」表記）'})
     for d in MAN['pdfs']: c.append({'id': d['id'], 'title': d['title'], 'author': d['author'], 'source': d['url'], 'license': d['license'], 'license_url': None, 'modified': '無改変（ハイライトは別レイヤー）'})
     c.append({'id': 'map', 'title': 'OpenFreeMap / OpenMapTiles', 'author': '© OpenStreetMap contributors', 'source': 'https://openfreemap.org/', 'license': 'ODbL 1.0', 'license_url': 'https://www.openstreetmap.org/copyright', 'modified': '配色変更・ティルトシフト'})
     for n, t in (('03_tension_Beginning_of_Conflict', 'Beginning of Conflict'), ('04_mystery_Hidden_Truth', 'Hidden Truth')): c.append({'id': n, 'title': t, 'author': 'FreePD', 'source': 'https://archive.org/details/abook-music-freepd-cc0', 'license': 'CC0 1.0', 'license_url': 'https://creativecommons.org/publicdomain/zero/1.0/', 'modified': '音量調整・編集'})
