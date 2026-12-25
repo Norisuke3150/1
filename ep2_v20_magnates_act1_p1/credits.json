@@ -105,7 +105,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tenri_20180105093237_%2843010794215%29.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "modified": "トリミング・色調補正・ズーム/視差処理・ナンバーのぼかし"
+  "modified": "トリミング・色調補正・ズーム/視差処理・一部ぼかし"
  },
  {
   "id": "street2",
@@ -117,37 +117,91 @@
   "modified": "トリミング・色調補正・ズーム/視差処理"
  },
  {
-  "id": "px_8449431",
-  "title": "A blueprint on the table",
-  "author": "Pexels",
-  "source": "https://www.pexels.com/video/8449431/",
-  "license": "Pexels License",
-  "license_url": "https://www.pexels.com/license/",
-  "modified": "トリミング・色調補正（画面に「イメージ」表記）"
+  "id": "hq2",
+  "title": "Tenri headquarters by Immanuelle 2720.jpg",
+  "author": "Immanuelle",
+  "source": "https://commons.wikimedia.org/wiki/File:Tenri_headquarters_by_Immanuelle_2720.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理"
  },
  {
-  "id": "px_10810477",
-  "title": "Construction site workers",
-  "author": "Pexels",
-  "source": "https://www.pexels.com/video/10810477/",
-  "license": "Pexels License",
-  "license_url": "https://www.pexels.com/license/",
-  "modified": "トリミング・色調補正（画面に「イメージ」表記）"
+  "id": "ryuo",
+  "title": "Ryuousanjo18.jpg",
+  "author": "ブレイズマン",
+  "source": "https://commons.wikimedia.org/wiki/File:Ryuousanjo18.jpg",
+  "license": "Public Domain",
+  "license_url": null,
+  "modified": "トリミング・色調補正・ズーム/視差処理"
+ },
+ {
+  "id": "daigoku",
+  "title": "Daigokumon under restoration, Heijō Palace, Nara 20210626160710 (51342485672).jpg",
+  "author": "inunami",
+  "source": "https://commons.wikimedia.org/wiki/File:Daigokumon_under_restoration%2C_Heij%C5%8D_Palace%2C_Nara_20210626160710_%2851342485672%29.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理"
+ },
+ {
+  "id": "matsuyama",
+  "title": "Matsuyama City Station 20241013 (1).jpg",
+  "author": "CT-May",
+  "source": "https://commons.wikimedia.org/wiki/File:Matsuyama_City_Station_20241013_%281%29.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理・一部ぼかし"
+ },
+ {
+  "id": "kobun",
+  "title": "Kobunsyokan.jpg",
+  "author": "Jmho",
+  "source": "https://commons.wikimedia.org/wiki/File:Kobunsyokan.jpg",
+  "license": "Public Domain",
+  "license_url": null,
+  "modified": "トリミング・色調補正・ズーム/視差処理"
+ },
+ {
+  "id": "archives",
+  "title": "National Archives of Japan - Tokyo, Japan - DSC06527.JPG",
+  "author": "Daderot",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Archives_of_Japan_-_Tokyo%2C_Japan_-_DSC06527.JPG",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理"
+ },
+ {
+  "id": "jrtenri",
+  "title": "JR Tenri Station A.jpg",
+  "author": "Douglas P. Perkins",
+  "source": "https://commons.wikimedia.org/wiki/File:JR_Tenri_Station_A.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理・一部ぼかし"
+ },
+ {
+  "id": "hospital2",
+  "title": "Tenri Hospital.jpg",
+  "author": "Bakkai",
+  "source": "https://commons.wikimedia.org/wiki/File:Tenri_Hospital.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理"
+ },
+ {
+  "id": "sakae",
+  "title": "お食事処「さかえ」 (3) (2889598716).jpg",
+  "author": "Kuruman",
+  "source": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%80%8C%E3%81%95%E3%81%8B%E3%81%88%E3%80%8D_%283%29_%282889598716%29.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "modified": "トリミング・色調補正・ズーム/視差処理"
  },
  {
   "id": "px_7033786",
   "title": "A ticking clock",
   "author": "Pexels",
   "source": "https://www.pexels.com/video/7033786/",
-  "license": "Pexels License",
-  "license_url": "https://www.pexels.com/license/",
-  "modified": "トリミング・色調補正（画面に「イメージ」表記）"
- },
- {
-  "id": "px_6549976",
-  "title": "Looking among files",
-  "author": "Pexels",
-  "source": "https://www.pexels.com/video/6549976/",
   "license": "Pexels License",
   "license_url": "https://www.pexels.com/license/",
   "modified": "トリミング・色調補正（画面に「イメージ」表記）"

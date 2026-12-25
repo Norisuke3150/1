@@ -12,6 +12,11 @@
 5. `node render.mjs prep` → `node render.mjs sheet`（2秒刻みの検品用一覧）
 6. `python 03_mix.py` → `node render.mjs full` → `python 04_export.py`（1080p / 720p、`report.json`）
 
+## 画面の構成（4層）
+- 背景=ぼかした暗い実写+ボケ粒子 / 主役=影付きの傾いた写真カード(`cards`) / 強調=数字・黒帯・証拠ボード(`BOARD`) / 仕上げ=スポットライト・粒子感・ビネット
+- 写真は1素材1場面。空中写真は `square` と `final` の2回だけ
+- `node render.mjs tops` で実地図の静止画(`work/map/top.jpg` `school.jpg`)だけを作り直せます
+
 ## 注意
 - `geo.js` の `GEO` は、国土地理院の写真(幅6881px / 4096px版)に合わせて校正済みです。`ROOFS` は写真で見える屋根の位置です。
 - 26棟のうち東2・東3・西4・南1の4棟は、棟名を資料で確認できず、並びから推定した位置です。

@@ -14,8 +14,10 @@ const style = { version: 8, light: { anchor: 'viewport', color: '#fff', intensit
   L('b', 'fill-extrusion', 'building', { 'fill-extrusion-color': '#efe8d8', 'fill-extrusion-height': ['max', 6, ['coalesce', ['get', 'render_height'], 6]], 'fill-extrusion-opacity': 1 }, { minzoom: 13 }) ] };
 const sq = { type: 'Feature', geometry: { type: 'Polygon', coordinates: [[...SQ, SQ[0]]] } }, cen = [(SQ[0][0] + SQ[2][0]) / 2, (SQ[0][1] + SQ[2][1]) / 2];
 const ss = (x) => x * x * (3 - 2 * x), lerp = (a, b, k) => a + (b - a) * k;
+const mpx = 1 / (111320 * Math.cos(cen[1] * Math.PI / 180)), mpy = 1 / 110940;
 const CAM = {
   fly: (k) => { const e = ss(k); return { center: [lerp(135.79, cen[0], ss(Math.min(1, k * 1.25))), lerp(34.63, cen[1], ss(Math.min(1, k * 1.25)))], zoom: lerp(10.6, 15.1, e), pitch: lerp(8, 56, e), bearing: lerp(-16, 6, e) }; },
+  top: () => ({ center: [cen[0], cen[1] - 122 * mpy], zoom: Math.log2(64427 / (2360 / 1920)), pitch: 0, bearing: 0 }), school: () => ({ center: [cen[0] + 92 * mpx, cen[1] - 431 * mpy], zoom: 17.6, pitch: 0, bearing: 0 }),
   inside: (k) => ({ center: [lerp(cen[0] - 0.0012, cen[0] + 0.0004, k), cen[1] - 0.0004], zoom: lerp(15.35, 15.75, k), pitch: 58, bearing: lerp(10, 22, k) }) };
 const map = new ML.Map({ container: 'm', style, ...CAM.fly(0), fadeDuration: 0, renderWorldCopies: false, interactive: false, attributionControl: false, pixelRatio: 1, canvasContextAttributes: { preserveDrawingBuffer: true, antialias: true }, maxPitch: 70 });
 map.on('error', (e) => console.log('MAPERR', e.error?.message));

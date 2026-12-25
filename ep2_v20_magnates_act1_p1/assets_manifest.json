@@ -98,10 +98,12 @@
    "label": "inunami（CC BY 2.0）",
    "depth": true,
    "blur": [
-    0.362,
-    0.655,
-    0.41,
-    0.7
+    [
+     0.362,
+     0.655,
+     0.41,
+     0.7
+    ]
    ]
   },
   {
@@ -111,28 +113,121 @@
    "license": "CC BY 2.0",
    "label": "inunami（CC BY 2.0）",
    "depth": true
+  },
+  {
+   "id": "hq2",
+   "file": "Tenri headquarters by Immanuelle 2720.jpg",
+   "author": "Immanuelle",
+   "license": "CC BY 4.0",
+   "label": "Immanuelle（CC BY 4.0）",
+   "depth": true
+  },
+  {
+   "id": "ryuo",
+   "file": "Ryuousanjo18.jpg",
+   "author": "ブレイズマン",
+   "license": "Public Domain",
+   "label": "龍王山から見た奈良盆地：ブレイズマン（PD）",
+   "depth": true,
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "daigoku",
+   "file": "Daigokumon under restoration, Heijō Palace, Nara 20210626160710 (51342485672).jpg",
+   "author": "inunami",
+   "license": "CC BY 2.0",
+   "label": "イメージ：平城宮跡の復原工事 inunami（CC BY 2.0）",
+   "depth": true,
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "matsuyama",
+   "file": "Matsuyama City Station 20241013 (1).jpg",
+   "author": "CT-May",
+   "license": "CC0 1.0",
+   "label": "イメージ：松山市の工事現場 CT-May（CC0）",
+   "depth": true,
+   "blur": [
+    [
+     0.02,
+     0.585,
+     0.055,
+     0.61
+    ]
+   ],
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "kobun",
+   "file": "Kobunsyokan.jpg",
+   "author": "Jmho",
+   "license": "Public Domain",
+   "label": "Jmho（PD）",
+   "depth": true,
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "archives",
+   "file": "National Archives of Japan - Tokyo, Japan - DSC06527.JPG",
+   "author": "Daderot",
+   "license": "CC0 1.0",
+   "label": "イメージ：国立公文書館 Daderot（CC0）",
+   "depth": true,
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "jrtenri",
+   "file": "JR Tenri Station A.jpg",
+   "author": "Douglas P. Perkins",
+   "license": "CC BY 3.0",
+   "label": "Douglas P. Perkins（CC BY 3.0）",
+   "depth": true,
+   "blur": [
+    [
+     0.465,
+     0.478,
+     0.665,
+     0.515
+    ],
+    [
+     0.536,
+     0.432,
+     0.665,
+     0.479
+    ],
+    [
+     0.55,
+     0.503,
+     0.585,
+     0.555
+    ]
+   ],
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "hospital2",
+   "file": "Tenri Hospital.jpg",
+   "author": "Bakkai",
+   "license": "CC BY 3.0",
+   "label": "Bakkai（CC BY 3.0）",
+   "depth": true,
+   "license_checked": "2026-12-25"
+  },
+  {
+   "id": "sakae",
+   "file": "お食事処「さかえ」 (3) (2889598716).jpg",
+   "author": "Kuruman",
+   "license": "CC BY 2.0",
+   "label": "天理市の食堂：Kuruman（CC BY 2.0）",
+   "depth": true,
+   "license_checked": "2026-12-25"
   }
  ],
  "videos": [
   {
-   "id": "8449431",
-   "fps": 25,
-   "title": "A blueprint on the table"
-  },
-  {
-   "id": "10810477",
-   "fps": 30,
-   "title": "Construction site workers"
-  },
-  {
    "id": "7033786",
    "fps": 25,
    "title": "A ticking clock"
-  },
-  {
-   "id": "6549976",
-   "fps": 25,
-   "title": "Looking among files"
   },
   {
    "id": "10793661",

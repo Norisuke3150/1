@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly
 D = Path(__file__).resolve().parent; SR = 48000
-T = json.loads(subprocess.run(['node', '-e', "import('./timeline.js').then(m=>console.log(JSON.stringify({END:m.END,LOGO:m.LOGO,DUR:m.DUR,SHOTS:m.SHOTS,TRANS:m.TRANS})))"], cwd=D, capture_output=True, text=True, check=True).stdout)
+T = json.loads(subprocess.run(['node', '-e', "import('./timeline.js').then(m=>console.log(JSON.stringify({END:m.END,LOGO:m.LOGO,DUR:m.DUR,SHOTS:m.SHOTS,TRANS:m.TRANS,BOARD:m.BOARD})))"], cwd=D, capture_output=True, text=True, check=True).stdout)
 END, DUR = T['END'], T['DUR']; N = round(DUR*SR); E = round(END*SR); t = np.arange(N)/SR
 nar = sf.read(D/'work/nar_106_48k.wav', dtype='float32')[0]; nar = np.pad(nar, (0, max(0, N-len(nar))))[:N].copy()
 nar = sosfilt(butter(2, 60, 'hp', fs=SR, output='sos'), nar); nar[E:] = 0
@@ -60,7 +60,16 @@ def pen(d=0.9): q = k(d); return bp(R.standard_normal(len(q)), 1800, 6500)*(0.55
 def paper(d=0.55): q = k(d); n = bp(R.standard_normal(len(q)), 900, 9000); gr = np.repeat(R.random(len(q)//240+1)**3, 240)[:len(q)]; return n*(0.15+gr)*np.sin(np.pi*q/d)**0.5
 def glitch(d=0.3): q = k(d); gate = np.repeat(R.random(len(q)//900+1) > 0.45, 900)[:len(q)]; return (bp(R.standard_normal(len(q)), 500, 8000)*0.6+0.25*np.sign(np.sin(2*np.pi*118*q)))*gate*np.minimum(1, (d-q)/0.03)
 S = T['SHOTS']
-for s in S[:5]: add(s['t'], thud(), -17)
+def tick(): q = k(0.09); return bp(R.standard_normal(len(q)), 2200, 9000)*np.exp(-q*70)+0.5*np.sin(2*np.pi*1900*q)*np.exp(-q*60)
+add(0, thud(), -17)
+for s in S:                                            # カード: 叩きつけ=打音 / 滑り込み=紙 + 風切り
+    for c in s['o'].get('cards', [])+([s['o']['card']] if 'card' in s['o'] else []):
+        pan = float(np.clip(c.get('fx', 0)/2600, -0.5, 0.5))
+        if c.get('slam'): add(c['at'], thud(), -14); add(c['at'], paper(0.25), -24, pan)
+        elif c.get('fx') or c.get('fy'): add(c['at']-0.06, paper(0.45), -21, pan); add(c['at']-0.10, whoosh(0.4), -26, pan); add(c['at']+0.38, thud(), -23)
+for p in T['BOARD']['pins']: pan = p['x']/1600; add(p['at'], paper(0.3), -20, pan); add(p['at']+0.10, tick(), -15, pan); add(p['at']+0.10, thud(), -13, pan)
+for a, b, at in T['BOARD']['lines']: add(at, whoosh(0.4), -25); add(at+0.38, tick(), -24)
+add(45.9, thud(), -15); add(48.15, thud(), -14); add(35.0, thud(), -17)
 for tr in T['TRANS']:
     a = tr['t']
     if tr['k'] == 'zoom': add(a-0.22, whoosh(), -19)
@@ -69,7 +78,7 @@ for tr in T['TRANS']:
     elif tr['k'] == 'tear': add(a, paper(), -15); add(a, boom(1.2), -13)
 for a in (12.2, 27.2): add(a, thud(), -15)
 for a in (58.55, 59.2): add(a, paper(0.4), -21)
-add(61.2, pen(), -21); add(63.93, boom(1.3), -11); add(68.05, thud(), -17)
+add(61.2, pen(), -21); add(63.93, boom(1.3), -11)
 for i in range(26): add(42.05+i*0.075, thud()[:4800]*np.linspace(1, 0, 4800), -25)
 add(END-2.0, riser(2.0), -13); add(END, boom(1.9), -4.5)
 sfx[round(T['LOGO']*SR):] = 0                         # ロゴ区間は 48kHz PCM の完全無音
