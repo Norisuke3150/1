@@ -1,0 +1,34 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="node_modules/maplibre-gl/dist/maplibre-gl.css">
+<style>body{margin:0;background:#123}#m{width:1920px;height:1080px}</style><div id="m"></div><canvas id="o" width="1920" height="1080" style="display:none"></canvas>
+<script type="module">
+import * as ML from './node_modules/maplibre-gl/dist/maplibre-gl.mjs';
+import { FPS, SHOTS } from './timeline.js'; import { SQ } from './geo.js';
+const L = (id, type, sl, paint, o = {}) => ({ id, type, source: 'o', 'source-layer': sl, paint, ...o });
+const roads = (id, cls, col, w) => [L(id, 'line', 'transportation', { 'line-color': col, 'line-width': ['interpolate', ['exponential', 1.6], ['zoom'], 8, w * 0.12, 12, w * 0.5, 16, w * 5] }, { filter: ['in', ['get', 'class'], ['literal', cls]], layout: { 'line-cap': 'round', 'line-join': 'round' } })];
+const style = { version: 8, light: { anchor: 'viewport', color: '#fff', intensity: 0.45, position: [1.3, 215, 38] }, sources: { o: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' } }, layers: [
+  { id: 'bg', type: 'background', paint: { 'background-color': '#cfc8b4' } },
+  L('lu', 'fill', 'landuse', { 'fill-color': ['match', ['get', 'class'], 'residential', '#d8d1bf', 'school', '#dccfa9', 'university', '#dccfa9', 'hospital', '#e0c3a4', '#d3ccb8'] }),
+  L('lc', 'fill', 'landcover', { 'fill-color': ['match', ['get', 'class'], 'wood', '#86967a', 'grass', '#a9b18d', 'farmland', '#bcbb98', '#b5b796'], 'fill-opacity': 0.85 }),
+  L('park', 'fill', 'park', { 'fill-color': '#9dab85', 'fill-opacity': 0.4 }), L('water', 'fill', 'water', { 'fill-color': '#1D3E63' }), L('ww', 'line', 'waterway', { 'line-color': '#3f6288', 'line-width': 1.4 }),
+  ...roads('r3', ['minor', 'service', 'track', 'path'], '#f4efe3', 1.0), ...roads('r2', ['tertiary', 'secondary'], '#fbf7ec', 2.0), ...roads('r1', ['primary', 'trunk', 'motorway'], '#e2b867', 2.8), ...roads('rail', ['rail'], '#5c6570', 0.8),
+  L('b', 'fill-extrusion', 'building', { 'fill-extrusion-color': '#efe8d8', 'fill-extrusion-height': ['max', 6, ['coalesce', ['get', 'render_height'], 6]], 'fill-extrusion-opacity': 1 }, { minzoom: 13 }) ] };
+const sq = { type: 'Feature', geometry: { type: 'Polygon', coordinates: [[...SQ, SQ[0]]] } }, cen = [(SQ[0][0] + SQ[2][0]) / 2, (SQ[0][1] + SQ[2][1]) / 2];
+const ss = (x) => x * x * (3 - 2 * x), lerp = (a, b, k) => a + (b - a) * k;
+const CAM = {
+  fly: (k) => { const e = ss(k); return { center: [lerp(135.79, cen[0], ss(Math.min(1, k * 1.25))), lerp(34.63, cen[1], ss(Math.min(1, k * 1.25)))], zoom: lerp(10.6, 15.1, e), pitch: lerp(8, 56, e), bearing: lerp(-16, 6, e) }; },
+  inside: (k) => ({ center: [lerp(cen[0] - 0.0012, cen[0] + 0.0004, k), cen[1] - 0.0004], zoom: lerp(15.35, 15.75, k), pitch: 58, bearing: lerp(10, 22, k) }) };
+const map = new ML.Map({ container: 'm', style, ...CAM.fly(0), fadeDuration: 0, renderWorldCopies: false, interactive: false, attributionControl: false, pixelRatio: 1, canvasContextAttributes: { preserveDrawingBuffer: true, antialias: true }, maxPitch: 70 });
+map.on('error', (e) => console.log('MAPERR', e.error?.message));
+window.ready = new Promise((r) => map.once('load', () => { map.addSource('sq', { type: 'geojson', data: sq });
+  map.addLayer({ id: 'sqf', type: 'fill', source: 'sq', paint: { 'fill-color': '#D4A24C', 'fill-opacity': 0.0 } }, 'b'); map.addLayer({ id: 'sql', type: 'line', source: 'sq', paint: { 'line-color': '#b3261e', 'line-width': 7, 'line-opacity': 0 } }, 'b'); r(); }));
+const o = document.getElementById('o'), g = o.getContext('2d');
+window.frames = (id) => { const s = SHOTS.find((x) => x.type === 'map' && x.src === id); return [Math.round(s.t * FPS), Math.round(s.end * FPS)]; };
+window.shot = async (id, k) => { const a = id === 'inside' ? 1 : Math.max(0, Math.min(1, (k - 0.7) / 0.25));
+  map.setPaintProperty('sql', 'line-opacity', a); map.setPaintProperty('sqf', 'fill-opacity', 0.28 * a); map.jumpTo(CAM[id](k)); await new Promise((r) => { map.once('idle', r); map.triggerRepaint(); });
+  const m = map.getCanvas(); g.filter = 'none'; g.drawImage(m, 0, 0, 1920, 1080); // ティルトシフト: 上下を段階的にぼかす
+  const p = map.getPitch() / 58; for (const [r, top, bot] of [[3, 0.40, 0.72], [7, 0.30, 0.82], [14, 0.18, 0.92]]) for (const [y0, y1, dir] of [[0, top, 1], [bot, 1, -1]]) {
+    const c = new OffscreenCanvas(1920, 1080), x = c.getContext('2d'); x.filter = `blur(${r * p}px)`; x.drawImage(m, 0, 0, 1920, 1080); x.filter = 'none'; x.globalCompositeOperation = 'destination-in';
+    const G = x.createLinearGradient(0, y0 * 1080, 0, y1 * 1080); G.addColorStop(dir > 0 ? 0 : 1, '#000'); G.addColorStop(dir > 0 ? 0.6 : 0.4, '#000'); G.addColorStop(dir > 0 ? 1 : 0, 'transparent'); x.fillStyle = G; x.fillRect(0, 0, 1920, 1080); g.drawImage(c, 0, 0); }
+  return o.toDataURL('image/jpeg', 0.95); };
+window.labels = (id, k) => { map.jumpTo(CAM[id](k)); return Object.fromEntries(Object.entries({ nara: [135.8048, 34.6851], tenri: [135.8374, 34.5966], cen }).map(([n, c]) => { const p = map.project(c); return [n, [p.x, p.y]]; })); };
+</script>

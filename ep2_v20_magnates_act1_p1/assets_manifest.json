@@ -1,0 +1,208 @@
+{
+ "photos": [
+  {
+   "id": "air1954",
+   "file": "Oyasato-yakata aerial view 1954.jpg",
+   "author": "Headquarters of Tenrikyo Church",
+   "license": "Public Domain",
+   "label": "1954年撮影 天理教教会本部（PD）",
+   "depth": true,
+   "px": 3840
+  },
+  {
+   "id": "stone",
+   "file": "Oyasato-yakata cornerstone laying ceremony.jpg",
+   "author": "Headquarters of Tenrikyo Church",
+   "license": "Public Domain",
+   "label": "1956年刊 天理教教会本部（PD）",
+   "depth": true,
+   "px": 3840
+  },
+  {
+   "id": "hondori56",
+   "file": "Tenri Hondoori 1956.jpg",
+   "author": "Headquarters of Tenrikyo Church",
+   "license": "Public Domain",
+   "label": "天理本通り 1956年 天理教教会本部（PD）",
+   "depth": true
+  },
+  {
+   "id": "gsi",
+   "file": "Oyasatoyakata Aerial Photo.jpg",
+   "author": "国土地理院",
+   "license": "国土地理院 帰属表示（Attribution）",
+   "label": "出典：国土地理院 空中写真を加工して作成",
+   "px": 3840
+  },
+  {
+   "id": "gsi2008",
+   "file": "Tenri city center area Aerial photograph.2008.jpg",
+   "author": "国土地理院",
+   "license": "国土地理院 帰属表示（Attribution）",
+   "label": "出典：国土地理院 空中写真（2008年）を加工して作成",
+   "px": 3840
+  },
+  {
+   "id": "skyview",
+   "file": "Aerial view of Tenri, Nara 2019-04-12.jpg",
+   "author": "Dick Thomas Johnson",
+   "license": "CC BY 2.0",
+   "label": "Dick Thomas Johnson（CC BY 2.0）"
+  },
+  {
+   "id": "hq",
+   "file": "Tenrikyo, sede central en la ciudad de Tenri.jpg",
+   "author": "Kalagard",
+   "license": "CC0 1.0",
+   "label": "Kalagard（CC0）",
+   "depth": true
+  },
+  {
+   "id": "hq2",
+   "file": "Tenri headquarters by Immanuelle 2720.jpg",
+   "author": "Immanuelle",
+   "license": "CC BY 4.0",
+   "label": "Immanuelle（CC BY 4.0）",
+   "depth": true
+  },
+  {
+   "id": "north",
+   "file": "Tenrikyo Church Headquarters North Worship Hall.jpg",
+   "author": "Roy Forbes",
+   "license": "CC BY 3.0",
+   "label": "Roy Forbes（CC BY 3.0）",
+   "depth": true,
+   "px": 1280
+  },
+  {
+   "id": "hospital",
+   "file": "Tenri Hospital 01.JPG",
+   "author": "あばさー",
+   "license": "Public Domain",
+   "label": "あばさー（PD）",
+   "depth": true
+  },
+  {
+   "id": "univ",
+   "file": "Tenri University Hall No.4.JPG",
+   "author": "あばさー",
+   "license": "Public Domain",
+   "label": "あばさー（PD）",
+   "depth": true
+  },
+  {
+   "id": "univ2",
+   "file": "Tenri University building by Immanuelle 2713.jpg",
+   "author": "Immanuelle",
+   "license": "CC BY 4.0",
+   "label": "Immanuelle（CC BY 4.0）"
+  },
+  {
+   "id": "museum",
+   "file": "Tenri sanko-kan02s3872.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "label": "663highland（CC BY 2.5）",
+   "depth": true
+  },
+  {
+   "id": "doyusha",
+   "file": "Tenrikyo Doyusha Head Office.JPG",
+   "author": "あばさー",
+   "license": "Public Domain",
+   "label": "あばさー（PD）",
+   "depth": true
+  },
+  {
+   "id": "cityhall",
+   "file": "Tenri City Hall on 18th May 2025.jpg",
+   "author": "Tokumeigakarinoaoshima",
+   "license": "CC0 1.0",
+   "label": "Tokumeigakarinoaoshima（CC0）",
+   "depth": true
+  },
+  {
+   "id": "bookstore",
+   "file": "Oyasato Bookstore in Tenri.jpg",
+   "author": "Kuroshiononeko",
+   "license": "CC0 1.0",
+   "label": "Kuroshiononeko（CC0）",
+   "depth": true
+  },
+  {
+   "id": "street1",
+   "file": "Tenri 20180105093237 (43010794215).jpg",
+   "author": "inunami",
+   "license": "CC BY 2.0",
+   "label": "inunami（CC BY 2.0）"
+  },
+  {
+   "id": "street2",
+   "file": "Tenri 20180105095005 (42106530590).jpg",
+   "author": "inunami",
+   "license": "CC BY 2.0",
+   "label": "inunami（CC BY 2.0）"
+  },
+  {
+   "id": "street3",
+   "file": "Tenri 20180105100500 (43867117632).jpg",
+   "author": "inunami",
+   "license": "CC BY 2.0",
+   "label": "inunami（CC BY 2.0）"
+  },
+  {
+   "id": "station",
+   "file": "JR Tenri Station A.jpg",
+   "author": "Douglas P. Perkins",
+   "license": "CC BY 3.0",
+   "label": "Douglas P. Perkins（CC BY 3.0）"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8449431",
+   "fps": 25,
+   "title": "A blueprint on the table"
+  },
+  {
+   "id": "6281080",
+   "fps": 24,
+   "title": "Video of floor plan drawings"
+  },
+  {
+   "id": "10810477",
+   "fps": 30,
+   "title": "Construction site workers"
+  },
+  {
+   "id": "7033786",
+   "fps": 25,
+   "title": "A ticking clock"
+  },
+  {
+   "id": "6549976",
+   "fps": 25,
+   "title": "Looking among files"
+  },
+  {
+   "id": "10793661",
+   "fps": 24,
+   "title": "Slow motion of people on street in city"
+  }
+ ],
+ "pdfs": [
+  {
+   "id": "masterplan",
+   "url": "https://www.city.tenri.nara.jp/material/files/group/64/44823194.pdf",
+   "title": "天理市都市計画マスタープラン（第2次）",
+   "author": "天理市",
+   "license": "著作権法第32条に基づく引用（無改変表示・出所明示）",
+   "label": "出典：天理市都市計画マスタープラン（第2次・2013年）",
+   "pages": [
+    1,
+    41,
+    73
+   ]
+  }
+ ]
+}
