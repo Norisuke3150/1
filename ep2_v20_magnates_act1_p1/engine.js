@@ -60,7 +60,7 @@ export function text(s, x, y, font, fill = '#fff', o = {}) {
   g.save(); g.globalAlpha = o.a ?? 1; g.font = font; g.letterSpacing = (o.ls ?? 0) + 'px'; g.textAlign = o.al ?? 'left'; g.textBaseline = o.bl ?? 'alphabetic';
   if (o.sh !== 0) { g.shadowColor = `rgba(0,0,0,${o.sh ?? 0.6})`; g.shadowBlur = o.sb ?? 14; g.shadowOffsetY = 2; } g.fillStyle = fill; g.fillText(s, x, y); const w = g.measureText(s).width; g.restore(); return w;
 }
-export function credit(s, dark, plate) { if (!s) return; if (plate) { g.save(); g.font = NS(500, 19); const w = g.measureText(s).width; g.fillStyle = 'rgba(13,17,20,.82)'; g.fillRect(W * 0.95 - w - 12, H * 0.95 - 23, w + 24, 34); g.restore(); } text(s, W * 0.95, H * 0.95, NS(500, 19), dark ? '#26313a' : 'rgba(255,255,255,.95)', { al: 'right', sh: dark ? 0 : 0.95, sb: 7 }); }
+export function credit(s, dark, plate) { if (!s) return; if (plate) { g.save(); g.font = NS(500, 19); const w = g.measureText(s).width; g.fillStyle = `rgba(13,17,20,${plate})`; g.fillRect(W * 0.95 - w - 12, H * 0.95 - 23, w + 24, 34); g.restore(); } text(s, W * 0.95, H * 0.95, NS(500, 19), dark ? '#26313a' : 'rgba(255,255,255,.95)', { al: 'right', sh: dark ? 0 : 0.95, sb: 7 }); }
 export function subtitle(lines, a = 1, plate = 0.6) {
   g.save(); g.globalAlpha = a; g.font = NS(700, 50); g.letterSpacing = '2px'; g.textAlign = 'center'; g.textBaseline = 'middle';
   const n = lines.length, lh = 68, y0 = 938 - (n - 1) * lh;

@@ -4,7 +4,7 @@
 Wikimediaの 429 は Retry-After を守って待つ。CC BY-SA だけの写真は取得時に止める。"""
 import argparse, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 Image.MAX_IMAGE_PIXELS = None
 D = Path(__file__).resolve().parent; A = D/'assets'; RAW = D/'work/raw'; RAW.mkdir(parents=True, exist_ok=True)
 UA = 'kozo-asset-prep/1.0 (documentary asset script)'
@@ -41,8 +41,10 @@ if 'photos' in STEPS:
         raw = RAW/f"{p['id']}{Path(n).suffix.lower()}"; q = urllib.parse.quote(n)
         if not raw.exists(): raw.write_bytes(get(f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{p.get('px', 1920)}px-{q}"))
         im = ImageOps.exif_transpose(Image.open(raw)).convert('RGB'); size = im.size
+        if p.get('blur'):  # 車のナンバーなどを判読できないようにする(比率 x0,y0,x1,y1)
+            bx = [round(v*size[i%2]) for i, v in enumerate(p['blur'])]; im.paste(im.crop(bx).filter(ImageFilter.GaussianBlur(size[0]/110)), bx[:2])
         im.thumbnail((5200, 5200) if p['id'].startswith('gsi') else (3200, 3200), Image.LANCZOS); im.save(out, quality=93)
-        print(p['id'], size, '->', im.size, flush=True); time.sleep(12)
+        print(p['id'], size, '->', im.size, flush=True); time.sleep(3)
 if 'videos' in STEPS:
     (A/'video').mkdir(parents=True, exist_ok=True)
     for v in MAN['videos']:
@@ -82,7 +84,7 @@ if 'credits' in STEPS:
     c = []
     for p in MAN['photos']:
         L = p['license']; c.append({'id': p['id'], 'title': p['file'], 'author': p['author'], 'source': 'https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(p['file'].replace(' ', '_')), 'license': L,
-          'license_url': 'https://creativecommons.org/'+LIC[L]+'/' if L in LIC else None, 'modified': 'トリミング・色調補正・ズーム/視差処理'})
+          'license_url': 'https://creativecommons.org/'+LIC[L]+'/' if L in LIC else None, 'modified': 'トリミング・色調補正・ズーム/視差処理' + ('・ナンバーのぼかし' if p.get('blur') else '')})
     for v in MAN['videos']: c.append({'id': 'px_'+v['id'], 'title': v['title'], 'author': 'Pexels', 'source': f"https://www.pexels.com/video/{v['id']}/", 'license': 'Pexels License', 'license_url': 'https://www.pexels.com/license/', 'modified': 'トリミング・色調補正（画面に「イメージ」表記）'})
     for d in MAN['pdfs']: c.append({'id': d['id'], 'title': d['title'], 'author': d['author'], 'source': d['url'], 'license': d['license'], 'license_url': None, 'modified': '無改変（ハイライトは別レイヤー）'})
     c.append({'id': 'map', 'title': 'OpenFreeMap / OpenMapTiles', 'author': '© OpenStreetMap contributors', 'source': 'https://openfreemap.org/', 'license': 'ODbL 1.0', 'license_url': 'https://www.openstreetmap.org/copyright', 'modified': '配色変更・ティルトシフト'})

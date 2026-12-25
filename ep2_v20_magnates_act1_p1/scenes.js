@@ -1,6 +1,6 @@
 import { FPS, W, H, END, LOGO, DUR, SHOTS, TRANS, SUBS, SITES } from './timeline.js';
 import { cv, g, C, clamp, lerp, ss, out, rng, layer, NS, NF, img, parallax, flat, grade, finish, text, credit, subtitle, TR, tear } from './engine.js';
-import { HALF, STEP, place, GEO } from './geo.js';
+import { HALF, STEP, place, GEO, ROOFS } from './geo.js';
 const MAN = await (await fetch('assets_manifest.json')).json(), LAB = Object.fromEntries([...MAN.photos, ...MAN.pdfs].map((p) => [p.id, p.label]));
 const json = async (u) => { const r = await fetch(u); return r.ok ? r.json() : null; };
 const MAPL = await json('work/map/labels.json'), HL = await json('highlight.json');
@@ -11,33 +11,37 @@ const rect = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
 const shade = (side = 'l', a = 0.72, w = 1000) => { const G = side === 'l' ? g.createLinearGradient(0, 0, w, 0) : g.createLinearGradient(W, 0, W - w, 0); G.addColorStop(0, `rgba(13,17,20,${a})`); G.addColorStop(1, 'rgba(13,17,20,0)'); g.fillStyle = G; g.fillRect(0, 0, W, H); };
 // 大きな数字(明朝) + 単位
 function big(t, [n, at, unit], x = 150, y = 560, size = 250) { const k = out((t - at) / 0.35); if (k <= 0) return; g.save(); g.translate(x, y); const z = lerp(1.18, 1, k) + 0.012 * (t - at); g.scale(z, z);
-  const w = text(n, 0, 0, NF(800, size), '#fff', { a: k, sb: 34, sh: 0.7 }); if (unit) text(unit, w + 14, 0, NF(700, size * 0.36), C.gold, { a: k, sb: 20 }); rect(4, 40, 220 * k, 6, C.gold); g.restore(); }
+  const w = text(n, 0, 0, NF(800, size), '#fff', { a: k, sb: 34, sh: 0.7 }); if (unit) text(unit, w + 14, 0, NF(800, size * 0.36), '#ffd487', { a: k, sb: 22, sh: 0.95 }); rect(4, 40, 220 * k, 6, C.gold); g.restore(); }
 function tag(t, [s, at], x = 110, y = 176) { const k = out((t - at) / 0.22); if (k <= 0) return; g.font = NS(700, 54); const w = s.length * 58 + 74; g.save(); g.globalAlpha = k; rect(x, y - 54, w * k, 84, C.sub); rect(x, y - 54, 9, 84, C.gold); g.restore(); text(s, x + 40, y + 8, NS(700, 54), '#fff', { a: k, sh: 0, ls: 3 }); }
 function note(t, [s, at], x = 110, y = 150) { const k = ss(t, at, at + 0.3); if (k > 0) { rect(x, y - 30, 5, 40, C.gold); text(s, x + 22, y + 2, NS(600, 34), '#fff', { a: k, sh: 0.9 }); } }
 
 // ---- 国土地理院 空中写真(実写) + 重ね描き ----
+const AIR = {}; // 色を整えた写真。最新写真は端をぼかし、外側は2008年の写真でつなぐ
+async function air(id) { if (AIR[id]) return AIR[id]; const im = await img(`assets/photos/${id}.jpg`), w = im.naturalWidth, h = im.naturalHeight; return (AIR[id] = layer(w, h, (x) => { x.filter = id === 'gsi' ? 'contrast(1.16) saturate(1.2)' : 'brightness(1.22) contrast(.94) saturate(.85)'; x.drawImage(im, 0, 0); x.filter = 'none';
+  if (id === 'gsi') { x.globalCompositeOperation = 'destination-in'; for (const v of [0, 1]) { const G = x.createLinearGradient(0, 0, v ? 0 : w, v ? h : 0); G.addColorStop(0, 'transparent'); G.addColorStop(0.045, '#000'); G.addColorStop(0.955, '#000'); G.addColorStop(1, 'transparent'); x.fillStyle = G; x.fillRect(0, 0, w, h); } } })); }
 async function aerial(id, cx, cy, span, rot = 0, over) { // 画面中心[m], 画面横幅[m]
-  const im = await img(`assets/photos/${id}.jpg`), G = GEO[id], s = W / span; g.save(); g.translate(W / 2, H / 2); g.rotate(rot); g.scale(s, s); g.translate(-cx, -cy);
-  g.save(); g.rotate(G.rot); g.scale(1 / G.ppm, 1 / G.ppm); g.imageSmoothingQuality = 'high'; g.drawImage(im, -G.cx, -G.cy); g.restore(); over?.(1 / s); g.restore(); }
+  const L = []; for (const n of id === 'gsi' && span > 700 ? ['gsi2008', 'gsi'] : [id]) L.push([await air(n), GEO[n]]); const s = W / span; g.save(); g.translate(W / 2, H / 2); g.rotate(rot); g.scale(s, s); g.translate(-cx, -cy);
+  for (const [im, G] of L) { g.save(); g.rotate(G.rot); g.scale(1 / G.ppm, 1 / G.ppm); g.imageSmoothingQuality = 'high'; g.drawImage(im, -G.cx, -G.cy); g.restore(); } over?.(1 / s); g.restore(); }
 function sqLine(px, k, a = 1) { const c = [[1, 1], [-1, 1], [-1, -1], [1, -1], [1, 1]].map((p) => p.map((v) => v * HALF)); for (const [w, st] of [[16, `rgba(13,17,20,${0.45 * a})`], [7, `rgba(240,190,90,${a})`]]) { g.lineWidth = w * px; g.strokeStyle = st; g.lineJoin = 'miter'; g.beginPath(); g.moveTo(...c[0]);
   for (let i = 0; i < 4; i++) { const u = clamp(k * 4 - i); if (u > 0) g.lineTo(lerp(c[i][0], c[i + 1][0], u), lerp(c[i][1], c[i + 1][1], u)); } g.stroke(); } }
 const bw = STEP * 0.8, bd = STEP * 0.62;
 function plots(px, prog, lit = 0, glow = 1) { PLAN.forEach((b, i) => { const a = ss(prog * 68, i, i + 5); if (!a) return; const v = b.id[0] === 'E' || b.id[0] === 'W', w = v ? bd : bw, h = v ? bw : bd, [x, y] = b.p, on = lit > (ORDER[b.id] ?? 99);
   g.globalAlpha = a; if (on) { g.shadowColor = `rgba(255,205,110,${glow})`; g.shadowBlur = 16; g.fillStyle = '#eebc58'; g.fillRect(x - w / 2, y - h / 2, w, h); g.shadowBlur = 0; g.lineWidth = 2 * px; g.strokeStyle = '#fff6dd'; g.strokeRect(x - w / 2, y - h / 2, w, h); }
   else { g.fillStyle = 'rgba(255,255,255,.2)'; g.fillRect(x - w / 2, y - h / 2, w, h); g.lineWidth = 2.6 * px; g.setLineDash([8 * px, 6 * px]); g.strokeStyle = '#fff'; g.strokeRect(x - w / 2, y - h / 2, w, h); g.setLineDash([]); } g.globalAlpha = 1; }); }
+function roofs(px, t, at) { ROOFS.forEach(([a, b, c, d], i) => { const q = out((t - at - i * 0.075) / 0.35); if (q <= 0) return; g.save(); g.globalAlpha = q; g.shadowColor = 'rgba(255,205,110,1)'; g.shadowBlur = 26; g.fillStyle = 'rgba(238,184,80,.78)'; g.fillRect(a, b, c - a, d - b); g.restore(); }); }
 const onAir = (px, s, x, y, size, col = '#fff', al = 'center') => { g.save(); g.translate(x, y); g.scale(px, px); text(s, 0, 0, NF(800, size), col, { al, bl: 'middle', sb: 24, sh: 0.95 }); g.restore(); };
 const GSI = {
   close: (t, k) => aerial('gsi', 0, 40, lerp(560, 470, k), 0.12),
-  square: async (t, k, s) => { const span = lerp(1750, 2050, ss(k, 0, 1)); await aerial('gsi', 0, 60, span, lerp(-0.05, 0.03, k), (px) => {
+  square: async (t, k, s) => { const span = lerp(2120, 2300, ss(k, 0, 1)); await aerial('gsi', 0, 122, span, lerp(-0.035, 0.012, k), (px) => {
       rect(-4000, -4000, 8000, 8000, `rgba(13,17,20,${0.16 * ss(t, 7.9, 8.4)})`); sqLine(px, ss(t, 5.35, 6.7));
-      const a = ss(t, 6.1, 6.45) * (1 - ss(t, 7.8, 8.05)); if (a > 0) { g.globalAlpha = a; onAir(px, '872m', 0, -HALF - 62 * px, 96, '#ffd98c'); g.save(); g.translate(HALF + 62 * px, 0); g.rotate(Math.PI / 2); onAir(px, '872m', 0, 0, 96, '#ffd98c'); g.restore(); g.globalAlpha = 1; }
+      const a = ss(t, 6.1, 6.45) * (1 - ss(t, 7.8, 8.05)); if (a > 0) { g.globalAlpha = a; onAir(px, '872m', 0, -HALF + 74 * px, 96, '#ffd98c'); g.save(); g.translate(HALF + 62 * px, 0); g.rotate(Math.PI / 2); onAir(px, '872m', 0, 0, 96, '#ffd98c'); g.restore(); g.globalAlpha = 1; }
       for (let i = 0; i < 16; i++) { const q = out((t - 8.12 - i * 0.065) / 0.22); if (q <= 0) continue; const c = 218, x = -HALF + (i % 4) * c, y = -HALF + (i >> 2) * c, m = 8 + 30 * (1 - q); g.globalAlpha = q; rect(x + m, y + m, c - 2 * m, c - 2 * m, (i + (i >> 2)) % 2 ? 'rgba(29,62,99,.42)' : 'rgba(212,162,76,.40)'); g.lineWidth = 2.5 * px; g.strokeStyle = 'rgba(255,255,255,.9)'; g.strokeRect(x + m, y + m, c - 2 * m, c - 2 * m); g.globalAlpha = 1; } });
-    if (t > 8.9) { shade('l', 0.8 * ss(t, 8.9, 9.3), 900); note(t, ['1マス＝東京ドーム1個分の面積', 9.1], 110, 420); big(t, ['16', 9.0, '個分'], 105, 360, 210); } },
-  ring: async (t, k) => { await aerial('gsi', 0, 60, lerp(1900, 1650, k), lerp(0.06, -0.03, k), (px) => { rect(-4000, -4000, 8000, 8000, 'rgba(13,17,20,.22)'); plots(px, ss(t, 17.5, 19.4)); const a = ss(t, 17.7, 18.1); g.globalAlpha = a; onAir(px, '68棟', 0, -30, 190, '#fff'); g.globalAlpha = 1; }); note(t, ['計画の配置（模式的に重ねたもの）', 17.8], 110, 130); },
-  school: async (t, k) => { const [x, y] = place('S', -2); await aerial('gsi', x, y - 20, lerp(430, 360, k), 0.03, (px) => { g.lineWidth = 8 * px; g.strokeStyle = '#ffd98c'; g.strokeRect(x - 34, y - 26, 68, 52); }); tag(t, ['小学校', 23.45]); },
-  y2008: async (t, k) => { await aerial('gsi2008', 40, 40, lerp(1500, 1150, ss(k, 0, 1)), lerp(0.03, -0.03, k), (px) => rect(-4000, -4000, 8000, 8000, 'rgba(13,17,20,.14)')); shade('l', 0.82, 1250);
+    if (t > 8.9) { shade('l', 0.8 * ss(t, 8.9, 9.3), 900); note(t, ['1マス＝東京ドーム1個分', 9.1], 110, 452); big(t, ['16', 9.0, '個分'], 105, 360, 210); } },
+  ring: async (t, k) => { await aerial('gsi', 0, 122, lerp(2320, 2200, k), lerp(0.03, -0.012, k), (px) => { rect(-4000, -4000, 8000, 8000, 'rgba(13,17,20,.22)'); plots(px, ss(t, 17.5, 19.4)); const a = ss(t, 17.7, 18.1); g.globalAlpha = a; onAir(px, '68棟', 0, -30, 190, '#fff'); g.globalAlpha = 1; }); note(t, ['計画の配置（模式的に重ねたもの）', 17.8], 110, 130); },
+  school: async (t, k) => { const [x, y] = place('S', -2); await aerial('gsi', x, y - 20, lerp(430, 360, k), 0.03, (px) => { g.lineWidth = 8 * px; g.strokeStyle = '#ffd98c'; g.strokeRect(x - 26, y - 27, 52, 40); }); tag(t, ['小学校', 23.45]); },
+  y2008: async (t, k) => { await aerial('gsi2008', 40, 40, lerp(2100, 1500, ss(k, 0, 1)), lerp(0.03, -0.03, k), (px) => rect(-4000, -4000, 8000, 8000, 'rgba(13,17,20,.14)')); shade('l', 0.74, 1400);
     if (t < 48.15) { big(t, ['2005', 45.9, '年10月'], 120, 560, 250); note(t, ['最後の棟が完成', 46.4], 126, 660); } else { const n = Math.round(21 * ss(t, 48.2, 49.7)); big(t, [String(n), 48.15, '年間'], 120, 560, 290); note(t, [`2005年 → ${2005 + n}年`, 48.2], 126, 670); } },
-  final: async (t, k) => { await aerial('gsi', 0, lerp(20, 60, k), lerp(900, 2050, ss(k, 0, 1)), lerp(0.1, -0.02, k), (px) => { rect(-4000, -4000, 8000, 8000, `rgba(13,17,20,${lerp(0.05, 0.34, k)})`); plots(px, ss(t, 86.8, 88.6), 26 * ss(t, 88.0, 90.0)); }); },
+  final: async (t, k) => { await aerial('gsi', 0, lerp(20, 146, k), lerp(900, 2420, ss(k, 0, 1)), lerp(0.08, -0.012, k), (px) => { rect(-4000, -4000, 8000, 8000, `rgba(13,17,20,${lerp(0.05, 0.34, k)})`); plots(px, ss(t, 86.8, 88.6)); roofs(px, t, 88.0); }); },
 };
 // ---- 2D模式図(20%以内) ----
 async function diagram(kind, t, k, s) {
@@ -75,8 +79,8 @@ const DOC = {
 async function mapShot(id, t, k, s) { const n = Math.min(Math.round((t - s.t) * FPS), Math.round(s.end * FPS) - Math.round(s.t * FPS) - 1); let im; try { im = await img(`work/map/${id}/${String(n).padStart(4, '0')}.jpg`, false); } catch { rect(0, 0, W, H, '#cfc8b4'); return; } g.drawImage(im, 0, 0);
   const L = MAPL?.[id]?.[n]; if (id === 'fly' && L) { const pin = (p, s, a) => { if (a <= 0 || p[0] < 60 || p[0] > W - 60 || p[1] < 60) return; g.save(); g.globalAlpha = a; g.fillStyle = '#b3261e'; g.beginPath(); g.arc(...p, 10, 0, 7); g.fill(); g.lineWidth = 4; g.strokeStyle = '#fff'; g.stroke(); text(s, p[0] + 24, p[1] + 15, NS(700, 44), '#fff', { sh: 0.95, sb: 12 }); g.restore(); }; pin(L.nara, '奈良市', 1 - ss(t, 3.2, 3.7)); pin(L.tenri, '天理市', 1 - ss(t, 3.7, 4.2)); }
   if (id === 'inside') { shade('l', 0.72, 1100); big(t, ['約17', 66.6, '%'], 110, 520, 240); note(t, ['枠の中に残る 民間地と商店街', 66.9], 116, 620); } }
-async function panel(t, k) { const P = [['hq2', 79.45, '教団'], ['cityhall', 79.75, '市役所'], ['street2', 80.05, '住民']], w = W / 3; rect(0, 0, W, H, C.bg);
-  for (const [i, [id, at, s]] of P.entries()) { const u = out((t - at) / 0.35); if (u <= 0) continue; const y = (i % 2 ? 1 : -1) * H * (1 - u); g.save(); g.beginPath(); g.rect(i * w + 4, y, w - 8, H); g.clip(); flat(await img(`assets/photos/${id}.jpg`), k, [i === 1 ? 0.45 : 0.5, 0.5, 1.05], [0.5, 0.48, 1.13], i * w, y, w, H); g.restore(); tag(t, [s, at + 0.2], i * w + 60, 176); } }
+async function panel(t, k) { const P = [['hq', 79.45, '教団'], ['cityhall', 79.75, '市役所'], ['bookstore', 80.05, '住民']], w = W / 3; rect(0, 0, W, H, C.bg);
+  for (const [i, [id, at, s]] of P.entries()) { const u = out((t - at) / 0.35); if (u <= 0) continue; const y = (i % 2 ? 1 : -1) * H * (1 - u); g.save(); g.beginPath(); g.rect(i * w + 4, y, w - 8, H); g.clip(); flat(await img(`assets/photos/${id}.jpg`), k, [[0.29, 0.47, 0.62][i], [0.36, 0.42, 0.42][i], i ? 1.05 : 1.3], [[0.30, 0.47, 0.60][i], [0.34, 0.40, 0.40][i], i ? 1.13 : 1.4], i * w, y, w, H); g.restore(); tag(t, [s, at + 0.2], i * w + 60, 176); } }
 const SMOKE = layer(480, 270, (x) => { const r = rng(5); for (let i = 0; i < 60; i++) { const X = r() * 480, Y = r() * 270, R = 40 + r() * 90, G = x.createRadialGradient(X, Y, 0, X, Y, R); G.addColorStop(0, 'rgba(60,92,130,.10)'); G.addColorStop(1, 'rgba(60,92,130,0)'); x.fillStyle = G; x.fillRect(0, 0, 480, 270); } });
 function black(t) { rect(0, 0, W, H, C.bg); const u = t - END; g.save(); g.globalAlpha = 0.5 * ss(t, END + 0.2, LOGO); g.drawImage(SMOKE, -200 + 40 * u, -120, W + 400, H + 240); g.restore(); }
 // 発光ロゴ: 未完の正方形 + 構造PRESS
@@ -89,12 +93,12 @@ const MONO = new Set(['air1954', 'stone', 'hondori56']);
 async function draw(s, t) {
   const k = clamp((t - s.t) / (s.end - s.t)), o = s.o; let cr = LAB[s.src];
   if (s.type === 'photo') { if (MAN.photos.find((p) => p.id === s.src).depth) await parallax(s.src, k, o.a, o.b, o.par); else flat(await img(`assets/photos/${s.src}.jpg`), k, o.a, o.b); grade(MONO.has(s.src)); if (o.big) { shade('l'); big(t, o.big); } if (o.tag) tag(t, o.tag); if (o.note) note(t, o.note); }
-  else if (s.type === 'video') { const z = lerp(1.02, 1.08, k), n = Math.round((t - s.t) * FPS); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.drawImage(await img(`work/vf/${s.src}/${String(Math.max(0, n)).padStart(4, '0')}.jpg`, false), -W / 2, -H / 2, W, H); g.restore(); grade(); cr = 'イメージ（Pexels）'; }
+  else if (s.type === 'video') { const z = lerp(1.02, 1.08, k), n = Math.round((t - s.t) * FPS); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); if (o.gain) g.filter = `brightness(${o.gain})`; g.drawImage(await img(`work/vf/${s.src}/${String(Math.max(0, n)).padStart(4, '0')}.jpg`, false), -W / 2, -H / 2, W, H); g.restore(); grade(); cr = 'イメージ（Pexels）'; }
   else if (s.type === 'gsi') { await GSI[s.src](t, k, s); cr = LAB[s.src === 'y2008' ? 'gsi2008' : 'gsi']; }
   else if (s.type === 'map') { await mapShot(s.src, t, k, s); cr = '© OpenStreetMap contributors / OpenMapTiles / OpenFreeMap'; }
   else if (s.type === 'diagram') { await diagram(s.src, t, k, s); cr = '各棟の竣工状況をもとに作成'; }
   else if (s.type === 'doc') { await DOC[s.src](t, k); cr = LAB.masterplan; }
-  else if (s.type === 'panel') { await panel(t, k); grade(); cr = 'Immanuelle（CC BY 4.0）／Tokumeigakarinoaoshima（CC0）／inunami（CC BY 2.0）'; }
+  else if (s.type === 'panel') { await panel(t, k); grade(); cr = 'Kalagard（CC0）／Tokumeigakarinoaoshima（CC0）／Kuroshiononeko（CC0）'; }
   else if (s.type === 'black') { black(t); cr = ''; } else { logo(t); cr = ''; }
   return cr;
 }
@@ -104,7 +108,7 @@ window.frame = async (f) => {
   let old = null; if (tr?.k === 'tear') { await draw(SHOTS[s.i - 1], s.t - 0.001); hold.getContext('2d').drawImage(cv, 0, 0); old = hold; }
   g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; const cr = await draw(s, t), body = s.type !== 'black' && s.type !== 'logo';
   if (old) tear(old, clamp((t - tr.t) / tr.d)); else if (tr) TR[tr.k](tr.k === 'zoom' ? (t - tr.t) / (tr.d / 2) : clamp((t - tr.t) / tr.d), tr, f);
-  finish(f, s.type === 'diagram' || s.type === 'doc' ? 0.35 : 0.75); credit(cr, s.type === 'diagram', s.type === 'doc');
+  finish(f, s.type === 'diagram' || s.type === 'doc' ? 0.35 : 0.75); credit(cr, s.type === 'diagram', s.type === 'diagram' ? 0 : s.type === 'doc' ? 0.82 : 0.5);
   if (body) { const c = SUBS.find(([a, b]) => t >= a - 0.001 && t < b); if (c) subtitle(c.slice(2), 1, s.type === 'doc' ? 0.9 : 0.6); }
   return cv.toDataURL('image/jpeg', 0.96);
 };

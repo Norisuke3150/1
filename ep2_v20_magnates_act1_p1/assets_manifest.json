@@ -43,36 +43,12 @@
    "px": 3840
   },
   {
-   "id": "skyview",
-   "file": "Aerial view of Tenri, Nara 2019-04-12.jpg",
-   "author": "Dick Thomas Johnson",
-   "license": "CC BY 2.0",
-   "label": "Dick Thomas Johnson（CC BY 2.0）"
-  },
-  {
    "id": "hq",
    "file": "Tenrikyo, sede central en la ciudad de Tenri.jpg",
    "author": "Kalagard",
    "license": "CC0 1.0",
    "label": "Kalagard（CC0）",
    "depth": true
-  },
-  {
-   "id": "hq2",
-   "file": "Tenri headquarters by Immanuelle 2720.jpg",
-   "author": "Immanuelle",
-   "license": "CC BY 4.0",
-   "label": "Immanuelle（CC BY 4.0）",
-   "depth": true
-  },
-  {
-   "id": "north",
-   "file": "Tenrikyo Church Headquarters North Worship Hall.jpg",
-   "author": "Roy Forbes",
-   "license": "CC BY 3.0",
-   "label": "Roy Forbes（CC BY 3.0）",
-   "depth": true,
-   "px": 1280
   },
   {
    "id": "hospital",
@@ -91,26 +67,11 @@
    "depth": true
   },
   {
-   "id": "univ2",
-   "file": "Tenri University building by Immanuelle 2713.jpg",
-   "author": "Immanuelle",
-   "license": "CC BY 4.0",
-   "label": "Immanuelle（CC BY 4.0）"
-  },
-  {
    "id": "museum",
    "file": "Tenri sanko-kan02s3872.jpg",
    "author": "663highland",
    "license": "CC BY 2.5",
    "label": "663highland（CC BY 2.5）",
-   "depth": true
-  },
-  {
-   "id": "doyusha",
-   "file": "Tenrikyo Doyusha Head Office.JPG",
-   "author": "あばさー",
-   "license": "Public Domain",
-   "label": "あばさー（PD）",
    "depth": true
   },
   {
@@ -134,28 +95,22 @@
    "file": "Tenri 20180105093237 (43010794215).jpg",
    "author": "inunami",
    "license": "CC BY 2.0",
-   "label": "inunami（CC BY 2.0）"
+   "label": "inunami（CC BY 2.0）",
+   "depth": true,
+   "blur": [
+    0.362,
+    0.655,
+    0.41,
+    0.7
+   ]
   },
   {
    "id": "street2",
    "file": "Tenri 20180105095005 (42106530590).jpg",
    "author": "inunami",
    "license": "CC BY 2.0",
-   "label": "inunami（CC BY 2.0）"
-  },
-  {
-   "id": "street3",
-   "file": "Tenri 20180105100500 (43867117632).jpg",
-   "author": "inunami",
-   "license": "CC BY 2.0",
-   "label": "inunami（CC BY 2.0）"
-  },
-  {
-   "id": "station",
-   "file": "JR Tenri Station A.jpg",
-   "author": "Douglas P. Perkins",
-   "license": "CC BY 3.0",
-   "label": "Douglas P. Perkins（CC BY 3.0）"
+   "label": "inunami（CC BY 2.0）",
+   "depth": true
   }
  ],
  "videos": [
@@ -163,11 +118,6 @@
    "id": "8449431",
    "fps": 25,
    "title": "A blueprint on the table"
-  },
-  {
-   "id": "6281080",
-   "fps": 24,
-   "title": "Video of floor plan drawings"
   },
   {
    "id": "10810477",
