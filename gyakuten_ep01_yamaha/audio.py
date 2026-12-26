@@ -1,12 +1,16 @@
 """ナレーション(章ごとに音量をそろえる) + 自作の静かなピアノ風BGM + 効果音 -> work/mix.wav (-14 LUFS)"""
 import json,subprocess,re,numpy as np,soundfile as sf
-SR=48000;W='work/';T=json.load(open(W+'timeline.json'));C=json.load(open(W+'cues.json'));N=int(T['total']*SR)
+SR=48000;W='work/';T=json.load(open(W+'timeline.json'));C=json.load(open(W+'cues.json'));SPEED=1.15  # 全体の速さ。src/render.mjs と同じ値にする
+T['total']/=SPEED;T['off']={k:v/SPEED for k,v in T['off'].items()}
+for l in T['lines']: l['s']/=SPEED;l['e']/=SPEED;l['chunks']=[[c,a/SPEED,b/SPEED] for c,a,b in l['chunks']]
+for c in C['cards']: c['s']/=SPEED
+C['sc']=[[i,s/SPEED,t] for i,s,t in C['sc']];N=int(T['total']*SR)
 def lufs(p):
     e=subprocess.run(['ffmpeg','-hide_banner','-i',p,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1]),float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',e)[-1])
 nar=np.zeros(N,np.float32);G={}
 for b in T['order']:
-    subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',f'{W}nar/{b}.wav','-af','highpass=f=60,aresample=48000','-c:a','pcm_f32le',W+'t.wav'],check=True)
+    subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',f'{W}nar/{b}.wav','-af',f'highpass=f=60,aresample=48000,atempo={SPEED}','-c:a','pcm_f32le',W+'t.wav'],check=True)
     x,_=sf.read(W+'t.wav',dtype='float32');G[b]=-18-lufs(W+'t.wav')[0]
     if b=='B6_2': G[b]=G['B6_1']   # 1つの録音を分けたものなので同じ倍率
     f=int(.008*SR)
