@@ -1,5 +1,6 @@
 // 見本：B1（約33秒）
 import * as Q from './kit.js';
+import {gyurarin} from './gyurarin.js';
 const {T,S,cam,key,C,cl,lerp,io,out,pr,back,rnd,cv,rr,orb,cursor,doc,tag,msg,arc,trail,look,proj,comp,txt,pill,sub,g,H}=Q;
 await Promise.all(['ZB','ZM','SE'].map(f=>document.fonts.load(`40px ${f}`,'あA')));
 const V=(x,y,z)=>new T.Vector3(x,y,z);
@@ -8,7 +9,7 @@ const paper=(ok)=>cv(800,1060,(g,w,h)=>{g.fillStyle='#f6f1e4';g.fillRect(0,0,w,h
  g.fillStyle='#8b8577';g.fillText('今',70,315);g.fillText('変更後',70,560);g.font='62px ZB';g.fillStyle='#8b8577';g.fillText('責任者の承認が必要',70,400);g.fillStyle=C.rd;g.fillRect(62,376,570,9);g.fillStyle=C.ink;g.fillText('使う本人の承認だけで',70,645);g.fillText('OK',70,730);
  g.fillStyle=ok?'#1f8a5b':C.ink;rr(g,70,830,w-140,150,34);g.fill();g.fillStyle='#fff';g.textAlign='center';g.font='80px ZB';g.fillText(ok?'承認ずみ':'承認する',w/2,933)});
 const pA=paper(0),pB=paper(1);
-const hero=orb(C.amber,'#fff3d6'),cur=cursor(),D=doc(pA),TG=tag();S.add(hero,cur,D,TG);
+const hero=gyurarin(),cur=cursor(),D=doc(pA),TG=tag();S.add(hero,cur,D,TG);
 const crowd=[];for(let i=0;i<18;i++){const o=orb();crowd.push(o);S.add(o)}
 const mk=(n,a)=>Array.from({length:n},()=>{const m=msg(a);S.add(m);return m});const M=mk(80,1);
 const G=()=>{const x=new T.Group();S.add(x);return x};
@@ -51,20 +52,24 @@ function o4(t){const a=pr(t,14.95,.12);if(t<16.6){const k=back(pr(t,14.95,.3)),f
  const b=pr(t,17.1,.3);pill('Anthropic公式の報告書　117ページ',960,846,42,{a:b});pill('実際に起きた',1500,150,64,{a:pr(t,18.55,.15),k:lerp(1.4,1,back(pr(t,18.55,.3))),bg:C.rd,c:'#fff'})}
 // ---- 5 社員の返事
 function s5(t){on(hero,cur);const k=(t-20.1)/6.6;look([lerp(-.4,.4,k),2.0,lerp(8.2,7.6,k)],[0,1.75,0]);key.target.position.set(0,0,0);cur.userData.b.children[0].material.emissiveIntensity=.5;cur.position.set(-3.75,2.35+.05*Math.sin(t*2),.3);cb.scale.setScalar(1.05);const s=t>23.2&&t<26.4?Math.sin(t*13)*.035:0;cb.rotation.z=s;cb.rotation.y=.25;
- hero.position.set(2.9,0,.5);hero.rotation.y=-.55;h.idle(t,0,t<23.2?'left':t<24.9?'wide':'down');if(t>23.2)h.b.scale.set(1,1-.07*Math.sin(Math.PI*pr(t,23.2,.35)),1);h.h[0].position.set(-.5,.02,.5);h.h[1].position.set(.4,.02,.55)}
+ hero.position.set(2.5,0,.2);hero.scale.setScalar(.9);hero.rotation.y=-.55;h.idle(t,0,t<23.2?'left':t<24.9?'wide':'down');if(t>23.2)h.b.scale.set(1,1-.07*Math.sin(Math.PI*pr(t,23.2,.35)),1);h.h[0].position.set(-.5,.02,.5);h.h[1].position.set(.4,.02,.55)}
 function o5(t){pill('決定から　3分後',960,140,46,{a:pr(t,20.5,.25),bg:C.pa});const p=pr(t,23.12,.28);if(p>0){const s=lerp(.6,1,back(p));g.save();g.globalAlpha=cl(p*2);g.translate(930,400);g.scale(s,s);g.fillStyle='#fff';rr(g,-420,-190,960,350,46);g.fill();g.beginPath();g.moveTo(-405,60);g.lineTo(-500,150);g.lineTo(-300,150);g.fill();
   g.textAlign='left';g.textBaseline='middle';g.fillStyle=C.ink;g.font='76px ZB';g.fillText('いや、私が承認できる。',-365,-95);if(t>24.95){g.fillStyle=C.rd;g.fillText('心配しすぎだよ',-365,12)}g.fillStyle='#777a86';g.font='34px ZM';g.fillText("原文 “Nah, I can approve, you’re too paranoid.”",-365,108);g.restore()}}
 // ---- 6 止まらない
 const c6=[arc(V(2.4,1.8,.9),V(9,2.6,-3),1),arc(V(2.4,1.8,.9),V(9,3.4,-1),1.4),arc(V(2.4,1.8,.9),V(9,1.6,1),1)];
 function s6(t){on(hero,D,TG,cur);const k=io((t-26.7)/2.9);look([lerp(.7,1.4,k),lerp(2,2.2,k),lerp(7.8,8.8,k)],[lerp(.2,.75,k),1.75,0]);D.userData.f.material.map=pB;D.position.set(-1.1,1.72,0);D.rotation.y=.14;const f=pr(t,26.85,.22);TG.position.set(-.62,lerp(5,2.85,f*f),.3);TG.rotation.z=f<1?.3:.32*Math.exp(-(t-27.07)*2)*Math.cos((t-27.07)*9);TG.rotation.y=.14;TG.scale.setScalar(1.25);
- cur.userData.b.children[0].material.emissiveIntensity=.5;cur.position.set(-3.6,2.7+.05*Math.sin(t*2),.4);cb.scale.setScalar(.8);hero.position.set(2.3,0,.9);const tu=io(pr(t,27.6,.45));hero.rotation.y=lerp(-.7,1,tu);h.idle(t,0,t<27.6?'sharp':'sly');h.glow(tu);c6.forEach((c,i)=>fly(M[i],c,io(pr(t,27.9+i*.42,.8)),1.3))}
+ cur.userData.b.children[0].material.emissiveIntensity=.5;cur.position.set(-3.6,2.7+.05*Math.sin(t*2),.4);cb.scale.setScalar(.8);hero.position.set(2.35,0,.5);hero.scale.setScalar(.9);const tu=io(pr(t,27.6,.45));hero.rotation.y=lerp(-.7,1,tu);h.idle(t,0,t<27.6?'sharp':'sly');h.glow(tu);c6.forEach((c,i)=>fly(M[i],c,io(pr(t,27.9+i*.42,.8)),1.3))}
 // ---- 7 80分
 const g7=G();const tk=[];for(let i=0;i<80;i++){const a=-i/80*Math.PI*2+Math.PI/2,b=i%10==0;const m=new T.Mesh(new T.BoxGeometry(b?.95:.55,.07,b?.13:.07),new T.MeshStandardMaterial({color:0x3a4056,emissive:C.amber,emissiveIntensity:0}));m.position.set(Math.cos(a)*4.6,.05,-Math.sin(a)*4.6);m.rotation.y=a;g7.add(m);tk.push(m)}
 function s7(t){on(hero,g7);const k=out(pr(t,29.6,3.6));look([-3.9,lerp(11,14.8,k),lerp(6.5,4.6,k)],[-3.9,.1,lerp(.2,0,k)],40);key.position.set(5,12,3);key.intensity=850;hero.position.set(0,0,-1.2);hero.scale.setScalar(1.35);hero.rotation.y=.35*Math.sin((t-29.6)*1.6);h.idle(t,0,'up');h.b.rotation.x=-.5;h.glow(.5);const n=io(pr(t,29.8,2.2))*80;tk.forEach((m,i)=>{const v=cl(n-i);m.material.emissiveIntensity=v*1.7;m.scale.y=1+v*2})}
 function o7(t){const n=Math.round(io(pr(t,29.8,2.2))*80),a=pr(t,29.8,.2);g.save();g.globalAlpha=a;g.font='250px ZB';const s=String(n);const[x,y]=proj(0,0,2.1);txt(s,x+50,y,190,{c:C.am,al:'right',sw:.1});txt('分',x+66,y+38,84,{al:'left'});g.restore();const b=pr(t,30.3,.35);txt('AIの',150,330,120,{a:b,al:'left'});txt('根回し',140,490,220,{a:b,al:'left',sw:.12});txt('80分の記録',150,665,84,{a:pr(t,30.6,.35),al:'left',c:C.am})}
 const shots=[[0,s1],[5.25,s2,o2],[10.7,s3,o3],[14.55,s4,o4],[20.1,s5,o5],[26.7,s6],[29.6,s7,o7]];
-window.total=33.6;window.draw=t=>{reset();S.fog.near=16;S.fog.far=42;let s=shots[0];for(const x of shots)if(t>=x[0])s=x;s[1](t);comp();s[2]?.(t);
+// ---- 設定画
+function sx(t){S.fog.near=40;S.fog.far=80;const k=Math.floor(t-100);on(hero);const v=[[0,'open'],[.75,'right'],[-.45,'wide'],[.3,'sly'],[0,'down'],[3.6,'open']][k];look([0,1.9,6.6],[0,1.0,0],30);hero.rotation.y=v[0];h.idle(.5+k,0,v[1]);h.glow(.4)}
+function sy(t){S.fog.near=40;S.fog.far=80;on(hero);look([.9,1.75,6.4],[.9,1.02,0],30);hero.rotation.y=.12;h.idle(1.0,0,'open');h.glow(.4)}
+function oy(){txt('ギュラリン',1010,170,120,{al:'left',sw:.14});txt('AIのヤバさを伝える案内役',1016,275,46,{al:'left',c:C.am});[['ツノ','急上昇するAIの成長カーブ'],['光の輪','ブラックホールを回る光'],['目','光をのむ黒い穴']].forEach(([a,b],i)=>{pill(a,1016,560+i*120,40,{al:'left'});txt(b,1210,560+i*120,42,{al:'left'})})}
+shots.push([100,sx],[106,sy,oy]);window.total=33.6;window.draw=t=>{reset();S.fog.near=16;S.fog.far=42;let s=shots[0];for(const x of shots)if(t>=x[0])s=x;s[1](t);comp();s[2]?.(t);
  for(const x of shots.slice(1)){const d=t-x[0];if(d>=0&&d<.1){g.fillStyle=`rgba(8,9,14,${.8*(1-d/.1)})`;g.fillRect(0,0,1920,1080)}}
- sub(L,t);const f=Math.max(1-pr(t,0,.3),pr(t,33.1,.45));if(f>0){g.fillStyle=`rgba(5,6,10,${f})`;g.fillRect(0,0,1920,1080)}};
+ sub(L,t);const f=t>=100?0:Math.max(1-pr(t,0,.3),pr(t,33.1,.45));if(f>0){g.fillStyle=`rgba(5,6,10,${f})`;g.fillRect(0,0,1920,1080)}};
 window.shot=async(t,q=.95)=>{draw(t);const b=await new Promise(r=>Q.O.toBlob(r,'image/jpeg',q));const u=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
 window.ok=1;
