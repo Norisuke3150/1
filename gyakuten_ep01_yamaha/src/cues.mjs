@@ -1,0 +1,1 @@
+import * as E from './engine.mjs'; import './scenes1.mjs'; import './scenes2.mjs'; import fs from 'node:fs'; E.finish(); fs.writeFileSync('work/cues.json', JSON.stringify({ sc: E.SC.map((s) => [s.id, s.s, s.tr]), cards: E.cardTimes() }));

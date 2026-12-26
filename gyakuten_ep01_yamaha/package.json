@@ -1,0 +1,1 @@
+{"name":"gyakuten-ep01-yamaha","private":true,"type":"module","dependencies":{"@napi-rs/canvas":"*","topojson-client":"^3"}}
