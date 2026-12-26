@@ -67,4 +67,4 @@ for i,m in enumerate((69,74,78,81)):put(sx,c0('outro',0)+.4+i*.07,pl(m,.25),.2)
 e=np.sqrt(np.maximum(lp(v**2,5),0));duck=1-.55*np.clip(e/.06,0,1);rms=lambda z:np.sqrt((z**2).mean())
 V=v*10**(-19/20)/rms(v[np.abs(v)>1e-4]);bg*=10**(-34/20)/rms(bg);sx*=.17
 m=(V[:,None]+bg*duck[:,None]*1.5+sx)*np.clip((T-np.arange(N)/SR)/1.2,0,1)[:,None];sf.write('work/ep_raw.wav',m,SR,subtype='FLOAT')
-subprocess.run('ffmpeg -nostdin -loglevel error -y -i work/ep_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 48000 work/ep_mix.wav',shell=True,check=True);print(T)
+subprocess.run('ffmpeg -nostdin -loglevel error -y -i work/ep_raw.wav -af loudnorm=I=-14:TP=-2.5:LRA=9 -ar 48000 work/ep_mix.wav',shell=True,check=True);print(T)
