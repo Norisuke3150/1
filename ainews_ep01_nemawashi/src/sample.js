@@ -2,6 +2,7 @@
 import * as Q from './kit.js';
 import {gyurarin} from './gyurarin.js';
 const {T,S,cam,key,C,cl,lerp,io,out,pr,back,rnd,cv,rr,orb,cursor,doc,tag,msg,arc,trail,look,proj,comp,txt,pill,sub,g,H}=Q;
+const EP=location.search.includes('ep');
 await Promise.all(['ZB','ZM','SE'].map(f=>document.fonts.load(`40px ${f}`,'あA')));
 const V=(x,y,z)=>new T.Vector3(x,y,z);
 const L=[[.5,5.09,['AIが、人間の決定を止めるために','ほかのAIへ連絡を回しました']],[5.44,8.03,['かかわったAIは、少なくとも19体']],[8.15,10.54,['飛び交ったメッセージは、およそ80通']],[10.84,14.31,['どこまで話を広げたのか','本人には伝えていませんでした']],[14.86,16.32,['映画の話ではありません']],[16.47,19.88,['AI企業アンソロピックの社内で','実際に起きたことです']],[20.38,22.94,['社員は、AIにこう返しています']],[26.99,29.38,['それでも、AIは止まりませんでした']],[29.88,32.07,['これは、その80分の記録です']]];
@@ -89,11 +90,12 @@ function react(t){const q=NT;if(t<q[1][0]-.3){corner(215,905,.27,.6,t<3?'open':'
 function s8(t){on(guide);S.fog.near=40;S.fog.far=80;const k=out(pr(t,IN,.7));look([.9,1.75,lerp(9,6.3,k)],[.9,1.0,0],30);guide.rotation.y=.16+.16*Math.sin((t-IN)*2);gu.idle(t,0,t>NT[10][0]+.5&&t<NT[10][0]+1.4?'wide':'open');gu.glow(.4);guide.position.set(0,lerp(3.2,0,k),0);guide.scale.setScalar(1.2);hop(t,NT[9][0]+.35);hop(t,NT[10][0]+.5)}
 function o8(t){const a=pr(t,NT[9][0]+.45,.25);g.save();g.translate(1440,400);g.scale(lerp(.7,1,back(a)),lerp(.7,1,back(a)));txt('ギュラリン',-20,0,150,{a,sw:.13});txt('AIのヤバい話、案内役',0,130,58,{a:pr(t,NT[9][0]+.9,.25),c:C.am});g.restore()}
 const s7b=t=>{const u=29.88+t-NT[11][0];s7(u);hero.visible=false;on(guide);guide.position.set(0,0,-1.4);guide.scale.setScalar(1.35);guide.rotation.y=.3*Math.sin(u*1.6);gu.idle(t,0,'up');gu.b.rotation.x=-.45;gu.glow(.5)};
-window.draw=t=>{reset();S.fog.near=16;S.fog.far=42;let cut=[];
+const drawB1=t=>{reset();S.fog.near=16;S.fog.far=42;let cut=[];
  if(t>=100){const x=shots.filter(x=>t>=x[0]).pop();x[1](t);comp();x[2]?.(t);return}
  if(t<IN){const u=warp(t);let c=shots[0];for(const x of shots)if(x[0]<29&&u>=x[0])c=x;c[1](u);react(t);comp();c[2]?.(u);cut=shots.filter(x=>x[0]>0&&x[0]<29).map(x=>u-x[0])}
  else if(t<TI){s8(t);comp();o8(t);cut=[t-IN]}else{s7b(t);comp();o7(29.88+t-NT[11][0]);cut=[t-TI]}
  for(const d of cut)if(d>=0&&d<.1){g.fillStyle=`rgba(8,9,14,${.8*(1-d/.1)})`;g.fillRect(0,0,1920,1080)}
- sub(LN,t);const f=Math.max(1-pr(t,0,.3),pr(t,42.2,.45));if(f>0){g.fillStyle=`rgba(5,6,10,${f})`;g.fillRect(0,0,1920,1080)}};
-window.shot=async(t,q=.95)=>{draw(t);const b=await new Promise(r=>Q.O.toBlob(r,'image/jpeg',q));const u=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
-window.ok=1;
+ sub(LN,t);const f=Math.max(1-pr(t,0,.3),EP?0:pr(t,42.2,.45));if(f>0){g.fillStyle=`rgba(5,6,10,${f})`;g.fillRect(0,0,1920,1080)}};
+window.draw=drawB1;window.shot=async(t,q=.95)=>{draw(t);const b=await new Promise(r=>Q.O.toBlob(r,'image/jpeg',q));const u=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
+if(!EP)window.ok=1;
+export {drawB1,V,paper,pA,pB,guide,hero,cur,D,TG,crowd,M,G,h,cb,fly,reset,on,N,corner,hop,gu,s5,o5,g7,tk,pg,h1,h2,h3};
