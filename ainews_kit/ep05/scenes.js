@@ -1,5 +1,5 @@
 // 第5話の場面
-import {T,S,cam,C,cl,lerp,io,out,pr,back,rnd,cv,rr,doc,look,proj,txt,pill,g,X,t,s,c,e,q,q0,U,is,on,put,ai,man,camr,at,pl,tx,card,chat,bars,num,lines,bgc,lamp,send,fly,full,hero,h,cur,crowd,ppl,M,add,mat,glow,mesh,box,grp,plane,sheet,setCrowd,hud2,V,GR,BL,PK,arc} from '/src/eng.js';
+import {big,gy,T,S,cam,C,cl,lerp,io,out,pr,back,rnd,cv,rr,doc,look,proj,txt,pill,g,X,t,s,c,e,q,q0,U,is,on,put,ai,man,camr,at,pl,tx,card,chat,bars,num,lines,bgc,lamp,send,fly,full,hero,h,cur,crowd,ppl,M,add,mat,glow,mesh,box,grp,plane,sheet,setCrowd,hud2,V,GR,BL,PK,arc} from '/src/eng.js';
 export default ()=>{};
 // 人型ロボット：肩・ひじが動く
 const DKM=mat(0x20263a),bodyC=[0xd7dce8,0xc9d3e6];
@@ -95,3 +95,6 @@ fixself:{side:'R',f(){camr([[0,3.2,9.8],[0,1.3,0]],[[.2,3,8.8],[0,1.3,0]],U());p
 ota:{side:'R',f(){wall();camr([[0,6.6,14.4],[0,1.4,-2.6]],[[0,7.4,15.6],[0,1.2,-3]],U());const w=is(1)&&!is(2);if(w)bgc(0x0a1030,.6);field(1,is(2)?q(2,1.6)*24:-1);if(!is(1))put(brain,0,-3.5,t,1.2,5);if(!is(1))for(let i=0;i<40;i++){const j=(i*37)%400,x=(j%25-12)*1.05,z=-Math.floor(j/25)*1.35+3;fly(M[i],arc(V(0,5,-3.5),V(x,1.4,z),1.2),(t*.6+rnd(i)*.25)%1,2)}pl('無線で、いっせいに',960,120,70,q(0,.3,1.2),{bg:'#8fd0ff',f:1-q(1,.2,-.1)});tx('昨日　できない',960,140,110,q(1,.3,.3),{c:'#b8c2e6',sw:.14,f:1-q(2,.2,-.1)});tx('今日　全員できる？',960,140,120,q(2,.35,.5),{c:C.am,sw:.14})}},
 count:{side:'R',f(){wall();const k=q(1,1.6);camr([[0,6.4,14],[0,.6,-2.4]],[[0,8,16.6],[0,.4,-3.6]],U());field(1,-1,i=>is(1)&&i>=350&&(i-350)<50*k?0xffc24d:0xd7dce8);if(!is(1))num(350,960,170,190,'台あまり',q(0,.3,1.6));else if(!is(3))num(400,960,170,190,'台が、皿洗い',q(1,.35,.5),{c:'#5df0a8'});tx('ぜいたくな、台所',960,160,130,q(3,.3,.4),{c:C.am,sw:.14})}},
 outro:{f(){full({x:0,cx:.9,ry:.16});tx('ギュラリン',1420,400,150,q(0,.3,.5),{sw:.13});tx('また次の、ヤバい話で',1430,530,58,q(1,.3,.3),{c:C.am})}}});
+
+// サムネ（brand/shoot.mjs で書き出す）
+X.thumb={f(){S.fog.near=30;S.fog.far=60;bgc(0x1746a8,1);look([0,4.2,10.5],[0,2,0],38);on(im);field(1);im.position.set(0,0,-4.5);hm(R,2.6,3,-.3,'s',1.55);for(let i=0;i<9;i++){const a=-.35+i*.48;put(DS[i],2.6+Math.cos(a)*2.5,2.6,i,1.0,2.7+Math.sin(a)*1.9,1.1+i*.3,i*.7)};gy(-2.75,3.2,.45,1.0,'wide',.75);big('ロボ400台',540,115,175,'#fff');big('皿洗い',530,410,300,'#ffd23d',{rot:-.05});pl('1台の失敗を、全員が学ぶ',1110,985,80,1,{bg:C.rd,c:'#fff'})}};

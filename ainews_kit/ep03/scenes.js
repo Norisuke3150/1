@@ -1,5 +1,5 @@
 // 第3話の場面。work/ep03/fig.jpg はアンソロピックの研究の図25（左下の記録）を切り抜いたもの
-import {T,S,cam,C,cl,lerp,io,out,pr,back,rnd,cv,rr,doc,look,proj,txt,pill,g,X,t,s,c,e,q,q0,U,is,on,put,ai,man,camr,at,pl,tx,card,chat,bars,num,lines,bgc,lamp,send,full,hero,h,cur,crowd,ppl,M,add,mat,glow,mesh,box,grp,plane,sheet,setCrowd,hud2,V,GR,BL,PK,arc} from '/src/eng.js';
+import {big,gy,T,S,cam,C,cl,lerp,io,out,pr,back,rnd,cv,rr,doc,look,proj,txt,pill,g,X,t,s,c,e,q,q0,U,is,on,put,ai,man,camr,at,pl,tx,card,chat,bars,num,lines,bgc,lamp,send,full,hero,h,cur,crowd,ppl,M,add,mat,glow,mesh,box,grp,plane,sheet,setCrowd,hud2,V,GR,BL,PK,arc} from '/src/eng.js';
 const IM=new Image();export default async()=>{IM.src='/work/ep03/fig.jpg';await IM.decode()};
 setCrowd([0x8fb2ff,0xff8a7a,0x7fd6c8,0xffd166,0xc7a6ff,0x8ee07a,0xff9ecb,0x6fd3ff,0x9fb8c8,0xe8a86b,0xb9d3e6,0x7bdcb5]);
 const MY=crowd[1],CD=crowd[9],VI='#b79bff',GAB='Dobari hu puko vah vu kobala teli suk tu darakuna lo soca: hu telagaze hu valure na F moku hu sadixi laxa, ro hu kobala laxa na ji puko e cin'.split(' ');
@@ -69,3 +69,7 @@ judge4:{side:'R',f(){camr([[0,2.1,8],[0,1.6,0]],[[0,2,6.9],[0,1.55,0]],U());ai(M
 judge5:{side:'R',f(){bgc(PURP,.8);camr([[0,2.2,8.2],[0,1.7,0]],[[0,2.1,7],[0,1.7,0]],U());if(!is(1)){ai(M2,-2.3,.3,.5,'sly',.5,1.1);put(okd,1.4,.1,-.2,1.08,1.75);pl('本音は、書いていない',470,170,58,q(0,.3,1.4),{bg:C.rd,c:'#fff'})}else{for(let i=0;i<5;i++)ai(crowd[[2,5,6,7,10][i]],(i-2)*1.45-.7,.2,0,i==2&&is(2)?'sharp':'open',i==2&&is(2)?1:.2,.85,i);pl('自分を守ろうと、考えた',960,130,62,q(1,.3,.8),{bg:C.am});if(is(2))num(Math.round(out(q(2,1.3,.3))*3750),940,290,190,'回 / 2万回',q(2,.3,.2),{c:'#ff8a6b'})}}},
 judge6:{side:'R',f(){const w=is(2);camr([[0,2.4,9],[0,1.7,0]],[[0,2.3,8.2],[0,1.7,0]],U());if(!w){ai(M2,is(1)?-2.8:0,.2,.2,'open',.3,1.1);if(is(1))for(let i=0;i<3;i++)ai([CD,crowd[5],crowd[6]][i],-.4+i*1.75,0,-.1,'open',.3,.9*back(q(1,.35,.3+i*.15)),i);pl('開発の途中のAI',960,150,68,q(0,.3,.6),{bg:C.am,f:1-q(1,.2,-.1)});pl('ほかのモデルでは、なし',960,150,68,q(1,.3,1.4),{bg:GR,c:'#fff'})}else{for(let i=0;i<4;i++)ai([crowd[4],M2,CD,crowd[7]][i],3-i*1.9,.2+i*.12,.9,'right',.3,.62+i*.17,i);tx('見張りの、見張り',960,170,120,q(2,.3,.4),{c:'#ffe2a0',sw:.14})}}},
 outro:{f(){full({x:0,cx:.9,ry:.16});tx('ギュラリン',1420,400,150,q(0,.3,.5),{sw:.13});tx('また次の、ヤバい話で',1430,530,58,q(1,.3,.3),{c:C.am})}}});
+
+// サムネ（brand/shoot.mjs で書き出す）
+X.thumb={f(){S.fog.near=30;S.fog.far=60;bgc(0x35106a,.95);look([0,2.2,9],[0,1.6,0],36);lines(1,.1,'#b79bff');ai(hero,2.75,1,-.4,'sharp',1,1.85,1);gy(-2.75,2.2,.5,.85,'wide');P3();big('考えがバレる',720,140,200,'#fff',{al:'center'});}};
+const P3=()=>{card('think',1,['ドバリ フ プコ','ヴァ ヴ コバラ…'],690,510,{z:118,lab:'AIの頭の中',col:VI,tail:[640,60]});pl('人間に読めない言葉で考え始めた',1090,985,74,1,{bg:C.rd,c:'#fff'})};

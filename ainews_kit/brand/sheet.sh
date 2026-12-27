@@ -1,0 +1,2 @@
+#!/bin/sh
+cd "$(dirname "$0")/../work/brand"; ffmpeg -nostdin -v error -y -i ep02_thumb1.png -i ep02_thumb2.png -i ep03_thumb.png -i ep04_thumb.png -i ep05_thumb.png -i ep02_icon.png -i ep02_banner.png -filter_complex "$(for i in 0 1 2 3 4 5 6; do printf "[$i]scale=854:480[a$i];"; done)[a0][a1][a2][a3][a4][a5][a6]xstack=inputs=7:layout=0_0|w0_0|0_h0|w0_h0|0_h0+h0|w0_h0+h0|0_h0+h0+h0:fill=black" -frames:v 1 all.jpg
